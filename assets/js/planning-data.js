@@ -352,7 +352,7 @@ window.CARACORE_PLANNING = {
       tone: "pdv",
       shop: "https://pdv.caracore.com.br/",
       hundred: "Migração do banco da 3.2.x e suporte à linha v4 até dez/2029. A v4.0.0 está em operação desde 08/11/2026.",
-      now: "v4.0.0 em operação desde 08/11/2026, com migração do banco da 3.2.x no primeiro acesso e SHA-256 publicado; a 3.2.12-free é a versão anterior, com os pacotes ainda disponíveis. Sem PIX integrado nem NF-e/NFC-e no Free.",
+      now: "v4.0.0 em operação desde 08/11/2026, com migração do banco da 3.2.x no primeiro acesso e SHA-256 publicado; a 3.2.12-free é a versão anterior, com os pacotes ainda disponíveis. Sem PIX integrado nem NF-e/NFC-e na v4.0.0 — no Free e no Pro; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.1.0, ativados pela credencial do próprio provedor, com meta em 24/03/2027.",
       history: [
         { m: "2026-06", p: 62 },
         { m: "2026-07", p: 68 },

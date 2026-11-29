@@ -24,7 +24,7 @@ alwaysApply: true
 - **A v4.0.0 foi lançada em 08/11/2026**, por decisão escrita do dono em 04/11 (`D-GA-1` fechada). Release publicada em 06/11/2026 em `chmulato/caracore-pdv4-releases` (tag `v4.0.0`): ZIP portátil Windows x64 de 176.613.179 B, SHA-256 `9557e0b16d77a85e0bb68971eb0e8710356977261337a8c1c05593e893d81eac`, `SHA256SUMS.txt` assinado com duas chaves Ed25519; T032 17/17, matriz 11/11 (M11 não medido — PERF-001–007 congeladas), banco 3.2.12 migrado 9/9, sonda 20 aprovadas/0 reprovadas/1 não coberta e canal `pdv-v4` servindo o hash. A aplicação do pacote é manual.
 - **A 3.2.12-free passa a versão anterior**, última da linha 3.2.x, maintida até 08/11/2026, com os pacotes ainda disponíveis; multiplataforma (Windows/Linux/macOS). A candidata `v4.0.0-candidato-20261031` (build 31/10/2026, fonte `master` `c343890`, SHA `0c2003b0…83434d`), `v4.0.0-rc6` e `v4.0.0-rc5` ficam no histórico.
 - **SCA:** OSV datado de 06/11/2026 mediu 275 pacotes e 1 achado alto triado; **NVD não medido** — nunca escrever "0 CVE".
-- **Copy pública:** v4.0.0 é a versão indicada para operar; não chamar a 3.2.12 de atual. Não anunciar a linha 4.1.0 (Appmax/PlugNotas, em branch) antes de pacote publicado. Feature nova vai só na v4/`master`; roteiro em `caracore-pdv/AGENTS.md`.
+- **Copy pública:** v4.0.0 é a versão indicada para operar; não chamar a 3.2.12 de atual. A linha 4.1.0 (Mercado Pago/PlugNotas) pode constar como meta, com módulo ativado pela credencial do próprio provedor; nunca como disponível antes de pacote publicado. Feature nova vai só na v4/`master`; roteiro em `caracore-pdv/AGENTS.md`.
 - **01/11/2026 — as quatro superfícies foram publicadas na candidata:** `caracore-pdv-releases` `e54476d`, `caracore-wiki` `fb040bf`, `caracore-loja` `45835e5` e `caracore-site` `fd4b150`, todas com GitHub Pages `built` no commit. O canal `latest.json` segue em `3.2.12-free`, correto para a linha 3.2. **Próximas tarefas e evidência exigida:** `docs/ECOSYSTEM_MEMORIA.md`.
 
 
@@ -139,7 +139,7 @@ Alterações locais de planejamento/copy não significam publicação.
 - **Escopo:** Quarkus + SQLite local + launcher em modo aplicativo no Edge (`iniciar_pdv.bat`; banco `./data/caracore-pdv.db`); sem MSI.
 - **Migração 3.2.x → v4:** backup antes; copiar `%APPDATA%\caracore\caracore-pdv.db` para `data\caracore-pdv.db` **antes da primeira abertura**; caminho 047→052 medido 9/9. A v4 não desfaz venda finalizada. Manter a 3.2.12 instalada até conferir.
 - **Evidência:** T032 17/17, matriz 11/11 (M11 não medido — PERF-001–007 congeladas), sonda 20/0/1/0, canal `pdv-v4` servindo o hash. SCA = OSV de 06/11/2026 (275 pacotes, 1 alto triado por byte); NVD não medido — nunca "0 CVE".
-- **Regra:** v4.0.0 é a versão indicada para operar; a 3.2.12 é a versão anterior, com manutenção encerrada em 08/11/2026 e pacotes disponíveis — não chamar de corretiva. A candidata `v4.0.0-candidato-20261031`, a `rc6` e a `rc5` ficam no histórico. **Não anunciar a 4.1.0** (Appmax/PlugNotas, em branch).
+- **Regra:** v4.0.0 é a versão indicada para operar; a 3.2.12 é a versão anterior, com manutenção encerrada em 08/11/2026 e pacotes disponíveis — não chamar de corretiva. A candidata `v4.0.0-candidato-20261031`, a `rc6` e a `rc5` ficam no histórico. A linha **4.1.0** (Mercado Pago/PlugNotas) consta como meta, com módulo ativado pela credencial do próprio provedor — nunca como disponível antes de pacote publicado.
 
 ## CaraCore PDV — Rust + Tauri (v0.1.4)
 

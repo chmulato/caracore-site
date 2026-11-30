@@ -18,7 +18,7 @@
   'use strict';
 
   var CATALOGO = {
-    atualizadoEm: '27/11/2026',
+    atualizadoEm: '29/11/2026',
 
     /**
      * Quatro estágios canônicos. Toda página da matriz usa estes rótulos.
@@ -170,6 +170,22 @@
         url: 'https://ru.caracore.com.br/bioreator.html',
         portfolio: 'portfolio.html#bioreator40',
         nota: 'Produto da oficina do RU; a loja do RU hospeda a vitrine. Parâmetros são simulações.'
+      },
+      {
+        id: 'eco',
+        nome: 'CaraCore Eco',
+        categoria: 'satelite',
+        estagio: 'disponivel',
+        versao: 'v1.0.0',
+        detalhe: 'Pacote Android publicado em 29/11/2026; versão de validação, com as telas de operação na onda seguinte.',
+        free: 'Gratuito e de código aberto (MIT), baixado na Central de Downloads.',
+        pago: 'Sem edição paga publicada.',
+        preco: 'R$ 0',
+        pagamento: 'Sem checkout; o download sai da Central de Downloads.',
+        loja: 'eco.caracore.com.br',
+        url: 'https://eco.caracore.com.br/',
+        portfolio: 'portfolio.html#caracore-eco',
+        nota: 'APK de 225.956 bytes, assinado com a chave da casa, Android 7.0+ (API 24). O app não baixa versão nova sozinho: o aviso depende do canal, ainda desarmado.'
       },
       {
         id: 'reino',

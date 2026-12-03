@@ -13,11 +13,11 @@
  * Fonte de datas: AGENTS.md · CALENDARIO_COTA_CURSOR.md · ecosistema.html#roadmap
  */
 window.CARACORE_PLANNING = {
-  AS_OF: "2026-11",
-  AS_OF_LABEL: "15/11/2026",
+  AS_OF: "2026-12",
+  AS_OF_LABEL: "03/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 15/11/2026. Os principais são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. A PDV v4.0.0 foi lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — e é a versão indicada para operar; a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis. A v4.0.0-rc6 e a v4.0.0-rc5 ficam no histórico. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente. O Ink Agenda está na v2.2.1 desde 04/11/2026 e o Desktop 2.3.0 tem entrega planejada para 29/01/2027. Seed 0.1.5 é pré-release candidata para avaliação, sem homologação independente. BioReator 4.0 Community 1.1.1 foi publicada em 13/10; permanece na torre 10, com o percentual em 12%. A Premium chega em 18/06/2027, sem preço e sem PIX. Helianto e MKT ficam fora desta grelha. Um produto pesado por ciclo. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 03/12/2026. Os principais são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. Novembro fechou com o que estava publicado: a PDV v4.0.0, lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 —, é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.0.0-rc6 e a v4.0.0-rc5 ficam no histórico. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027. Entram na grelha duas torres que estavam fora: CaraCore Eco, na v1.0.1 publicada em 30/11/2026, e Gaspar, na v1.7.4. Dezembro abre sem alta de percentual nas torres já medidas: entre as duas leituras não houve entrega verificável nova, e o número não sobe por lançamento que ainda não saiu. O que muda é a fila e o calendário — a janela pós-GA do PDV fecha em 04/12/2026, o Hub assume a cota até 06/04/2027, e caem neste mês as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12). Seed 0.1.5 é pré-release candidata para avaliação, sem homologação independente. BioReator 4.0 Community 1.1.1 foi publicada em 13/10; permanece na torre 10, com o percentual em 12%. A Premium chega em 18/06/2027, sem preço e sem PIX. Helianto e MKT ficam fora desta grelha. Um produto pesado por ciclo. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -31,7 +31,7 @@ window.CARACORE_PLANNING = {
       when: "29/01/2027",
       what: "Ink Desktop 2.3.0",
       gate: "Onda 1 fechada em 08/11/2026",
-      action: "Publicar na loja do Ink depois do ensaio de release; o Hub segue dono da cota",
+      action: "Publicar na loja do Ink depois do ensaio de release; a cota passa do PDV para o Hub em 04/12/2026",
     },
     flags: [
       {
@@ -55,7 +55,7 @@ window.CARACORE_PLANNING = {
   },
 
   /**
-   * Camada executiva do painel (2026-11). Só copy e agrupamento:
+   * Camada executiva do painel (2026-12). Só copy e agrupamento:
    * percentuais continuam em PRODUCTS, datas em EXEC/FUNDING.
    */
   PANEL: {
@@ -77,7 +77,7 @@ window.CARACORE_PLANNING = {
         status: "Pré-release Windows · sem aceite de QA",
         milestone: "06/04/2027 · GA do instalador Windows",
         priority: "Alta",
-        priorityNote: "próximo dono da cota, dez/2026–06/04/2027",
+        priorityNote: "assume a cota em 04/12/2026 e segue dono até 06/04/2027",
         line: "A rc1.10 está no ar como pré-release unsigned desde 07/11/2026. O GA depende do aceite de QA e dos gates ainda abertos.",
       },
       cso: {
@@ -125,7 +125,7 @@ window.CARACORE_PLANNING = {
         label: "Ferramentas complementares",
         icon: "tools",
         hint: "Apoio à operação e a projetos de nicho.",
-        items: ["area51"],
+        items: ["area51", "eco", "gaspar"],
       },
     ],
 
@@ -142,6 +142,8 @@ window.CARACORE_PLANNING = {
       hub: "Pré-release rc1.10 sem aceite de QA.",
       cso: "Freeze M1 de 08/11/2026 sem fechamento registrado.",
       seed: "Candidata 0.1.5 sem homologação independente.",
+      eco: "v1.0.1 publicada em 30/11/2026; é versão de validação, e o canal de atualização ainda não publica envelope.",
+      gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
       "pdv-java": "v4.0.0 em operação desde 08/11/2026; a 3.2.12-free vira versão anterior.",
     },
 
@@ -155,12 +157,28 @@ window.CARACORE_PLANNING = {
         depends: "Acompanhamento pós-lançamento e suporte à migração; a copy do CSO M1 acompanha o freeze do Frotas.",
       },
       {
+        tag: "Dezembro",
+        when: "04/dez/2026",
+        title: "A cota passa do PDV para o Hub",
+        ship: "O PDV v4 encerra o ciclo pós-GA e o Hub assume a frente pesada da fila, dono até 06/04/2027. Caem neste mês as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12).",
+        impact: "Novembro fechou com o Eco na v1.0.1 (30/11) e o Gaspar na v1.7.4 no ar; nenhum outro percentual subiu entre as duas leituras.",
+        depends: "Aceite de QA da rc1.10 e as decisões do dono do roadmap do Hub. O Ink segue com os 5 dias/mês até 29/01/2027, sem ocupar a cota pesada.",
+      },
+      {
         tag: "Próximo marco",
         when: "29/01/2027",
         title: "Ink Agenda · Desktop 2.3.0",
         ship: "Atualização do Desktop com a Onda 1 da P1 (fundação multi-perfil, profissional e presença) na linha 2.x.",
         impact: "O Ink recebe a atualização planejada sem tirar dias do Hub nem do PDV.",
         depends: "Onda 1 fechada tecnicamente em 08/11/2026; faltam os prints e a homologação de release. A PWA segue fora, não antes de 2028.",
+      },
+      {
+        tag: "Meta 2027",
+        when: "24/03/2027",
+        title: "PDV · v4.1.0",
+        ship: "PIX integrado (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, cada um ativado pela credencial do próprio provedor.",
+        impact: "O caixa passa a emitir NFC-e e receber PIX pelo sistema, sem servidor no meio do caminho.",
+        depends: "Corte e empacotamento oficiais da v4.1.0 na loja e, só na NFC-e, homologação real junto ao fisco. Sandbox é simulação, não homologação.",
       },
       {
         tag: "Próxima entrega",
@@ -225,8 +243,8 @@ window.CARACORE_PLANNING = {
       },
       {
         kind: "Projetos críticos",
-        title: "Três produtos concentram o risco",
-        lead: "Hub, CSO e Seed estão em amarelo; o PDV saiu do vermelho com o lançamento da v4.0.0 em 08/11/2026. Os outros nove projetos não têm pendência que trave entrega.",
+        title: "Cinco produtos concentram o risco",
+        lead: "Hub, CSO, Seed, Eco e Gaspar estão em amarelo; o PDV saiu do vermelho com o lançamento da v4.0.0 em 08/11/2026. Os outros nove projetos não têm pendência que trave entrega.",
         effect: "Nenhuma frente satélite compensa um atraso no Hub ou no Transportes.",
         mitigation: "Semáforo acima e a lista de pontos fora do ritmo logo abaixo, item por item.",
       },
@@ -315,16 +333,16 @@ window.CARACORE_PLANNING = {
     {
       id: "y2026",
       label: "2026",
-      subtitle: "PDV v4 · freeze CSO M1",
-      pct: 77,
-      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico. O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70% e o ano fica em 77%. O freeze M1 do CSO não tem registro de fechamento. BioReator Community 1.1.1 publicada em 13/10 na torre 10, percentual em 12%. Premium em 18/06/2027.",
+      subtitle: "PDV v4 · freeze CSO M1 · Eco na vitrine",
+      pct: 80,
+      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 ainda responde sem release (medido em 03/12/2026). O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; as duas torres entram na grelha neste mês. O freeze M1 do CSO não tem registro de fechamento. BioReator Community 1.1.1 publicada em 13/10 na torre 10, percentual em 12%. Premium em 18/06/2027. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
     },
     {
       id: "y2027",
       label: "2027",
       subtitle: "Hub",
       pct: 14,
-      note: "Hub: pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026; aceite de QA pendente. Ink Desktop 2.3.0 planejado para 29/01/2027; a fatia de 5 dias/mês devolve fev–abr ao núcleo. GA do instalador do Hub em 06/04. A janela 08/04–dez não reabre o FRO. Ink PWA = Tab, não antes de 2028.",
+      note: "Hub: pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026; aceite de QA pendente. A frente pesada da cota passa do PDV para o Hub em 04/12/2026, com as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12) caindo neste mês. Ink Desktop 2.3.0 planejado para 29/01/2027; a fatia de 5 dias/mês devolve fev–abr ao núcleo. GA do instalador do Hub em 06/04. A janela 08/04–dez não reabre o FRO. Ink PWA = Tab, não antes de 2028.",
     },
     {
       id: "y2028",
@@ -360,6 +378,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 76 },
         { m: "2026-10", p: 80 },
         { m: "2026-11", p: 84 },
+        { m: "2026-12", p: 84 },
       ],
     },
     {
@@ -379,6 +398,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 38 },
         { m: "2026-10", p: 38 },
         { m: "2026-11", p: 38 },
+        { m: "2026-12", p: 38 },
       ],
     },
     {
@@ -398,6 +418,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 100 },
         { m: "2026-10", p: 100 },
         { m: "2026-11", p: 100 },
+        { m: "2026-12", p: 100 },
       ],
     },
     {
@@ -417,6 +438,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 92 },
         { m: "2026-10", p: 92 },
         { m: "2026-11", p: 92 },
+        { m: "2026-12", p: 92 },
       ],
     },
     {
@@ -436,6 +458,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 98 },
         { m: "2026-10", p: 98 },
         { m: "2026-11", p: 98 },
+        { m: "2026-12", p: 98 },
       ],
     },
     {
@@ -455,6 +478,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 58 },
         { m: "2026-10", p: 70 },
         { m: "2026-11", p: 70 },
+        { m: "2026-12", p: 70 },
       ],
     },
     {
@@ -474,6 +498,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 100 },
         { m: "2026-10", p: 100 },
         { m: "2026-11", p: 100 },
+        { m: "2026-12", p: 100 },
       ],
     },
     {
@@ -493,6 +518,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 72 },
         { m: "2026-10", p: 72 },
         { m: "2026-11", p: 75 },
+        { m: "2026-12", p: 75 },
       ],
     },
     {
@@ -512,6 +538,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 100 },
         { m: "2026-10", p: 100 },
         { m: "2026-11", p: 100 },
+        { m: "2026-12", p: 100 },
       ],
     },
     {
@@ -531,6 +558,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 12 },
         { m: "2026-10", p: 12 },
         { m: "2026-11", p: 12 },
+        { m: "2026-12", p: 12 },
       ],
     },
     {
@@ -550,6 +578,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 38 },
         { m: "2026-10", p: 40 },
         { m: "2026-11", p: 40 },
+        { m: "2026-12", p: 40 },
       ],
     },
     {
@@ -565,6 +594,37 @@ window.CARACORE_PLANNING = {
       history: [
         { m: "2026-10", p: 92 },
         { m: "2026-11", p: 92 },
+        { m: "2026-12", p: 92 },
+      ],
+    },
+    {
+      id: "eco",
+      n: 13,
+      name: "CaraCore Eco",
+      core: false,
+      state: "watch",
+      tone: "eco",
+      shop: "https://eco.caracore.com.br/",
+      hundred: "Pacote Android aberto no ar desde 30/11/2026 (v1.0.1). Telas de operação e canal de atualização sem data pública.",
+      now: "v1.0.1 publicada em 30/11/2026: APK de 226.192 bytes, Android 7.0+ (API 24), gratuito e de código aberto (MIT), baixado na Central de Downloads. É versão de validação — o app não baixa pacote novo sozinho, porque o canal de atualização ainda não publica envelope.",
+      history: [
+        { m: "2026-11", p: 24 },
+        { m: "2026-12", p: 24 },
+      ],
+    },
+    {
+      id: "gaspar",
+      n: 14,
+      name: "Gaspar",
+      core: false,
+      state: "watch",
+      tone: "gaspar",
+      shop: "https://gaspar.caracore.com.br/",
+      hundred: "Mensageria local do caixa sem mensalidade por mensagem. Windows, Linux e Android no ar, com o Gasparzinho levando o mesmo recado pelo celular da loja; a chamada automática pelo PDV não tem versão nem data.",
+      now: "v1.7.4 no ar: instalador Windows (com BlackBox), .deb e AppImage Linux e APK Android, gratuito e de código aberto, sem assinatura digital. Tetos de 20 envios por minuto e 300 por dia, atualização feita à mão com SHA256SUMS.txt por versão. O PDV v4.0.0 publicado ainda não chama o Gaspar, e o app Android 2.0 segue rascunho. As linhas 2.0 — o Gaspar do computador e o Gasparzinho, o app do celular — estão em banho-maria: evolução gradual e contínua, sem data marcada de lançamento.",
+      history: [
+        { m: "2026-11", p: 70 },
+        { m: "2026-12", p: 70 },
       ],
     },
   ],

@@ -18,7 +18,7 @@
   'use strict';
 
   var CATALOGO = {
-    atualizadoEm: '29/11/2026',
+    atualizadoEm: '03/12/2026',
 
     /**
      * Quatro estágios canônicos. Toda página da matriz usa estes rótulos.
@@ -186,6 +186,22 @@
         url: 'https://eco.caracore.com.br/',
         portfolio: 'portfolio.html#caracore-eco',
         nota: 'APK de 226.192 bytes, SHA-256 9aded617… (o digest completo está na Central de Downloads), assinado com a chave da casa, Android 7.0+ (API 24). O app não baixa versão nova sozinho: o aviso depende do canal, ainda desarmado.'
+      },
+      {
+        id: 'gaspar',
+        nome: 'Gaspar',
+        categoria: 'satelite',
+        estagio: 'disponivel',
+        versao: 'v1.7.4',
+        detalhe: 'Complemento do PDV: leva o recado do caixa ao celular da própria loja, no chip e no plano já contratados.',
+        free: 'Gratuito e de código aberto; instalador Windows (com BlackBox), Linux (.deb e AppImage) e APK Android.',
+        pago: 'Sem edição paga publicada.',
+        preco: 'R$ 0',
+        pagamento: 'Sem checkout; download na loja do produto.',
+        loja: 'gaspar.caracore.com.br',
+        url: 'https://gaspar.caracore.com.br/',
+        portfolio: '—',
+        nota: 'Sem mensalidade por mensagem. O PDV v4.0.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. A linha 2.0 — o Gaspar do computador e o Gasparzinho do celular — está em evolução gradual e contínua, sem data de lançamento marcada; o que se baixa hoje é o Desktop 1.7.4 e o app Android 1.7.'
       },
       {
         id: 'reino',

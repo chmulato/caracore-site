@@ -46,15 +46,21 @@ test('planning alignment does not claim implementation progress', () => {
   assert.match(cso.now, /sem GPS hoje/);
 });
 
-test('freeze M1 carries the measured L3 legs without claiming a closed gate', () => {
+test('freeze M1 carries the closed L3 with its measured evidence and no wider claim', () => {
   const flag = planning.EXEC.flags.find(item => item.id === 'cso');
-  assert.match(flag.title, /L3 medido em 04\/12\/2026, gate sem registro/);
-  assert.match(flag.lead, /smoke -Full passou em 03\/10\/2026/);
+  const note = planning.YEARS.find(item => item.id === 'y2026').note;
+  assert.match(flag.title, /L3 fechado em 04\/12\/2026/);
+  assert.match(flag.lead, /smoke -Full passou na ponta 9808a9c com 515 testes em 97 classes/);
   assert.match(flag.lead, /q\/health UP/);
-  assert.match(flag.text, /sem registro de fechamento no plano do produto/);
-  assert.match(planning.PANEL.semaforo.cso, /L3 do freeze M1 medido em 04\/12\/2026/);
-  assert.match(cso.now, /no L3 do freeze M1 de 08\/11\/2026/);
-  for (const text of [flag.title, flag.lead, flag.text, cso.now]) {
-    assert.doesNotMatch(text, /fechad[oa] em|gate cumprido/);
+  assert.match(flag.text, /O L3 fecha em 04\/12\/2026/);
+  assert.match(flag.text, /0 migração Flyway nova/);
+  assert.match(flag.text, /suíte roda em H2/);
+  assert.match(planning.PANEL.semaforo.cso, /L3 do freeze M1 fechado em 04\/12\/2026/);
+  assert.match(note, /O L3 do freeze M1 do CSO está fechado em 04\/12\/2026/);
+  assert.match(cso.now, /o L3 do freeze M1 de 08\/11\/2026 está fechado em 04\/12\/2026/);
+  for (const text of [flag.title, flag.lead, flag.text, note, cso.now]) {
+    assert.doesNotMatch(text, /sem registro de fechamento|gate ainda pendente/);
+    assert.doesNotMatch(text, /GPS integrado|aplicativo offline disponível|Momento 2 lançado/);
   }
+  assert.match(flag.text, /Sem jornada, app offline nem GPS\./);
 });

@@ -45,3 +45,16 @@ test('planning alignment does not claim implementation progress', () => {
   assert.equal(cso.shop, 'https://cso-transp.caracore.com.br/');
   assert.match(cso.now, /sem GPS hoje/);
 });
+
+test('freeze M1 carries the measured L3 legs without claiming a closed gate', () => {
+  const flag = planning.EXEC.flags.find(item => item.id === 'cso');
+  assert.match(flag.title, /L3 medido em 04\/12\/2026, gate sem registro/);
+  assert.match(flag.lead, /smoke -Full passou em 03\/10\/2026/);
+  assert.match(flag.lead, /q\/health UP/);
+  assert.match(flag.text, /sem registro de fechamento no plano do produto/);
+  assert.match(planning.PANEL.semaforo.cso, /L3 do freeze M1 medido em 04\/12\/2026/);
+  assert.match(cso.now, /no L3 do freeze M1 de 08\/11\/2026/);
+  for (const text of [flag.title, flag.lead, flag.text, cso.now]) {
+    assert.doesNotMatch(text, /fechad[oa] em|gate cumprido/);
+  }
+});

@@ -37,11 +37,11 @@ window.CARACORE_PLANNING = {
       {
         id: "cso",
         kind: "desvio",
-        title: "CSO · freeze M1 de 08/11/2026 passou sem fechamento",
-        lead: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada; a data passou e não há registro de fechamento.",
+        title: "CSO · freeze M1: L3 medido em 04/12/2026, gate sem registro",
+        lead: "Frotas em produção desde 06/10. No L3 do freeze M1 de 08/11/2026 as duas pernas têm medição: o smoke -Full passou em 03/10/2026 e a estabilidade do Railway foi medida em 04/12/2026, com /q/health UP sobre o commit 9808a9c. A linha do gate no plano do produto ainda diz pendente.",
         detail: "Transportes + Virtual Tracker integrado: alvo conjunto 08/11/2028",
         tip: "Frotas sem GPS hoje. Integração futura exige prova móvel, capacidade e homologação; histórico somente no desktop.",
-        text: "Frotas em produção desde 06/10. Freeze M1 de 08/11/2026, marco de estabilização da versão já publicada, sem registro de fechamento até aqui. Sem jornada, app offline nem GPS.",
+        text: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada. No L3, o smoke -Full passou em 03/10/2026 e a estabilidade do Railway está medida em 04/12/2026, com /q/health UP no ar; o gate segue sem registro de fechamento no plano do produto. Sem jornada, app offline nem GPS.",
       },
       {
         id: "hub",
@@ -140,7 +140,7 @@ window.CARACORE_PLANNING = {
       "rebeldia-mecatronica": "Livro e PDF publicados; app em estudo.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
-      cso: "Freeze M1 de 08/11/2026 sem fechamento registrado.",
+      cso: "L3 do freeze M1 medido em 04/12/2026; gate sem registro de fechamento.",
       seed: "Candidata 0.1.5 sem homologação independente.",
       eco: "v1.0.1 publicada em 30/11/2026; é versão de validação, e o canal de atualização ainda não publica envelope.",
       gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
@@ -209,7 +209,7 @@ window.CARACORE_PLANNING = {
       {
         kind: "Capacidade",
         title: "O CSO executa sem cota de Agent",
-        lead: "É produto núcleo, está em 40% e o freeze M1 de 2026 não tem fechamento registrado. A execução é paralela, sem dono de ciclo.",
+        lead: "É produto núcleo, está em 40% e o L3 do freeze M1 tem as duas pernas medidas em 04/12/2026, mas o gate segue sem registro de fechamento no plano do produto. A execução é paralela, sem dono de ciclo.",
         effect: "O alvo de Transportes em 08/11/2028 depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
         mitigation: "Dar um ciclo ao CSO em 2027 ou revisar o alvo de 2028 antes de comprometer prazo.",
       },
@@ -335,7 +335,7 @@ window.CARACORE_PLANNING = {
       label: "2026",
       subtitle: "PDV v4 · freeze CSO M1 · Eco na vitrine",
       pct: 80,
-      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 ainda responde sem release (medido em 03/12/2026). O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; as duas torres entram na grelha neste mês. O freeze M1 do CSO não tem registro de fechamento. BioReator Community 1.1.1 publicada em 13/10 na torre 10, percentual em 12%. Premium em 18/06/2027. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
+      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 ainda responde sem release (medido em 03/12/2026). O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; as duas torres entram na grelha neste mês. No L3 do freeze M1 do CSO as duas pernas têm medição — o smoke -Full passou em 03/10/2026 e a estabilidade do Railway foi medida em 04/12/2026, com /q/health UP —, mas o gate segue sem registro de fechamento no plano do produto. BioReator Community 1.1.1 publicada em 13/10 na torre 10, percentual em 12%. Premium em 18/06/2027. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
     },
     {
       id: "y2027",
@@ -570,7 +570,7 @@ window.CARACORE_PLANNING = {
       tone: "cso",
       shop: "https://cso-transp.caracore.com.br/",
       hundred: "Meta em 08/11/2028: Frotas disponível e Transportes + Virtual Tracker integrado homologados — condicionado aos gates INT, sem disponibilidade automática.",
-      now: "Frotas em produção desde 06/10, sem GPS hoje; freeze M1 de 08/11/2026, marco de estabilização da versão já publicada, sem fechamento registrado. Transportes + VT integrado em desenvolvimento: 0/21 tarefas INT, total de sprints/capacidade pendente em INT-03. Sem contratação antecipada.",
+      now: "Frotas em produção desde 06/10, sem GPS hoje; no L3 do freeze M1 de 08/11/2026 o smoke -Full passou em 03/10/2026 e a estabilidade do Railway está medida em 04/12/2026, com /q/health UP, mas o gate segue sem registro de fechamento no plano do produto. Transportes + VT integrado em desenvolvimento: 0/21 tarefas INT, total de sprints/capacidade pendente em INT-03. Sem contratação antecipada.",
       history: [
         { m: "2026-06", p: 30 },
         { m: "2026-07", p: 34 },

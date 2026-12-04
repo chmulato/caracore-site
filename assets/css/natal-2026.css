@@ -1,0 +1,95 @@
+/* Cara Core — camada sazonal de fim de ano (dez/2026), matriz institucional.
+
+   Só decoração: fita superior, filete e selo. Nenhuma versão, preço, data,
+   hash ou promessa muda por este arquivo, e ele não carrega nada de fora —
+   a superfície continua local, sem CDN.
+
+   A camada é opt-in por elemento. Quem recebe a classe `.cc-natal` é Reino
+   OIDC, Circuito Ferradura e Minerador 4.0 (ETE); os demais cartões, inclusive
+   BioReator 4.0 e A Rebeldia da Mecatrônica, seguem exatamente como estavam. */
+
+:root {
+  --cc-natal-pin: #1f4d3d;
+  --cc-natal-latao: #a8873f;
+}
+
+.cc-natal {
+  position: relative;
+}
+
+/* Fita: pinheiro → latão → pinheiro. As pontas dissolvem em transparência
+   para não brigar com o raio do cartão, que não é igual nas três páginas. */
+.cc-natal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg,
+    rgba(31, 77, 61, 0) 0%,
+    var(--cc-natal-pin) 14%,
+    var(--cc-natal-latao) 50%,
+    var(--cc-natal-pin) 86%,
+    rgba(31, 77, 61, 0) 100%);
+  pointer-events: none;
+}
+
+/* Filete de latão na base, 1 px, para não cobrir o acento de cor do produto
+   que já vive em main.css (.cc-card-reino, .cc-card-circuito, .cc-card-ete). */
+.cc-natal::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 1.35rem;
+  right: 1.35rem;
+  height: 1px;
+  background: linear-gradient(90deg,
+    rgba(168, 135, 63, 0) 0%,
+    rgba(168, 135, 63, 0.55) 50%,
+    rgba(168, 135, 63, 0) 100%);
+  pointer-events: none;
+}
+
+/* Selo: fundo pinheiro com texto branco — 9,6:1 sobre o verde, o mesmo valor
+   nos dois temas. O ponto de latão é desenhado em CSS, sem glifo de fonte,
+   para não depender de subset de ícone. */
+.cc-natal-selo {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  vertical-align: middle;
+  gap: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--cc-natal-pin);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.cc-natal-selo::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cc-natal-latao);
+}
+
+@media (max-width: 420px) {
+  .cc-natal-selo {
+    font-size: 0.68rem;
+    padding: 0.18rem 0.5rem;
+  }
+}
+
+@media print {
+  .cc-natal::before,
+  .cc-natal::after,
+  .cc-natal-selo {
+    display: none;
+  }
+}

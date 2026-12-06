@@ -359,12 +359,12 @@
 
         <article class="p2-card p2-card--cso">
           <header class="p2-card-head">
-            <span class="p2-chip">Frotas em operação</span>
+            <span class="p2-chip">Frotas em operação · Transportes 1.0.0</span>
             <div class="p2-card-top">
               <span class="p2-card-icon" aria-hidden="true"><i class="bi bi-truck"></i></span>
               <h4 class="p2-card-name">CaraCore CSO</h4>
             </div>
-            <p class="p2-card-sub">Auditoria operacional e governança de frota.</p>
+            <p class="p2-card-sub">Auditoria operacional e governança de frota, com a rotina de entregas no computador da empresa.</p>
           </header>
 
           <div class="p2-block">
@@ -386,6 +386,7 @@
             <ul class="p2-checklist">
               <li>Placa única por veículo, sem duplicidade</li>
               <li>Histórico de km, abastecimento e manutenção</li>
+              <li>Entregas, clientes, equipe, preços e avisos no Transportes</li>
               <li>Lastro operacional para a apuração de CBS/IBS</li>
               <li>Não substitui emissor fiscal nem ERP</li>
             </ul>
@@ -637,26 +638,27 @@
       <details class="p2-details" id="p2-tec-cso">
         <summary>
           <span class="p2-details-title">CaraCore CSO</span>
-          <span class="p2-details-meta">Frotas em produção · Transportes em desenvolvimento</span>
+          <span class="p2-details-meta">Frotas em produção · Transportes 1.0.0 publicado</span>
         </summary>
         <div class="p2-details-body">
           <dl class="p2-spec">
             <dt>Nome</dt>
-            <dd>CSO identifica a linha de operações (logística e transporte); a aplicação publicada hoje é a <strong>Frotas</strong>. É uma camada de auditoria operacional e governança de ativos: <strong>não emite nota fiscal</strong> e não substitui ERP nem contabilidade.</dd>
+            <dd>CSO identifica a linha de operações (logística e transporte), com duas aplicações: a <strong>Frotas</strong>, no navegador, e o <strong>Transportes</strong>, no computador da empresa. A Frotas é camada de auditoria operacional e governança de ativos: <strong>não emite nota fiscal</strong> e não substitui ERP nem contabilidade.</dd>
             <dt>Publicado</dt>
-            <dd><strong>Frotas</strong> em produção desde 06/10/2026: placa única por veículo, quilometragem, km/L, combustível, manutenção, pneus, documentos, exame toxicológico, infrações e custo por km. O histórico por veículo dá lastro operacional à apuração de CBS/IBS. Sem GPS nesta versão.</dd>
+            <dd><strong>Frotas</strong> em produção desde 06/10/2026: placa única por veículo, quilometragem, km/L, combustível, manutenção, pneus, documentos, exame toxicológico, infrações e custo por km. O histórico por veículo dá lastro operacional à apuração de CBS/IBS. Sem GPS nesta versão. <strong>Transportes</strong> com pacote 1.0.0 publicado em 06/12/2026, para Windows, Linux e macOS: organiza entregas, clientes, equipe, preços e avisos do dia a dia no computador da empresa. Preço e condições ainda não estão definidos.</dd>
             <dt>Estabilização</dt>
             <dd>Freeze M1 em 08/11/2026 — consolida o que já está publicado, sem jornada, aplicativo offline ou GPS.</dd>
             <dt>Roadmap</dt>
-            <dd><strong>Transportes + Virtual Tracker</strong> com alvo conjunto em 08/11/2028, sujeito a prova móvel, capacidade e homologação. O Virtual Tracker é capacidade integrada, não um terceiro produto: exige conexão e não tem fila offline.</dd>
+            <dd><strong>Virtual Tracker</strong>, a localização pelo celular do motorista dentro do Transportes, com alvo em 08/11/2028, sujeito a prova móvel, capacidade e homologação. É capacidade integrada, não um terceiro produto: a data não libera entrega automática e acompanhar o veículo exige conexão dos dois lados.</dd>
             <dt>Stack</dt>
             <dd>Frotas: Java 21 · Quarkus · PostgreSQL · Qute/HTMX. Transportes: Quarkus · JavaFX · Vue 3 · SQLite.</dd>
             <dt>Requisitos</dt>
-            <dd>Frotas no navegador, sem instalação. Gestão web somente online; a PWA de gestão offline foi cancelada.</dd>
+            <dd>Frotas no navegador, sem instalação. Gestão web somente online; a PWA de gestão offline foi cancelada. Transportes no computador da empresa, em Windows, Linux ou macOS: o pacote chega compactado e não é instalador.</dd>
           </dl>
           <p class="p2-details-links">
             <a href="https://cso.caracore.com.br/">Aplicação Frotas</a>
-            <a href="https://cso-transp.caracore.com.br/">Transportes + Virtual Tracker</a>
+            <a href="https://cso-transp.caracore.com.br/">Loja CSO · Frotas e Transportes</a>
+            <a href="https://download.caracore.com.br/download.html#cso-transportes">Central de Downloads</a>
             <a href="portfolio.html#caracore-cso">Portfólio</a>
           </p>
         </div>

@@ -39,7 +39,7 @@ window.CARACORE_PLANNING = {
         kind: "desvio",
         title: "CSO · freeze M1: L3 fechado em 04/12/2026",
         lead: "Frotas em produção desde 06/10. O L3 do freeze M1 de 08/11/2026 está fechado em 04/12/2026: o smoke -Full passou na ponta 9808a9c com 515 testes em 97 classes, igual à esteira, e o Railway está online com /q/health UP medido na mesma data.",
-        detail: "Transportes + Virtual Tracker integrado: alvo conjunto 08/11/2028",
+        detail: "Transportes com pacote 1.0.0 publicado em 06/12/2026 · Virtual Tracker integrado: alvo conjunto 08/11/2028",
         tip: "Frotas sem GPS hoje. Integração futura exige prova móvel, capacidade e homologação; histórico somente no desktop.",
         text: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada, sem produto novo. O L3 fecha em 04/12/2026 com as duas pernas medidas: smoke -Full com saída 0 na ponta 9808a9c e 515 testes em 97 classes, o mesmo placar da esteira, e Railway online com deployment de 03/12 concluído e /q/health UP, além de /, /login e /cadastro em 200 medidos em 04/12. Nada de feature na janela: 0 migração Flyway nova, baseline no V34 e o monitoramento reservado em V35+. Ressalva medida: a suíte roda em H2, então o gate não aplica migrações em PostgreSQL. Sem jornada, app offline nem GPS.",
       },
@@ -84,11 +84,11 @@ window.CARACORE_PLANNING = {
         display: "CaraCore CSO",
         icon: "truck",
         kicker: "Produto 03 · Frotas e transporte",
-        status: "Frotas em operação · Transportes em desenvolvimento",
-        milestone: "08/11/2028 · Transportes + VT integrado (alvo conjunto)",
+        status: "Frotas em operação · Transportes com pacote 1.0.0 publicado",
+        milestone: "08/11/2028 · Virtual Tracker integrado ao Transportes (alvo conjunto)",
         priority: "Alta",
         priorityNote: "execução paralela, sem cota de Agent hoje",
-        line: "Frotas roda desde 06/10/2026, sem GPS. Transportes + Virtual Tracker têm alvo conjunto em 08/11/2028, sujeito aos gates INT.",
+        line: "Frotas roda desde 06/10/2026, sem GPS. O Transportes tem o pacote 1.0.0 publicado desde 06/12/2026, no computador da empresa. Localizar o veículo pelo celular, integrado ao Virtual Tracker, tem alvo conjunto em 08/11/2028.",
       },
       ink: {
         display: "CaraCore Ink Agenda",
@@ -192,9 +192,9 @@ window.CARACORE_PLANNING = {
         tag: "Meta 2029",
         when: "30/12/2029",
         title: "Helianto Condominium",
-        ship: "GA do Helianto — e, antes dele, o alvo conjunto de CSO Transportes + Virtual Tracker em 08/11/2028.",
+        ship: "GA do Helianto — e, antes dele, o alvo conjunto do Virtual Tracker integrado ao CSO Transportes em 08/11/2028.",
         impact: "Abre a frente condominial sobre a mesma base de engenharia, sem reabrir o que já está publicado.",
-        depends: "INT-03 fechar a capacidade do Transportes, prova móvel do VT e a cota de 2028–2029 sem on-demand.",
+        depends: "INT-03 fechar a capacidade do Virtual Tracker integrado, prova móvel do VT e a cota de 2028–2029 sem on-demand.",
       },
     ],
 
@@ -210,7 +210,7 @@ window.CARACORE_PLANNING = {
         kind: "Capacidade",
         title: "O CSO executa sem cota de Agent",
         lead: "É produto núcleo, está em 40% e o L3 do freeze M1 foi fechado em 04/12/2026 com medição das duas pernas. O que resta é de fila: a execução segue paralela, sem dono de ciclo.",
-        effect: "O alvo de Transportes em 08/11/2028 depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
+        effect: "O alvo do Virtual Tracker integrado em 08/11/2028 depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
         mitigation: "Dar um ciclo ao CSO em 2027 ou revisar o alvo de 2028 antes de comprometer prazo.",
       },
       {
@@ -237,7 +237,7 @@ window.CARACORE_PLANNING = {
       {
         kind: "Cronograma",
         title: "Datas que dependem de capacidade não medida",
-        lead: "O alvo conjunto de CSO Transportes + Virtual Tracker em 08/11/2028 depende do INT-03, que ainda não fechou o total de sprints.",
+        lead: "O alvo conjunto do Virtual Tracker integrado ao CSO Transportes em 08/11/2028 depende do INT-03, que ainda não fechou o total de sprints.",
         effect: "Se a capacidade não fechar, a data de 2028 escorrega e leva a de 2029 junto.",
         mitigation: "Fechar INT-03 antes de comprometer prazo público.",
       },
@@ -257,11 +257,11 @@ window.CARACORE_PLANNING = {
       },
       {
         term: "Como os marcos são definidos",
-        text: "Marco é uma data pública com três coisas presas a ela: entrega nomeada, impacto esperado e dependências. Nenhuma data desta página é garantia de lançamento: 06/04/2027 é a data do Hub e 08/11/2028 é o alvo do Transportes, sujeito aos gates INT.",
+        text: "Marco é uma data pública com três coisas presas a ela: entrega nomeada, impacto esperado e dependências. Nenhuma data desta página é garantia de lançamento: 06/04/2027 é a data do Hub e 08/11/2028 é o alvo do Virtual Tracker integrado ao Transportes, sujeito aos gates INT.",
       },
       {
         term: "O que significa GA",
-        text: "GA é lançamento estável (general availability): versão com aceite formal de qualidade e suporte assumido. O PDV v4.0.0 é o único núcleo em GA novo, lançado em 08/11/2026; o Hub segue em pré-release e o Transportes do CSO ainda não existe. O Frotas está em produção desde 06/10/2026.",
+        text: "GA é lançamento estável (general availability): versão com aceite formal de qualidade e suporte assumido. O PDV v4.0.0 é o único núcleo em GA novo, lançado em 08/11/2026; o Hub segue em pré-release e o Transportes do CSO tem o pacote 1.0.0 publicado desde 06/12/2026, apresentado como pacote e não como GA. O Frotas está em produção desde 06/10/2026.",
       },
       {
         term: "O que significa pré-release",
@@ -294,7 +294,7 @@ window.CARACORE_PLANNING = {
     sessionsPerWeek: 2,
     onDemand: false,
     verdict:
-      "Envelope de US$ 20/mês até dezembro de 2029, com um produto pesado por ciclo e sem on-demand. A viabilidade do alvo conjunto Transportes + Virtual Tracker depende da prova móvel e da estimativa INT-03; não é prazo garantido.",
+      "Envelope de US$ 20/mês até dezembro de 2029, com um produto pesado por ciclo e sem on-demand. A viabilidade do alvo conjunto do Virtual Tracker integrado depende da prova móvel e da estimativa INT-03; não é prazo garantido.",
     paidNote:
       "A cota não acumula. Mês ocioso ainda é cobrado. Mês cheio não empresta crédito ao seguinte. Tab e autocomplete não entram nesta conta; o que queima o envelope é Agent (Flyway, auth, extract, HTTP).",
     covers: [
@@ -302,7 +302,7 @@ window.CARACORE_PLANNING = {
       { when: "06/04/2027", item: "Hub instalador Windows", spend: "Agent dez/2026–06/04/2027" },
       { when: "29/01/2027", item: "Ink Desktop 2.3.0 (atualização do produto atual)", spend: "5 dias/mês nov/2026–jan/2027; fev–abr voltam ao núcleo; cede ao Hub e ao PDV" },
       { when: "08/04–dez/2027", item: "Sem dono de Agent", spend: "FRO 24/24 já publicado em 06/10" },
-      { when: "Alvo: 08/11/2028", item: "CSO Transportes + Virtual Tracker integrado", spend: "Jan–nov/2028; capacidade a validar em INT-03" },
+      { when: "Alvo: 08/11/2028", item: "Virtual Tracker integrado ao CSO Transportes", spend: "Jan–nov/2028; capacidade a validar em INT-03" },
       { when: "30/12/2029", item: "Helianto Condominium (GA)", spend: "Agent 2029" },
     ],
     queue: [
@@ -311,8 +311,8 @@ window.CARACORE_PLANNING = {
       { period: "09/nov–04/dez/2026", owner: "PDV v4 pós-GA + copy CSO M1" },
       { period: "dez/2026–06/04/2027", owner: "Hub · atualização Ink 2.3.0 até 29/01/2027 (5 dias/mês)" },
       { period: "08/04–dez/2027", owner: "Sem dono · FRO já publicado" },
-      { period: "2028", owner: "CSO Transportes + integração VT, sujeito aos gates INT" },
-      { period: "dez/2028", owner: "Buffer Transportes" },
+      { period: "2028", owner: "Virtual Tracker integrado ao Transportes, sujeito aos gates INT" },
+      { period: "dez/2028", owner: "Buffer da integração do VT" },
       { period: "2029", owner: "Helianto" },
     ],
     notInEnvelope: [
@@ -347,7 +347,7 @@ window.CARACORE_PLANNING = {
     {
       id: "y2028",
       label: "2028",
-      subtitle: "CSO Transportes + Virtual Tracker",
+      subtitle: "Virtual Tracker integrado ao Transportes",
       pct: 6,
       note: "Alvo conjunto 08/11/2028, não GA garantido. Duas aplicações, VT como capacidade integrada. 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); INT-03 fecha o total após baseline e prova móvel. Frotas somente relay E2EE sem ler ou persistir trajetos/envelopes; chave privada, mapa e histórico somente no desktop. Conexão obrigatória, sem fila offline. Perfil a medir: presença 120 s quando necessária e posição 60 s em viagem, não instantânea.",
     },
@@ -356,7 +356,7 @@ window.CARACORE_PLANNING = {
       label: "2029",
       subtitle: "Helianto",
       pct: 0,
-      note: "GA público 30/12/2029. Agent no ano civil 2029, depois do Transportes.",
+      note: "GA público 30/12/2029. Agent no ano civil 2029, depois da integração do Virtual Tracker.",
     },
   ],
 
@@ -569,8 +569,8 @@ window.CARACORE_PLANNING = {
       state: "watch",
       tone: "cso",
       shop: "https://cso-transp.caracore.com.br/",
-      hundred: "Meta em 08/11/2028: Frotas disponível e Transportes + Virtual Tracker integrado homologados — condicionado aos gates INT, sem disponibilidade automática.",
-      now: "Frotas em produção desde 06/10, sem GPS hoje; o L3 do freeze M1 de 08/11/2026 está fechado em 04/12/2026, com smoke -Full em 515 testes na ponta 9808a9c e Railway com /q/health UP. Transportes + VT integrado em desenvolvimento: 0/21 tarefas INT, total de sprints/capacidade pendente em INT-03. Sem contratação antecipada.",
+      hundred: "Meta em 08/11/2028: Frotas disponível e o Virtual Tracker integrado ao Transportes homologado — condicionado aos gates INT, sem disponibilidade automática.",
+      now: "Frotas em produção desde 06/10, sem GPS hoje; o L3 do freeze M1 de 08/11/2026 está fechado em 04/12/2026, com smoke -Full em 515 testes na ponta 9808a9c e Railway com /q/health UP. O Transportes tem o pacote 1.0.0 publicado desde 06/12/2026, com preço e condições ainda não definidos. A integração com o Virtual Tracker está em desenvolvimento: 0/21 tarefas INT, total de sprints/capacidade pendente em INT-03. Sem contratação antecipada.",
       history: [
         { m: "2026-06", p: 30 },
         { m: "2026-07", p: 34 },

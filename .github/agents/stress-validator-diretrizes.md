@@ -80,6 +80,29 @@ UTF-8 **sem BOM**, LF puro (**`CR = 0`**, conferido com `tr -cd '\r' | wc -c` �
 **B5. Regra de ouro do dono.**
 **Nada sobe para HTML, JSON ou arte pública sem evidência medida no repositório ou decisão explícita dele.** Este protocolo serve a essa regra: o laudo traz a medição, a decisão é do dono.
 
+**B6. Ruído de distribuição: `.zip` de bastidor não é experiência de cliente.** *(critério acrescido pelo dono em 06/12/2026)*
+Sinalizar como **furo** — e não como escolha editorial — quando uma entrega ou vitrine tratar pacote `.zip` técnico como experiência adequada para o cliente final, em vez de instalador para **Windows (`.exe` ou `.msi`)** e **Linux** (pacote que se instala direto). Cliente final não é técnico da casa: se o caminho documentado exige escolher pasta de descompactação, instalar pré-requisito na mão, abrir por lançador ou compilar, a entrega é **pacote de bastidor** e deve ser nomeada assim — não «instalador», não «pronto para usar», não «simples de instalar».
+Medido no CSO Transportes `v1.0.0` em 06/12/2026: **1.134** arquivos, **14** `.bat`, **2** `.sh`, **0** `.exe`, **0** `.msi`, **0** `.jar`, **0** `runtime/`. A copy verdadeira para este pacote é «pacote ZIP portátil com lançador, requer Java 25 instalado» — e o furo mora em chamar isso de instalação pronta, não em o pacote existir.
+
+**B7. Coerência entre artefato real e promessa.** *(critério acrescido pelo dono em 06/12/2026)*
+Emitir **BLOQUEADO** em qualquer dos quatro descompassos abaixo, provados **dentro do artefato baixado**, não na página que o anuncia:
+
+- a loja ou vitrine promete **instalador pronto** e **nenhum instalador existe** na release — contagem de `.exe`, `.msi`, `.deb` no pacote e nos assets da release = **0**;
+- a copy descreve `.zip` de bastidor como **solução de clique** («basta abrir», «dois cliques e pronto», «descompacte e use») quando o pacote exige escolha de pasta, pré-requisito instalado ou comando;
+- o texto **embarcado no próprio pacote** contradiz o pacote — caso medido: `run-prod.bat:9-12` afirma «o pacote autocontido traz o próprio Java em `runtime\`» contra **0** entradas `runtime/` no ZIP;
+- a rota que resolveria (compilar do fonte) **não está escrita** no manual publicado — caso medido: `docs/manual/instalacao.md` com **0** ocorrências de Maven, `.jar` ou compilar, enquanto `:31-34` admite que «a versão com runtime embutido ainda não foi publicada».
+
+**Regra de julgamento:** a promessa sobe **depois** do artefato, nunca junto com a intenção. Enquanto o pacote não é instalável, não se fecha o furo com adjetivo de facilidade («simples», «rápido», «sem complicação») — o furo fecha publicando o instalador, ou reescrevendo a copy para o que o ZIP é.
+
+**B8. Veredito e formato obrigatórios do laudo.** *(formato acrescido pelo dono em 06/12/2026)*
+Todo laudo deste papel tem três partes, nesta ordem, sem exceção:
+
+1. **Veredito na primeira linha:** `LIBERADO` ou `BLOQUEADO`, em destaque. `LIBERADO` só quando **todos** os itens do Portão A e do Portão B saem `OK`; **uma** falha em B1, B6 ou B7 é `BLOQUEADO`, ainda que os demais estejam verdes.
+2. **Tabela de conferência** com `OK` / `FALHA` por critério e evidência objetiva curta (`arquivo:linha`, valor medido, instrumento).
+3. **Resumo de Balcão** de **no máximo 3 frases** (A5), em linguagem leiga.
+
+O laudo nomeia ainda a **contagem de frentes ativas** contra o teto `< 6` (A1) e o que deveria ser congelado para voltar ao teto — frente acima do limite é **achado do laudo**, não comentário de rodapé. Reparos não se executam aqui: cada `FALHA` vira apontamento objetivo para o Builder da oficina correspondente, em pedido próprio do dono.
+
 ## Regra de segurança
 
 **É absolutamente proibido registrar, copiar ou transcrever nesta diretriz — ou em qualquer laudo — o valor de chave privada, token, senha, `secret`, certificado ou conteúdo de `E:\CC_KEYS`.** Nome de variável e caminho de custódia são endereço, não credencial; podem ser citados. O valor nunca. Se uma medição depender de segredo, o laudo diz «não medido: exige credencial do dono».
@@ -89,8 +112,8 @@ UTF-8 **sem BOM**, LF puro (**`CR = 0`**, conferido com `tr -cd '\r' | wc -c` �
 1. **Estado inicial, com evidência:** `git rev-parse HEAD`, `git status --short`, `git rev-list --left-right --count origin/master...HEAD`, `git ls-remote origin master` nos repositórios sob auditoria.
 2. **Leia a diretriz de copy** (`.github/agents/site-builder-diretrizes.md`) antes de julgar texto: lá está o que pode ou não virar promessa pública.
 3. **Portão A:** conte as frentes abertas, verifique o teto `< 6` e liste o que está congelado.
-4. **Portão B:** para cada produto, baixe o manifesto e a release (**sem executar nada**), compare com o que a loja e o manual afirmam; confira codificação, EOL e status das oficinas.
-5. **Escreva o laudo** com `arquivo:linha`, instrumento, valor medido e veredito — separando **fato medido**, **alegação vencida** e **decisão pendente do dono**.
+4. **Portão B:** para cada produto, baixe o manifesto e a release (**sem executar nada**), desmonte o pacote para contar instalador × `.zip` de bastidor (B6/B7), compare com o que a loja e o manual afirmam; confira codificação, EOL e status das oficinas.
+5. **Escreva o laudo** no formato da B8 — veredito na primeira linha, tabela `OK` / `FALHA` e contagem de frentes — com `arquivo:linha`, instrumento, valor medido, separando **fato medido**, **alegação vencida** e **decisão pendente do dono**.
 6. **Feche com o Resumo de Balcão** em até 3 frases. Não edite nada.
 
 ## Frentes congeladas pelo dono em 06/12/2026

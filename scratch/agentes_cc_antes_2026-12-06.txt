@@ -1,0 +1,387 @@
+Matriz de Responsabilidades dos Agentes (Operários)
+Dinâmica de Papéis: Builder vs. Validator
+Para garantir a qualidade, integridade e conformidade contínua das entregas dos sistemas, a atuação dos agentes é estruturada em dois papéis complementares e bem definidos:
+
+
++-------------------------------------------------------------------------+
+|                   FLUXO OPERACIONAL E ISOLAMENTO                        |
++-------------------------------------------------------------------------+
+                                     │                                     
+                     [ Christian (Dono do Negocio) ]                       
+                     - Define escopo e objetivos                          
+                     - Aprova entregas finais                             
+                                     │                                     
+                                     ▼                                     
+         ┌───────────────────────────────────────────────────────┐         
+         │                  BUILDER (Construtor)                 │         
+         │  - Atua APENAS na sua oficina/repositorio designado   │         
+         │  - Produz codigo-fonte, builds locais e vitrines      │         
+         │  - Proibido: acessar outros repositorios ou producao │         
+         └───────────────────────────┬───────────────────────────┘         
+                                     │ Artefato gerado                     
+                                     ▼                                     
+         ┌───────────────────────────────────────────────────────┐         
+         │                 VALIDATOR (Validador)                 │         
+         │  - Auditoria tecnica em modo ESTRITAMENTE READ-ONLY   │         
+         │  - Proibido: editar arquivos, acessar E:\CC_KEYS,     │         
+         │    tocar em deploy (Railway) ou emuladores            │         
+         └───────────────────────────┬───────────────────────────┘         
+                                     │                                     
+                   ┌─────────────────┴─────────────────┐                   
+                   │ Aprovado                          │ Requer ajuste     
+                   ▼                                   ▼                   
+       [ Resumo de Balcao ]                [ Devolucao com Apontamento ]   
+       (Ate 3 frases objetivas)            (Retorna para o Builder)        
+
+* Builder (Construtor): Agente encarregado da execução técnica direta, incluindo o desenvolvimento de código, criação de componentes, compilação, configuração de rotas e empacotamento dos artefatos. É o responsável por dar forma às demandas funcionais e técnicas.
+* Validator (Validador): Agente responsável pela revisão rigorosa, testes operacionais, validação de integridade e verificação de conformidade antes da liberação final. Atua como uma camada de garantia de qualidade para assegurar que a entrega atenda a todos os requisitos de estabilidade e segurança.
+Regra de Isolamento de Oficina
+Cada Builder atua exclusivamente no seu repositório/produto de origem. As validações e homologações são executadas em modo estritamente somente leitura pelo respectivo Validator, sendo vedado a qualquer agente o acesso a chaves privadas (E:\CC_KEYS), ambientes de produção/deploy ou repositórios de outros domínios sem ordem explícita.
+Decisão Registrada — Vitrine Unificada CSO (Opção A)
+Fica estabelecida a estrutura da Opção A para a linha CSO:
+* Vitrine Comercial Unificada: caracore-cso-releases atua como a loja/vitrine unificada da família CSO, apresentando lado a lado os dois produtos (CSO Gestão de Frotas e CSO Gestão de Transportes), centralizando downloads, documentação e diretrizes de licenciamento — sob responsabilidade direta do Site Builder (com auditoria do Site Validator).
+* Canais Técnicos de Atualização Isolados: Nos bastidores do gateway (api.caracore.com.br), os canais de atualização permanecem estritamente separados para evitar colisão de versões latest e preservar chaves Ed25519 independentes — sob condução técnica do Release Builder (com auditoria do Release Validator). O canal cso (CSO Gestão de Frotas) aponta para os artefatos de frotas, enquanto o canal transporte (CSO Gestão de Transportes) aponta para o repositório técnico chmulato/caracore-transporte-releases.
+
+
++-------------------------------------------------------------------------+
+|               ARQUITETURA DA LINHA CSO (OPCAO A + HORIZONTE)            |
++-------------------------------------------------------------------------+
+
+
+[ LADO DO CLIENTE / COMERCIAL (Site Builder / Site Validator) ]            
+===========================================================================
+  Vitrine Unificada: caracore-cso-releases (Loja / Apresentacao CSO)       
+  - Apresenta catalogo conjunto, downloads e orientacoes comerciais       
+     ├── Produto: CSO Gestao de Frotas      --> cso.caracore.com.br        
+     └── Produto: CSO Gestao de Transportes --> cso-transp.caracore.com.br 
+
+
+[ LADO TECNICO / BASTIDORES (Release Builder / Release Validator) ]        
+===========================================================================
+  Gateway Central: api.caracore.com.br                                     
+     │                                                                     
+     ├── Canal /releases/transporte/latest                                 
+     │   ├── Repositorio: chmulato/caracore-transporte-releases            
+     │   └── Assinatura: Chave Ed25519 propria (transporte)                
+     │                                                                     
+     └── Canal /releases/cso/latest                                        
+         ├── Hoje: aponta para chmulato/caracore-cso-releases              
+         └── Horizonte 2030 (Desktop Local-First):                         
+             Migra para chmulato/caracore-frota-releases                   
+             com chave Ed25519 propria e segregada                         
+
+Visão Geral por Domínio
+1. Domínio CSO & Releases
+Focado na gestão de transportes, infraestrutura de frota e preparação técnica de pacotes e canais de liberação do ecossistema CSO, gerenciando repositórios de artefatos e canais segregados de distribuição técnica (como caracore-transporte-releases e caracore-api), enquanto a vitrine unificada de apresentação (caracore-cso-releases) é mantida pelo domínio Site.
+
+
++-------------------------------------------------------------------------+
+|                    CADEIA DE PUBLICACAO ASSINADA                        |
++-------------------------------------------------------------------------+
+                                                                           
+  1. [ OFICINA DO BUILDER ]                                                
+     Codigo-fonte local compilado e empacotado (.zip ou binario).          
+                            │                                              
+                            ▼                                              
+  2. [ GERACAO DE HASHES ]                                                 
+     Criacao do arquivo canonicamente verificado SHA256SUMS.txt.           
+                            │                                              
+                            ▼                                              
+  3. [ ASSINATURA OFFLINE ]                                                
+     Assinatura Ed25519 isolada via chaves locais protegidas (E:\CC_KEYS). 
+     (Nunca exposta a builders, validadores ou pipelines web).             
+                            │                                              
+                            ▼                                              
+  4. [ REPOSITORIO DE RELEASES ]                                           
+     Publicacao no GitHub (*-releases) com artefatos, hashes e .sig.       
+                            │                                              
+                            ▼                                              
+  5. [ GATEWAY API ]                                                       
+     api.caracore.com.br serve metadados canonicalizados por canal.        
+                            │                                              
+                            ▼                                              
+  6. [ APP NO CLIENTE FINAL ]                                              
+     Valida a assinatura Ed25519 em tempo real antes de aplicar o update.  
+
+* CSO Transport Builder (caracore-cso-transportes): Construção, testes e empacotamento do sistema CSO Gestão de Transportes.
+* CSO Transport Validator (caracore-cso-transportes): Auditoria somente leitura, testes em árvore congelada e homologação de integridade do CSO Gestão de Transportes.
+* CSO Frota Builder (também referenciado como CSO Builder no repositório caracore-cso-quarkus): Desenvolvimento, manutenção e espelhamento de núcleo do sistema CSO Gestão de Frotas.
+* CSO Frota Validator (também referenciado como CSO Validator no repositório caracore-cso-quarkus): Testes, auditoria e validação funcional do sistema CSO Gestão de Frotas.
+* Release Builder (caracore-api, caracore-transporte-releases e repositórios técnicos *-releases): Orquestração do catálogo canônico de atualizações (AppCatalogo), publicação de releases técnicas e configuração dos canais segregados no gateway (api.caracore.com.br — canais cso e transporte separados).
+* Release Validator (caracore-api, caracore-transporte-releases e repositórios técnicos *-releases): Auditoria de manifestos assinados com chaves Ed25519 independentes por canal técnico, verificação de hashes/sidecars (SHA256SUMS.txt) e homologação dos canais segregados de atualização.
+2. Domínio PDV (Ponto de Venda)
+Especializado nas operações de linha de frente de vendas, garantindo continuous delivery e conformidade fiscal das lojas.
+
+
+* PDV Builder (caracore-pdv / caracore-pdv4): Construção de funcionalidades, builds offline-first e atualizações do sistema CaraCore PDV.
+* PDV Validator (caracore-pdv / caracore-pdv4): Validação de fluxos de venda, regras operacionais, empacotamento e estabilidade do PDV.
+3. Domínio Gaspar, Gasparzinho & Eco
+Dedicado ao desenvolvimento e suporte contínuo dos ecossistemas Gaspar, da versão leve Gasparzinho e da plataforma CaraCore Eco.
+
+
+* Gaspar Builder (caracore-mascote): Desenvolvimento, builds e integração dos recursos do mascote de desktop Gaspar.
+* Gaspar Validator (caracore-mascote): Verificação, testes e garantia de qualidade das entregas do Gaspar.
+* Gasparzinho Builder (caracore-gasparzinho): Desenvolvimento e empacotamento da edição/componente leve Gasparzinho.
+* Gasparzinho Validator (caracore-gasparzinho): Validação funcional, integridade de pacotes e homologação das entregas do Gasparzinho.
+* Eco Builder (caracore-eco): Construção de funcionalidades, aplicativo Android e atualizações do ecossistema CaraCore Eco.
+* Eco Validator (caracore-eco): Validação de processos, verificação de assinatura de atualização (Ed25519) e homologação do CaraCore Eco.
+4. Domínio Site, Hub & Ink
+Responsável pelas plataformas web, barramentos de integração de dados e artefatos do sistema Ink.
+
+
+* Site Builder (caracore-cso-releases, caracore-site, caracore-loja, caracore-retro e blogs): Construção, publicação e atualização das páginas institucionais, loja, vitrine unificada da família CSO e portais web.
+* Site Validator (caracore-cso-releases, caracore-site, caracore-loja, caracore-retro e blogs): Revisão de links, codificação UTF-8, build estático e integridade das publicações web e da vitrine comercial unificada CSO.
+* Hub Builder (caracore-hub): Desenvolvimento de conectores, rotas PUDO e integrações centrais no CaraCore Hub.
+* Hub Validator (caracore-hub): Validação de tráfego, webhooks, payloads e integrações do CaraCore Hub.
+* Ink Builder (caracore-ink / Ink Agenda): Criação, evolução de skins e compilação de artefatos do sistema Ink Agenda.
+* Ink Validator (caracore-ink / Ink Agenda): Revisão técnica, validação de manifestos e homologação das entregas do Ink Agenda.
+* Image Builder (campanhas e mídia visual): Criação e geração de imagens e peças visuais para campanhas de marketing e anúncios no Meta (Facebook), Instagram e Google Ads, atuando em conjunto com o Site Builder no alinhamento da identidade visual e das vitrines da Cara Core Informática.
+* Image Validator (campanhas e mídia visual): Validação de conformidade visual, formatos, proporções/resoluções, diretrizes de marca e adequação às políticas de anúncios do Meta e Google.
+
+
+5. Domínio Governança & Proteção Cognitiva (Portão Anti-Besteira)
+Atua como uma camada transversal de bloqueio ("Portão de Segurança") antes de qualquer abertura de frente, subida em produção, publicação em vitrines ou encaminhamento de demandas ao Dono do Negócio, blindando a operação contra exaustão mental e falhas de conformidade.
+
+
++-------------------------------------------------------------------------+
+|          PORTAO DUPLO DE BLOQUEIO (STRESS & FURO VALIDATOR)             |
++-------------------------------------------------------------------------+
+                                                                           
+                   [ Demanda / Entrega do Builder ]                        
+                                  │                                        
+                                  ▼                                        
+         ┌─────────────────────────────────────────────────┐               
+         │  PORTAO 1: STRESS VALIDATOR (Carga & Foco)      │               
+         │  - Frentes ativas <= 5 a 6 na sessao?           │               
+         │  - Resumo de Balcao <= 3 frases objetivas?      │               
+         │  - Foco nos 4 produtos comerciais centrais?     │               
+         │  - Protege periodo de recuperacao/descanso?     │               
+         └────────────────────────┬────────────────────────┘               
+                   Reprovado      │ Aprovado                               
+             ┌────────────────────┼───────────────────┐                    
+             ▼                                        ▼                    
+    [ BLOQUEIO COGNITIVO ]           ┌─────────────────────────────────┐   
+    (Congela frente ou reduz         │ PORTAO 2: FURO VALIDATOR        │   
+     resumo para 3 frases)           │ (Conformidade & Vitrine)        │   
+                                     │ - 0 promessas falsas na vitrine?│   
+                                     │ - 0 jargoes tecnicos p/ leigo?  │   
+                                     │ - Gateway/Hash/Ed25519 integro? │   
+                                     │ - E:\CC_KEYS & Railway intactos?│   
+                                     └────────────────┬────────────────┘   
+                                               Reprovado │ Aprovado        
+                                        ┌────────────────┴──────┐          
+                                        ▼                       ▼          
+                                 [ BLOQUEIO TECNICO ]    [ LIBERADO ]      
+                                 (Devolve c/ apontamento (Deploy / Subida  
+                                  direto para o Builder)  ou Vitrine OK)   
+
+* Stress Validator (Validador de Estresse, Memória e Orçamento Cognitivo): Validator transversal que atua como backup de memória cognitiva e cognoscitiva humana de Christian, preservando o foco, o contexto operacional e facilitando a retomada de trabalho sem sobrecarga mental. Opera em modo estritamente somente leitura (READ-ONLY) e emite veredito objetivo (LIBERADO ou BLOQUEADO) acompanhado de Resumo de Balcão de até 3 frases. Bloqueia preventivamente a abertura de mais de 5 a 6 frentes/agentes simultâneos na mesma sessão (violação da Regra < 6), dispersões fora dos 4 produtos comerciais prioritários (PDV, CSO Frotas/Transportes, Ink Agenda e Hub), relatórios prolixos e execuções críticas em momentos de cansaço ou repouso. Sinaliza ativamente o ruído e a fricção de entregar pacotes técnicos .zip para o cliente final, exigindo padrões profissionais de instalação limpa para Windows (.exe ou .msi) e Linux, garantindo o fechamento consistente de todas as pontas do ecossistema sem fadiga mental.
+* Furo Validator (Validador de Furos e Conformidade de Entrega): Validator transversal de consistência, promessas e segurança antes de subir ou publicar. Bloqueia antes de subir: promessas de funcionalidades inexistentes nas vitrines; entrega de pacote técnico .zip como se fosse instalador ou forçar o cliente final a processos manuais de descompactação e montagem técnica, quando o objetivo comercial é a distribuição de instaladores profissionais para Windows (.exe ou .msi) e Linux; antecipação de roteirização automática sem implementação; vazamento de jargões técnicos para páginas de clientes; divergências entre canais do gateway (api.caracore.com.br), repositórios *-releases e chaves Ed25519; ausência de CHANGELOG.md, LICENSE ou README.md limpo; e qualquer toque não autorizado em E:\CC_KEYS, oficinas vizinhas ou deploys no Railway.
+
+
+Mapa de Produtos, Canais, Repositórios e Subdomínios
+Linha de Frente Comercial (Meta 100 Clientes)
+Produtos comerciais prioritários com distribuição controlada, canais canônicos e chaves de segurança dedicadas:
+
+
+* CaraCore PDV: Oficina caracore-pdv / caracore-pdv4 | Releases chmulato/caracore-pdv-releases | Canal pdv / pdv-v4 | URL pdv.caracore.com.br | Chave em E:\CC_KEYS\pdv.
+* CSO Gestão de Frotas: Oficina caracore-cso-quarkus | Vitrine caracore-cso-releases | Canal cso | URL cso.caracore.com.br | Chave em E:\CC_KEYS\cso (Horizonte 2030: caracore-frota-releases).
+* CSO Gestão de Transportes: Oficina caracore-cso-transportes | Releases chmulato/caracore-transporte-releases | Canal transporte | URL cso-transp.caracore.com.br | Chave em E:\CC_KEYS\transporte.
+* Ink Agenda: Oficina caracore-ink | Releases chmulato/caracore-ink-releases | Canal ink | URL ink.caracore.com.br | Chave em E:\CC_KEYS\ink.
+* CaraCore Hub: Oficina caracore-hub | Repositório chmulato/caracore-hub | Canal hub | URL hub.caracore.com.br | Chave em E:\CC_KEYS\hub.
+
+
+Ecossistema & Utilitários Gratuitos
+Projetos e utilitários auxiliares abertos ou comunitários:
+
+
+* Gaspar (Mascote Desktop): Oficina caracore-mascote | Releases chmulato/caracore-mascote-releases | Canal gaspar | Chave em E:\CC_KEYS\gaspar.
+* Gasparzinho: Oficina caracore-gasparzinho | Releases chmulato/caracore-gasparzinho-releases | Canal gasparzinho | Chave em E:\CC_KEYS\gasparzinho.
+* CaraCore Eco: Oficina caracore-eco | Releases chmulato/caracore-eco-releases | Canal eco | Chave em E:\CC_KEYS\eco.
+
+
+Regras de Ouro de Governança (Anti-Furo Cognitivo)
+* Linguagem de Vitrine e Entrega Profissional ao Cliente Final: Repositórios e páginas públicas voltadas ao cliente final (como caracore-cso-releases, caracore-transporte-releases, caracore-site e caracore-loja) devem utilizar português claro e acessível, sem jargões técnicos internos. A entrega comercial na loja/vitrine deve visar instalação simples, fluida e profissional em Windows (.exe ou .msi) e Linux, sendo terminantemente proibido exigir montagem técnica ou compilação de pacote .zip pelo usuário leigo, bem como anunciar recursos inexistentes ou antecipados (como rotular arquivos compactados como instaladores prontos ou prometer módulos de roteirização automática antes de sua efetiva disponibilização).
+* Protocolo Padrão de Ordem e Isolamento: Toda ordem de serviço enviada a um agente deve especificar explicitamente o repositório/oficina autorizado. Qualquer acesso a chaves privadas em E:\CC_KEYS, execuções de deploy não supervisionadas e modificações em oficinas vizinhas são estritamente vetadas. Toda entrega deve obrigatoriamente se encerrar com um Resumo de Balcão conciso de no máximo 3 frases.
+Orçamento Cognitivo e Limite de Interações (Regra < 6)
+Para sustentar a alta velocidade e a precisão técnica sem sobrecarga mental ou diluição de foco, a governança operacional da Cara Core Informática adota como diretriz estrutural o controle rígido do orçamento cognitivo e a blindagem contra a complexidade combinatória. Nesse arranjo, o Stress Validator atua como backup de memória cognitiva e cognoscitiva humana de Christian, guardião do ritmo operacional e da retenção de contexto, identificando pontas soltas, divergências conceituais e inconsistências de memória antes que se tornem retrabalho. Isso assegura que Christian mantenha a mente livre de sobrecarga e consiga fechar todos os pontos do ecossistema com previsibilidade, clareza e sustentabilidade técnica.
+A Matemática do Baixo Esforço Cognitivo (Lei de Brooks e Regra das Células < 6)
+Em sistemas abertos de trabalho, o número de canais potenciais de comunicação entre pares cresce de forma quadrática segundo a fórmula clássica C = n(n - 1) / 2, onde n representa os participantes ativos. Esse crescimento expõe o risco imediato de estresse e perda de foco se a topologia não for deliberadamente contida:
+* 3 nós (Dono do Negócio + Builder + Validator) = 3 interações: O triângulo limpo e ideal de execução direta, auditoria independente e aprovação executiva sem fricção.
+* 5 nós = 10 interações: Limite confortável de agilidade simultânea sob supervisão direta.
+* 6 nós = 15 interações: Ponto de virada crítico onde o esforço de coordenação, alinhamento e context-switching passa a consumir mais energia do que a própria entrega.
+* 24 agentes catalogados em malha aberta = 276 interações: Cenário de paralisia analítica e colapso mental se todos operassem comunicando-se de forma cruzada (daí a necessidade estrita do teto operacional de no máximo 5 a 6 frentes ativas).
+
+
++-------------------------------------------------------------------------+
+|          TOPOLOGIA ESTRELA E CELULAS ISOLADAS (< 6 NOS ATIVOS)         |
++-------------------------------------------------------------------------+
+
+
+ 1. CELULA TRIANGULAR DE ENTREGA (3 nos / 3 canais por oficina):
+
+
+                  [ Christian (Dono do Negocio) ]
+                             ▲       ▲
+         Ordem / Escopo     │       │ Resumo de Balcao
+                            ▼       ▼
+                    [ BUILDER ] <---> [ VALIDATOR ]
+                              Auditoria Read-Only
+
+
+ 2. TOPOLOGIA ESTRELA GERAL (Canais estritamente lineares n - 1):
+
+
+                          [ Christian ]
+                    ┌───────┼───────┬───────┐
+                    ▼       ▼       ▼       ▼
+                 [ PDV ] [ CSO ] [ Ink ] [ Hub ]   <-- Maximo 4 frentes ativas
+                    │       │       │       │
+                    x       x       x       x      <-- SEM MALHA CRUZADA
+                 (Oficinas isoladas nunca conversam diretamente entre si)
+
+
+ 3. TETO OPERACIONAL SIMULTANEO:
+    - Maximo de 4 produtos comerciais na linha de frente (6 interacoes comerciais).
+    - Maximo de 5 a 6 frentes ou agentes mobilizados na mesma sessao de trabalho.
+
+Regras Práticas Anti-Estresse no Dia a Dia
+* Teto Estrito de Frentes Concorrentes e Fechamento de Pontas: Nunca acionar ou manter abertas mais de 5 a 6 frentes/agentes na mesma sessão. O Stress Validator monitora ativamente as frentes ativas para prevenir sobrecarga e dispersão: qualquer nova demanda exige consolidar, fechar as pontas abertas ou congelar uma frente em andamento antes de abrir a próxima.
+* Sintetização Obrigatória via Resumo de Balcão: Toda conclusão de ciclo deve ser reportada em no máximo 3 frases concisas e conclusivas, proibindo a transferência de logs brutos, dumps extensos ou relatórios prolixos para o Dono do Negócio.
+* Preservação de Fronteiras Cognitivas: Manter isolamento estrito entre o trabalho técnico concentrado nas oficinas, a visão executiva e comercial da Cara Core e os períodos de descanso e recuperação pessoal.
+
+
+Tabela Detalhada de Agentes
+
+
+
+
+
+
+Nome do Agente
+	Domínio
+	Papel
+	Repositório / Oficina
+	Responsabilidades Principais
+	CSO Transport Builder
+	CSO & Releases
+	Builder
+	caracore-cso-transportes
+	Construção, testes e empacotamento do sistema CSO Gestão de Transportes.
+	CSO Transport Validator
+	CSO & Releases
+	Validator
+	caracore-cso-transportes
+	Auditoria somente leitura, testes em árvore congelada e homologação de integridade do CSO Gestão de Transportes.
+	CSO Frota Builder
+	CSO & Releases
+	Builder
+	caracore-cso-quarkus
+	Desenvolvimento, manutenção e espelhamento de núcleo do sistema CSO Gestão de Frotas (também referenciado como CSO Builder).
+	CSO Frota Validator
+	CSO & Releases
+	Validator
+	caracore-cso-quarkus
+	Testes, auditoria e validação funcional do sistema CSO Gestão de Frotas (também referenciado como CSO Validator).
+	Release Builder
+	CSO & Releases
+	Builder
+	caracore-api, caracore-transporte-releases e repositórios técnicos *-releases
+	Orquestração do catálogo canônico (AppCatalogo), preparação de releases técnicas e roteamento do gateway (api.caracore.com.br) para canais segregados (cso e transporte).
+	Release Validator
+	CSO & Releases
+	Validator
+	caracore-api, caracore-transporte-releases e repositórios técnicos *-releases
+	Auditoria de manifestos com chaves Ed25519 segregadas por canal, conferência de hashes (SHA256SUMS.txt) e homologação dos canais técnicos de atualização cso e transporte.
+	PDV Builder
+	PDV
+	Builder
+	caracore-pdv / caracore-pdv4
+	Construção de funcionalidades, builds offline-first e atualizações do sistema CaraCore PDV.
+	PDV Validator
+	PDV
+	Validator
+	caracore-pdv / caracore-pdv4
+	Validação de fluxos de venda, regras operacionais, empacotamento e estabilidade do PDV.
+	Gaspar Builder
+	Gaspar & Eco
+	Builder
+	caracore-mascote
+	Desenvolvimento, builds e integração dos recursos do mascote de desktop Gaspar.
+	Gaspar Validator
+	Gaspar & Eco
+	Validator
+	caracore-mascote
+	Verificação, testes e garantia de qualidade das entregas do Gaspar.
+	Gasparzinho Builder
+	Gaspar & Eco
+	Builder
+	caracore-gasparzinho
+	Desenvolvimento e empacotamento da edição/componente leve Gasparzinho.
+	Gasparzinho Validator
+	Gaspar & Eco
+	Validator
+	caracore-gasparzinho
+	Validação funcional, integridade de pacotes e homologação das entregas do Gasparzinho.
+	Eco Builder
+	Gaspar & Eco
+	Builder
+	caracore-eco
+	Construção de funcionalidades, aplicativo Android e atualizações do ecossistema CaraCore Eco.
+	Eco Validator
+	Gaspar & Eco
+	Validator
+	caracore-eco
+	Validação de processos, verificação de assinatura de atualização (Ed25519) e homologação do CaraCore Eco.
+	Site Builder
+	Site, Hub & Ink
+	Builder
+	caracore-cso-releases, caracore-site, caracore-loja, caracore-retro e blogs
+	Construção, publicação e atualização das páginas institucionais, loja, vitrine unificada da família CSO e portais web.
+	Site Validator
+	Site, Hub & Ink
+	Validator
+	caracore-cso-releases, caracore-site, caracore-loja, caracore-retro e blogs
+	Revisão de links, codificação UTF-8, build estático e integridade das publicações web e da vitrine unificada CSO.
+	Hub Builder
+	Site, Hub & Ink
+	Builder
+	caracore-hub
+	Desenvolvimento de conectores, rotas PUDO e integrações centrais no CaraCore Hub.
+	Hub Validator
+	Site, Hub & Ink
+	Validator
+	caracore-hub
+	Validação de tráfego, webhooks, payloads e integrações do CaraCore Hub.
+	Ink Builder
+	Site, Hub & Ink
+	Builder
+	caracore-ink / Ink Agenda
+	Criação, evolução de skins e compilação de artefatos do sistema Ink Agenda.
+	Ink Validator
+	Site, Hub & Ink
+	Validator
+	caracore-ink / Ink Agenda
+	Revisão técnica, validação de manifestos e homologação das entregas do Ink Agenda.
+	Image Builder
+	Site, Hub & Ink
+	Builder
+	campanhas e mídia visual
+	Criação e geração das imagens e peças visuais das campanhas no Meta (Facebook), Instagram e Google, trabalhando em conjunto com o Site Builder na identidade visual e vitrines da Cara Core Informática.
+	Image Validator
+	Site, Hub & Ink
+	Validator
+	campanhas e mídia visual
+	Validação de dimensões, qualidade visual, diretrizes de marca e conformidade com as políticas de anúncios do Meta e Google.
+	Stress Validator
+	
+
+	Validator
+	Transversal (todas as frentes)
+	Backup de memória cognitiva/cognoscitiva humana de Christian e auditoria preventiva: atua em modo estritamente READ-ONLY preservando contexto, clareza de foco e retomada sem sobrecarga. Emite veredito objetivo (LIBERADO ou BLOQUEADO) com Resumo de Balcão (<= 3 frases); bloqueia abertura > 5-6 frentes simultâneas, dispersão fora dos 4 produtos centrais e trabalho crítico em cansaço; sinaliza o ruído de entregar pacote técnico .zip para o cliente final em vez de instalador profissional para Windows (.exe/.msi) e Linux, garantindo o fechamento seguro de todos os pontos do ecossistema.
+	Furo Validator
+	
+
+	Validator
+	Transversal (todas as entregas e vitrines)
+	Auditoria de consistência e conformidade antes de subir: bloqueia promessas falsas na vitrine, jargões internos para leigos e a entrega de pacote .zip exigindo montagem técnica pelo cliente leigo (garantindo foco em instaladores profissionais para Windows e Linux); fiscaliza divergência de gateway/canal/hash/chave Ed25519 e toques não autorizados em E:\CC_KEYS/Railway/outras oficinas.

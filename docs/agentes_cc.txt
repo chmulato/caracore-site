@@ -99,7 +99,8 @@ COMO LER ESTE ARQUIVO
   um arquivo. Onde existe mais de um, o mais específico ganha.
 
   A) caracore-site/docs/agentes_cc.txt ............ este arquivo — catálogo de
-     funções e possessões. NÃO versionado. NÃO publicado (404 no ar).
+     funções e possessões. Versionado e publicado em 06/12/2026 no commit
+     dcc7509; a URL https://caracore.com.br/docs/agentes_cc.txt responde 200.
   B) caracore-site/.github/agents/site-builder-diretrizes.md
      7.497 B · 64 linhas · commit 90cd611 — diretriz de copy do Site Builder
      (tese local-first, tíquete R$ 79,90, regra de ouro da evidência, janelas de MR).

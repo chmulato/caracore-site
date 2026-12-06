@@ -1,0 +1,645 @@
+CARA CORE INFORMÁTICA — MEMÓRIA LOCAL DOS AGENTES (OPERÁRIOS DO ECOSSISTEMA)
+Arquivo: caracore-site/docs/agentes_cc.txt
+Reorganizado em 06/12/2026. Fonte de verdade das funções: este arquivo.
+Fonte de verdade do estado dos produtos: caracore-site/AGENTS.md + docs/ECOSYSTEM_MEMORIA.md.
+
+COMO LER ESTE ARQUIVO
+  §1  Os dois papéis (Builder × Validator) e o fluxo operacional
+  §2  Onde mora a regra de cada agente (índice de arquivos, medido)
+  §3  Tabela dos 24 agentes — 23 nomes vivos + o perfil executável do Retrô
+  §4  Posse por repositório — os 38 do workspace, com dono nomeado e dono proposto
+  §5  Produtos prioritários, canais do gateway e custódia de chaves
+  §6  Protocolo de ordem de serviço e formato do laudo
+  §7  Estado vivo por agente (06/12/2026) — quem tem trabalho pendente e onde
+  §8  Regras de ouro e orçamento cognitivo (Regra < 6)
+  §9  O que mudou nesta reorganização e o que fica por decidir do dono
+
+
+§0 — FICHA DESTE ARQUIVO (medido em 06/12/2026)
+
+  Antes da reorganização: 31.274 B · 387 linhas de conteúdo · CR 386 (CRLF puro,
+                          a última linha sem quebra) · BOM EF BB BF presente ·
+                          0 caracteres U+FFFD · 124 linhas com TAB (a tabela tinha
+                          colapsado em um campo por linha) · 5 caixas-título ASCII
+                          · 24 agentes catalogados
+  Depois (medido no arquivo final, §9): ver "Depois desta reorganização".
+  Título anterior: "Matriz de Responsabilidades dos Agentes (Operários)" — o
+                  bloco de domínio 1 a 5 era a espinha do arquivo; os cinco
+                  escopos voltaram literais em §3 nesta reorganização.
+  Cópia do antes: scratch/agentes_cc_antes_2026-12-06.txt (30.886 B · 387 linhas ·
+                          0 CR · sem BOM), reconstruída do registro da sessão
+                          porque o arquivo NÃO estava no git. Fidelidade de
+                          conteúdo, não de bytes: a cópia perdeu BOM e CR na
+                          reconstrução.
+  Versionamento: medido em 06/12/2026 antes deste lote — NUNCA tinha sido
+                 commitado ("git status --porcelain" devolvia
+                 "?? docs/agentes_cc.txt") e a URL pública respondia 404. O lote
+                 de publicação do mesmo dia commitou e empurrou este caminho. O
+                 Pages da matriz é build_type "legacy" com fonte "master /", então
+                 a raiz versionada é publicada; a prova do corpo servido fica na
+                 linha de 2026-12-06 do changelog em docs/ECOSYSTEM_MEMORIA.md.
+  Ponteiros: AGENTS.md e docs/ECOSYSTEM_MEMORIA.md tinham 0 menções a este arquivo
+             em 06/12/2026 (documento órfão). O lote de publicação do mesmo dia
+             abriu os dois: §7 de AGENTS.md e a linha de 2026-12-06 do changelog
+             em docs/ECOSYSTEM_MEMORIA.md.
+  Convenção de EOL do repositório: .gitattributes:1 "* text=auto eol=lf".
+             Este arquivo passou a LF puro sem BOM para bater com a regra da casa.
+
+
+§1 — DINÂMICA DE PAPÉIS: BUILDER × VALIDATOR
+
+  Builder (Construtor): execução técnica direta — código, componentes, compilação,
+  configuração de rotas e empacotamento dos artefatos. Dá forma à demanda.
+
+  Validator (Validador): revisão rigorosa, testes operacionais, validação de
+  integridade e verificação de conformidade antes da liberação. Camada de garantia.
+  Atua em modo ESTRITAMENTE READ-ONLY.
+
++-------------------------------------------------------------------------+
+|                   FLUXO OPERACIONAL E ISOLAMENTO                         |
++-------------------------------------------------------------------------+
+                                     │
+                     [ Christian (Dono do Negocio) ]
+                     - Define escopo e objetivos
+                     - Aprova entregas finais
+                                     │
+                                     ▼
+         ┌───────────────────────────────────────────────────────┐
+         │                  BUILDER (Construtor)                 │
+         │  - Atua APENAS na sua oficina/repositorio designado   │
+         │  - Produz codigo-fonte, builds locais e vitrines      │
+         │  - Proibido: acessar outros repositorios ou producao  │
+         └───────────────────────────┬───────────────────────────┘
+                                     │ Artefato gerado
+                                     ▼
+         ┌───────────────────────────────────────────────────────┐
+         │                 VALIDATOR (Validador)                 │
+         │  - Auditoria tecnica em modo ESTRITAMENTE READ-ONLY   │
+         │  - Proibido: editar arquivos, acessar E:\CC_KEYS,     │
+         │    tocar em deploy (Railway) ou emuladores            │
+         └───────────────────────────┬───────────────────────────┘
+                                     │
+                   ┌─────────────────┴─────────────────┐
+                   │ Aprovado                          │ Requer ajuste
+                   ▼                                   ▼
+       [ Resumo de Balcao ]                [ Devolucao com Apontamento ]
+       (Ate 3 frases objetivas)            (Retorna para o Builder)
+
+  REGRA DE ISOLAMENTO DE OFICINA
+  Cada Builder atua exclusivamente no seu repositório/produto de origem. As
+  validações e homologações são executadas em modo estritamente somente leitura
+  pelo respectivo Validator. É vedado a qualquer agente o acesso a chaves
+  privadas (E:\CC_KEYS), a ambientes de produção/deploy ou a repositórios de
+  outros domínios sem ordem explícita do dono.
+
+
+§2 — ONDE MORA A REGRA DE CADA AGENTE (índice medido em 06/12/2026)
+
+  Os agentes não têm definição espalhada por e-mail nem por chat: cada papel tem
+  um arquivo. Onde existe mais de um, o mais específico ganha.
+
+  A) caracore-site/docs/agentes_cc.txt ............ este arquivo — catálogo de
+     funções e possessões. NÃO versionado. NÃO publicado (404 no ar).
+  B) caracore-site/.github/agents/site-builder-diretrizes.md
+     7.497 B · 64 linhas · commit 90cd611 — diretriz de copy do Site Builder
+     (tese local-first, tíquete R$ 79,90, regra de ouro da evidência, janelas de MR).
+  C) caracore-site/.github/agents/stress-validator-diretrizes.md
+     14.139 B · 143 linhas · commit 3364736 (06/12/2026) — Portão A (A1 carga
+     cognitiva, A2 Brooks, A3 produtos prioritários, A4 ponto de retomada, A5
+     balcão) e Portão B (B1 promessa falsa, B2 vitrine unificada, B3 higiene de
+     arquivo, B4 lastmod, B5 regra de ouro do dono, B6 ruído de ZIP, B7 artefato
+     × promessa, B8 veredito e formato). OS DOIS PORTÕES TÊM UM EXECUTOR: os
+     passos 3 e 4 da mesma diretriz (:114-115) mandam o Stress Validator rodar A
+     e B, e a linha :100 exige um único veredito cobrindo os dois. Não existe
+     arquivo de diretriz nem perfil de runtime para um segundo executor.
+  D) caracore-retro/.github/agents/qa-homologacao.agent.md
+     4.998 B · 67 linhas · commit a91460b (2026-10-12) — PERFIL EXECUTÁVEL
+     "QA — Homologação do Site". Único agente do ecossistema com arquivo de
+     definição de runtime. Só leitura, reporta evidência, não corrige.
+  E) caracore-retro/.agents/AGENTS.md (13.970 B · 84 linhas) e
+     caracore-personal/.agents/AGENTS.md (21.249 B · 195 linhas) — convenções
+     que o perfil (D) lê. Fora do núcleo CSO/PDV/Ink/Hub.
+
+  ARMADILHA CONHECIDA: o Pages da matriz é build_type "legacy" com fonte
+  "master /" e NÃO serve .github/ — os 4 URLs sob .github/ respondem 404 com
+  corpo de 3.182 B, enquanto .gitignore e .cursor/rules/*.mdc respondem 200
+  (medido 06/12/2026). Os arquivos (B) e (C) são legíveis no repositório
+  (público), não no domínio. Diretório de ponto não é exclusão automática.
+
+
+§3 — TABELA DOS 24 AGENTES (23 nomes vivos + o perfil executável do Retrô)
+
+  Domínio CSO & Releases
+  Escopo: gestão de transportes, infraestrutura de frota e preparação técnica
+  de pacotes e canais de liberação do ecossistema CSO, gerenciando os
+  repositórios de artefatos e os canais segregados de distribuição técnica
+  (caracore-transporte-releases e caracore-api). A vitrine unificada de
+  apresentação (caracore-cso-releases) é mantida pelo domínio Site.
+  | Agente                | Papel    | Repositório                                      | Responsabilidade |
+  |-----------------------|----------|--------------------------------------------------|------------------|
+  | CSO Builder Transport   | Builder   | caracore-cso-transportes                       | Construção, testes e empacotamento do CSO Gestão de Transportes. |
+  | CSO Validator Transport | Validator | caracore-cso-transportes                       | Auditoria somente leitura, testes em árvore congelada, homologação de integridade do Transportes. |
+  | CSO Builder Frota       | Builder   | caracore-cso-quarkus                           | Desenvolvimento, manutenção e espelhamento de núcleo do CSO Gestão de Frotas. |
+  | CSO Validator Frota     | Validator | caracore-cso-quarkus                           | Testes, auditoria e validação funcional do CSO Gestão de Frotas. |
+  | Release Builder       | Builder  | caracore-api, caracore-transporte-releases, repositórios técnicos *-releases | Orquestração do catálogo canônico (AppCatalogo), publicação de releases técnicas, roteamento dos canais segregados cso e transporte no gateway. |
+  | Release Validator     | Validator | caracore-api, caracore-transporte-releases, repositórios técnicos *-releases | Auditoria de manifestos com Ed25519 segregada por canal, conferência de SHA256SUMS.txt e sidecars, homologação dos canais técnicos. |
+
+  GRAFIA CANÔNICA DO PAR DO CSO (unificada neste arquivo em 06/12/2026): o nome
+  carrega o papel primeiro e o qualificador da linha depois — CSO Builder
+  Transport · CSO Validator Transport · CSO Builder Frota · CSO Validator Frota.
+  É a forma que as duas oficinas já grafam: "CSO Builder Transport" e
+  "CSO Validator Transport" em caracore-cso-transportes/AGENTS.md:58-60 e
+  docs/qa/ACHADOS_RC_2026-11-29.md:29-31; "CSO Builder Frota" e
+  "CSO Validator Frota" em caracore-cso-quarkus/AGENTS.md:62-63.
+  Duas divergências ficam FORA deste arquivo, cada uma em pedido próprio ao
+  Builder da oficina: (a) "CSO Builder Transporte" em
+  caracore-cso-quarkus/AGENTS.md:66 — grafia singular sem o qualificador medido
+  na oficina dona do papel; (b) o apelido curto "CSO Builder" / "CSO Validator",
+  sem qualificador, que a linha de baixo registrava como apelido da frota.
+  Medido hoje, a substring "CSO Builder" aparece 34 vezes e "CSO Validator" 36 no
+  workspace, com e sem qualificador, e solta nomeia dois pares diferentes
+  conforme o repositório — é ruído, não nome. O catálogo deixa de a grafar.
+
+  Domínio PDV
+  Escopo: operações de linha de frente de vendas, garantindo continuous
+  delivery e conformidade fiscal das lojas.
+  | Agente        | Papel    | Repositório            | Responsabilidade |
+  |---------------|----------|------------------------|------------------|
+  | PDV Builder   | Builder  | caracore-pdv / caracore-pdv4 | Construção de funcionalidades, builds offline-first e atualizações do CaraCore PDV. |
+  | PDV Validator | Validator | caracore-pdv / caracore-pdv4 | Validação de fluxos de venda, regras operacionais, empacotamento e estabilidade do PDV. |
+
+  Domínio Gaspar, Gasparzinho & Eco
+  Escopo: desenvolvimento e suporte contínuo dos ecossistemas Gaspar, da
+  versão leve Gasparzinho e da plataforma CaraCore Eco.
+  | Agente                | Papel     | Repositório          | Responsabilidade |
+  |-----------------------|-----------|----------------------|------------------|
+  | Gaspar Builder        | Builder   | caracore-mascote     | Desenvolvimento, builds e integração do mascote de desktop Gaspar. |
+  | Gaspar Validator      | Validator | caracore-mascote     | Verificação, testes e qualidade das entregas do Gaspar. |
+  | Gasparzinho Builder   | Builder   | caracore-gasparzinho | Desenvolvimento e empacotamento da edição leve Gasparzinho. |
+  | Gasparzinho Validator | Validator | caracore-gasparzinho | Validação funcional, integridade de pacotes e homologação do Gasparzinho. |
+  | Eco Builder           | Builder   | caracore-eco         | Funcionalidades, aplicativo Android e atualizações do CaraCore Eco. |
+  | Eco Validator         | Validator | caracore-eco         | Validação de processos, verificação de assinatura Ed25519 e homologação do Eco. |
+
+  Domínio Site, Hub & Ink
+  Escopo: plataformas web, barramentos de integração de dados e artefatos do
+  sistema Ink.
+  | Agente          | Papel     | Repositório                                                       | Responsabilidade |
+  |-----------------|-----------|-------------------------------------------------------------------|------------------|
+  | Site Builder    | Builder   | caracore-cso-releases, caracore-site, caracore-loja, caracore-retro, blogs | Construção, publicação e atualização das páginas institucionais, da loja central, da vitrine unificada da família CSO e dos portais web. |
+  | Site Validator  | Validator | caracore-cso-releases, caracore-site, caracore-loja, caracore-retro, blogs | Revisão de links, codificação UTF-8, build estático e integridade das publicações web e da vitrine CSO. |
+  | Hub Builder     | Builder   | caracore-hub                                                      | Conectores, rotas PUDO e integrações do CaraCore Hub. |
+  | Hub Validator   | Validator | caracore-hub                                                      | Validação de tráfego, webhooks, payloads e integrações do Hub. |
+  | Ink Builder     | Builder   | caracore-ink / Ink Agenda                                         | Criação, evolução de skins e compilação de artefatos do Ink Agenda. |
+  | Ink Validator   | Validator | caracore-ink / Ink Agenda                                         | Revisão técnica, validação de manifestos e homologação do Ink Agenda. |
+  | Image Builder   | Builder   | campanhas e mídia visual                                          | Artes e peças visuais para Meta, Instagram e Google Ads, junto com o Site Builder na identidade das vitrines. |
+  | Image Validator | Validator | campanhas e mídia visual                                          | Conformidade visual, formatos, proporções, diretrizes de marca e políticas de anúncio do Meta e do Google. |
+
+  Governança & Proteção Cognitiva (transversais, um executor nos dois portões)
+  Escopo: camada transversal de bloqueio ("Portão de Segurança") antes de
+  qualquer abertura de frente, subida em produção, publicação em vitrine ou
+  encaminhamento de demandas ao Dono do Negócio, blindando a operação contra
+  exaustão mental e falhas de conformidade. Os dois portões são rodados pelo
+  mesmo agente e fecham num único veredito.
+  | Agente            | Papel     | Escopo                        | Responsabilidade |
+  |-------------------|-----------|-------------------------------|------------------|
+  | Stress Validator  | Validator | todas as frentes              | Executor dos DOIS portões da mesma diretriz (.github/agents/stress-validator-diretrizes.md). PORTÃO A — Orçamento cognitivo e ponto de retomada (:22-59): READ-ONLY, veredito LIBERADO/BLOQUEADO, balcão de até 3 frases, trava mais de 5-6 frentes simultâneas, dispersão fora dos produtos prioritários e trabalho crítico em cansaço. PORTÃO B — Conformidade de lojas e releases, Zero Furo (:60-82): promessas falsas, jargão para leigo, ZIP vendido como instalador, divergência gateway × releases × chave Ed25519, ausência de README/CHANGELOG/LICENSE limpos e toque não autorizado em E:\CC_KEYS, Railway ou oficinas vizinhas. Também é o backup de memória cognitiva do Christian nas frentes sem Validator próprio e sinaliza o ruído de entregar ZIP de bastidor ao cliente final em vez de instalador profissional. |
+
+  Nota de aposentação: «Furo Validator» deixa de existir como agente. A linha
+  que o nomeava era a ÚNICA ocorrência do nome em todo o workspace (1, medida
+  06/12/2026): sem arquivo de diretriz em .github/agents/ nem em
+  workspace/.qoder/agents/, sem perfil executável em
+  workspace/.qoder/profiles/available/ e citado por 0 AGENTS.md de oficina. O
+  que ele descrevia é o Portão B da diretriz do Stress Validator
+  (.github/agents/stress-validator-diretrizes.md:60-82), executado pelo mesmo
+  agente nos passos 3 e 4 (:114-115) e fechado num veredito único cobrindo A e
+  B (:100). O portão continua no fluxo; saiu o nome duplicado, que fazia o
+  catálogo prometer dois executores onde a governança tem um.
+
+  Perfil executável fora da célula Builder × Validator
+  | Agente                  | Papel     | Repositório    | Responsabilidade |
+  |-------------------------|-----------|----------------|------------------|
+  | QA — Homologação do Site | Validator (read-only) | caracore-retro | Perfil de agente definido em arquivo (ver §2-D). Homologa visual, responsivo, funcional, acessibilidade, links e SEO do blog Retrô; reporta reproducible achados sem alterar o site. |
+
+
+§4 — POSSE POR REPOSITÓRIO (os 38 repositórios git do workspace, medidos 06/12/2026)
+
+  Cobertura antes desta reorganização: 15 nomeados · 23 sem dono no documento.
+  NEM = nomeado no documento original. PROP = dono proposto em 06/12/2026, à
+  confirmação do dono; frente congelada não abre agente agora.
+
+  | Repositório                  | Dono            | Situação da posse |
+  |------------------------------|-----------------|-------------------|
+  | caracore-site                | Site Builder    | NEM (matriz institucional) |
+  | caracore-loja                | Site Builder    | NEM (Central de Downloads) |
+  | caracore-cso-releases        | Site Builder    | NEM (vitrine unificada CSO, Opção A) |
+  | caracore-retro               | Site Builder    | NEM (blog Retrô) |
+  | caracore-wiki                | Site Builder    | PROP — LACUNA: a wiki não aparecia em nenhuma linha do catálogo e é superfície publicada |
+  | caracore-personal            | Site Builder    | PROP — coberto de fato pelo termo "blogs", sem nome próprio |
+  | caracore-cso-transportes     | CSO Builder Transport | NEM |
+  | caracore-cso-quarkus         | CSO Builder Frota     | NEM |
+  | caracore-api                 | Release Builder       | NEM (spec do gateway) |
+  | caracore-transporte-releases | Release Builder       | NEM (canal transporte) |
+  | caracore-pdv                 | PDV Builder           | NEM |
+  | caracore-pdv-releases        | PDV Builder           | NEM (loja Java) |
+  | caracore-pdv-rust            | PDV Builder           | PROP — piloto Rust, mesma linha de produto |
+  | caracore-rust-pdv-releases   | PDV Builder           | PROP — loja e artefatos do Rust no MESMO repositório |
+  | caracore-ink                 | Ink Builder           | NEM |
+  | caracore-ink-releases        | Ink Builder           | NEM (loja) |
+  | caracore-hub                 | Hub Builder           | NEM |
+  | caracore-hub-releases        | Hub Builder           | PROP — o catálogo nomeava só "chmulato/caracore-hub", que é a oficina; a loja é caracore-hub-releases |
+  | caracore-mascote             | Gaspar Builder        | NEM |
+  | caracore-gasparzinho         | Gasparzinho Builder   | NEM |
+  | caracore-eco                 | Eco Builder           | NEM |
+  | caracore-book                | sem agente            | PROP — fora do núcleo; app do livro "Rebeldia da Mecatrônica" |
+  | caracore-ete / ete-releases  | sem agente            | PROP — Minerador fora do núcleo |
+  | caracore-circuito / -releases | sem agente           | PROP — vitrine educacional · FRENTE CONGELADA 06/12 |
+  | caracore-oidc / -releases    | sem agente            | PROP — Reino OIDC · vitrine educacional · FRENTE CONGELADA |
+  | caracore-ru / ru-releases    | sem agente            | PROP — RU Soberano e BioReator, fora do núcleo |
+  | caracore-seed / -releases    | sem agente            | PROP — utilitário gratuito, fora do núcleo |
+  | caracore-helianto / -releases | sem agente           | PROP — GA 30/12/2029, vitrine |
+  | caracore-mkt / mkt-releases  | Site Builder          | PROP — vitrine gratuita |
+  | caracore-tools               | Site Builder          | PROP — Sala e ferramentas internas |
+  | caracore-area51 / -releases  | Site Builder          | PROP — consultoria |
+
+  Fechamento da conta: 38 repositórios · 15 já nomeados · 14 propostos com dono ·
+  9 ficam sem agente aberto (fora do núcleo ou frente congelada).
+  Agentes sem repositório próprio: Release Builder (atravessa caracore-api + os
+  *-releases técnicos) e Image Builder / Image Validator (campanha e mídia), os
+  dois transversais e o executor único dos dois portões (Stress Validator — o
+  antigo «Furo Validator» do «Portão 2» foi aposentado, ver §3).
+
+
+§5 — PRODUTOS PRIORITÁRIOS, CANAIS DO GATEWAY E CUSTÓDIA DE CHAVES
+
+  RECONCILIAÇÃO DE CONTAGEM (feita nesta reorganização, à confirmação do dono):
+  O Portão A (que este catálogo chamava de «Portão 1») dizia "foco nos 4 produtos
+  comerciais centrais" e o mapa listava 5.
+  As duas frases medem coisas diferentes e passam a coexistir assim:
+    - 4 PRODUTOS na linha de frente: PDV · CSO · Hub · Ink Agenda
+      (CSO contado uma vez, como em AGENTS.md, decisão de 09/11/2026)
+    - 5 FRENTES de produto no Portão A: PDV · CSO Frotas · CSO Transportes ·
+      Ink Agenda · Hub (CSO dividido nas duas aplicações)
+  O teto que manda na sessão continua sendo o de FRENTES: máximo 5 a 6.
+
+  | Produto | Oficina | Loja / releases | Canal | URL | Chave |
+  |---|---|---|---|---|---|
+  | CaraCore PDV | caracore-pdv / caracore-pdv4 | chmulato/caracore-pdv-releases · caracore-pdv4-releases | pdv · pdv-v4 | pdv.caracore.com.br | E:\CC_KEYS\pdv |
+  | CSO Frotas | caracore-cso-quarkus | caracore-cso-releases (vitrine unificada) | cso | cso.caracore.com.br | E:\CC_KEYS\cso |
+  | CSO Transportes | caracore-cso-transportes | chmulato/caracore-transporte-releases | transporte | cso-transp.caracore.com.br | E:\CC_KEYS\transporte |
+  | Ink Agenda | caracore-ink | chmulato/caracore-ink-releases | ink | ink.caracore.com.br | E:\CC_KEYS\ink |
+  | CaraCore Hub | caracore-hub | chmulato/caracore-hub-releases | hub | hub.caracore.com.br | E:\CC_KEYS\hub |
+
+  Ecossistema e utilitários gratuitos (fora do núcleo, sem prioridade de fila):
+  | Produto | Oficina | Releases | Canal | Chave |
+  |---|---|---|---|---|
+  | Gaspar (mascote desktop) | caracore-mascote | chmulato/caracore-mascote-releases | gaspar | E:\CC_KEYS\gaspar |
+  | Gasparzinho | caracore-gasparzinho | chmulato/caracore-gasparzinho-releases | gasparzinho | E:\CC_KEYS\gasparzinho |
+  | CaraCore Eco | caracore-eco | chmulato/caracore-eco-releases | eco | E:\CC_KEYS\eco |
+
+  Decisão registrada — VITRINE UNIFICADA CSO (Opção A):
+  * Vitrine comercial unificada: caracore-cso-releases apresenta lado a lado
+    Frotas e Transportes, centralizando downloads, documentação e licenciamento.
+    Responsabilidade do Site Builder, auditoria do Site Validator.
+  * Canais técnicos isolados: no gateway api.caracore.com.br os canais seguem
+    separados para não colidir "latest" nem compartilhar chave Ed25519.
+    Condução do Release Builder, auditoria do Release Validator.
+    Canal cso  -> artefatos de Frotas   (horizonte 2030: caracore-frota-releases)
+    Canal transporte -> caracore-transporte-releases, chave própria
+
++-------------------------------------------------------------------------+
+|            ARQUITETURA DA LINHA CSO (OPCAO A + HORIZONTE)                |
++-------------------------------------------------------------------------+
+
+[ LADO DO CLIENTE / COMERCIAL (Site Builder / Site Validator) ]
+===========================================================================
+  Vitrine Unificada: caracore-cso-releases (Loja / Apresentacao CSO)
+  - Apresenta catalogo conjunto, downloads e orientacoes comerciais
+     ├── Produto: CSO Gestao de Frotas      --> cso.caracore.com.br
+     └── Produto: CSO Gestao de Transportes --> cso-transp.caracore.com.br
+
+[ LADO TECNICO / BASTIDORES (Release Builder / Release Validator) ]
+===========================================================================
+  Gateway Central: api.caracore.com.br
+     │
+     ├── Canal /releases/transporte/latest
+     │   ├── Repositorio: chmulato/caracore-transporte-releases
+     │   └── Assinatura: Chave Ed25519 propria (transporte)
+     │
+     └── Canal /releases/cso/latest
+         ├── Hoje: aponta para chmulato/caracore-cso-releases
+         └── Horizonte 2030 (Desktop Local-First):
+             Migra para chmulato/caracore-frota-releases
+             com chave Ed25519 propria e segregada
+
++-------------------------------------------------------------------------+
+|                    CADEIA DE PUBLICACAO ASSINADA                        |
++-------------------------------------------------------------------------+
+  1. [ OFICINA DO BUILDER ]        Código local compilado e empacotado.
+  2. [ GERACAO DE HASHES ]         SHA256SUMS.txt canonicamente verificado.
+  3. [ ASSINATURA OFFLINE ]        Ed25519 com chave local protegida (E:\CC_KEYS).
+                                   Nunca exposta a builders, validadores ou pipelines.
+  4. [ REPOSITORIO DE RELEASES ]   Publicação no *-releases com artefatos, hash e .sig.
+  5. [ GATEWAY API ]               api.caracore.com.br serve metadados por canal.
+  6. [ APP NO CLIENTE FINAL ]      Valida a assinatura antes de aplicar o update.
+
+  Canais medidos em 06/12/2026 em api.caracore.com.br/releases/<canal>/latest.json:
+    pdv-v4     200 · version 4.0.0 · sha256 9557e0b1…d81eac
+    eco        200 · version 1.0.1
+    transporte 200 · version 1.0.0 · downloadUrl aponta para o .zip de bastidor
+    hub        200 · version 2.1.0-rc1.10
+    ink        200 · version 2.2.1
+    cso        404 · no_release
+  Nenhuma chave foi lida nem testada: E:\CC_KEYS não foi acessado nesta passada.
+
+
+§6 — PROTOCOLO PADRÃO DE ORDEM DE SERVIÇO
+
+  Toda ordem enviada a um agente especifica explicitamente o repositório/oficina
+  autorizado. São vetados: acesso a chaves privadas em E:\CC_KEYS, execução de
+  deploy não supervisionada (Railway), toque em emulador e modificação em
+  oficina vizinha. Toda entrega termina em Resumo de Balcão de até 3 frases.
+
+  Formato obrigatório de laudo de Validator (B8 da diretriz do Stress Validator):
+    1. Veredito na primeira linha: LIBERADO ou BLOQUEADO, em destaque.
+       LIBERADO só quando TODOS os itens do Portão A e do Portão B saem OK;
+       uma falha em B1, B6 ou B7 é BLOQUEADO, ainda que o resto esteja verde.
+    2. Tabela de conferência OK/FALHA por critério, com evidência objetiva curta
+       (arquivo:linha, valor medido, instrumento).
+    3. Resumo de Balcão de no máximo 3 frases, em linguagem leiga.
+    4. Contagem de frentes ativas contra o teto < 6, e o que congelar para voltar
+       ao teto. Frente acima do limite é achado do laudo, não rodapé.
+  Reparo não se executa no laudo: cada FALHA vira apontamento para o Builder da
+  oficina correspondente, em pedido próprio do dono.
+
++-------------------------------------------------------------------------+
+|     PORTAO DE BLOQUEIO EM 2 PORTOES - 1 EXECUTOR (STRESS VALIDATOR)     |
++-------------------------------------------------------------------------+
+                   [ Demanda / Entrega do Builder ]
+                                  │
+                                  ▼
+         ┌─────────────────────────────────────────────────┐
+         │  PORTAO A: STRESS VALIDATOR (Carga & Foco)      │
+         │  - Frentes ativas <= 5 a 6 na sessao?           │
+         │  - Resumo de Balcao <= 3 frases objetivas?      │
+         │  - Foco nas frentes prioritarias (ver §5)?      │
+         │  - Protege periodo de recuperacao/descanso?     │
+         └────────────────────────┬────────────────────────┘
+                   Reprovado      │ Aprovado
+             ┌────────────────────┼───────────────────┐
+             ▼                                        ▼
+    [ BLOQUEIO COGNITIVO ]           ┌─────────────────────────────────┐
+    (Congela frente ou reduz         │ PORTAO B: MESMO EXECUTOR    │
+     resumo para 3 frases)           │ (Conformidade & Vitrine)        │
+                                     │ - 0 promessas falsas na vitrine?│
+                                     │ - 0 jargoes tecnicos p/ leigo?  │
+                                     │ - Gateway/Hash/Ed25519 integro? │
+                                     │ - Instalador x ZIP de bastidor? │
+                                     │ - E:\CC_KEYS & Railway intactos?│
+                                     └────────────────┬────────────────┘
+                                               Reprovado │ Aprovado
+                                        ┌────────────────┴──────┐
+                                        ▼                       ▼
+                                 [ BLOQUEIO TECNICO ]    [ LIBERADO ]
+                                 (Devolve com apontamento (Deploy / Subida
+                                  direto para o Builder)   ou Vitrine OK)
+
+  Os dois portões têm UM executor: a diretriz define A (:22-59) e B (:60-82), os
+  passos 3 e 4 (:114-115) mandam o Stress Validator rodar os dois, e :100 exige
+  um único veredito cobrindo A e B. Não há segundo agente.
+
+
+§7 — ESTADO VIVO POR AGENTE (medido 06/12/2026, datado: envelhece no próximo push)
+
+  CSO GESTÃO DE TRANSPORTES — 1.0.0 publicado às 08:01 BRT; instaladores nativos
+  publicados às 13:27 BRT. Release v1.0.0 em chmulato/caracore-transporte-releases
+  com 7 assets: windows-setup.exe 103.462.912 B · windows.msi 102.868.212 B ·
+  linux-amd64.deb 106.821.814 B · linux-x86_64.rpm 106.883.737 B ·
+  cso-transporte-1.0.0.zip 33.300.657 B · SHA256SUMS.txt 502 B · .sig 64 B.
+  Os 4 instaladores têm download_count 0: publicados, nunca instalados em máquina
+  de cliente. O ZIP continua bastidor (1.134 arquivos + 187 pastas, 14 .bat,
+  2 .sh, 0 .jar, 0 runtime/). Pacote macOS: 0 assets em qualquer formato.
+
+  QUEM TEM TRABALHO, por ordem de criticidade:
+
+  1) SITE Builder — trabalho aberto AGORA (copy, 4 repositórios):
+     - caracore-cso-releases: docs/disponibilidade.html no disco nega instalador
+       que existe ("Não é instalador .exe nem .msi", região :163/:170/:173/:175);
+       docs/tecnologia.html remove a única rota de preparo documentada.
+       ATENÇÃO: 2 entradas sujas de OUTRA MÃO, sem commit (HEAD 50cee90, 0/0).
+       Reconciliar antes de escrever, nunca por cima.
+     - caracore-site: 4 linhas alegam macOS — ecosistema.html:351, :907,
+       portfolio.html:259 e index.html:656 (esta também nega instalador).
+       Corrigido nesta passada o ponteiro da memória: a alegação está em
+       index.html:656, não em :648 (que é o bloco da Frotas).
+     - caracore-wiki: docs/projeto-cso.html:118 "não há instalador público
+       confirmado", :252 "Não há download público", selo :149.
+     - caracore-loja: docs/assets/data/produtos.json (bloco 200-232) com 3
+       downloads para releases/latest e sha256 null; cartão em download.html:804.
+
+  2) CSO Builder Transport — pedido próprio depois:
+     - run-prod.bat:9-12 DENTRO do artefato afirma que o pacote traz o próprio
+       Java em runtime\ contra 0 entradas runtime/ no ZIP. Fechar isso exige
+       artefato novo (v1.0.1): promessa sobe depois do pacote, nunca junto.
+
+  3) Release Builder — FRENTE CONGELADA pelo dono em 06/12/2026:
+     - api.caracore.com.br/releases/transporte/latest.json entrega o .zip de
+       bastidor (sha256 b6c701cf…23783) havendo instalador na mesma release.
+       O catálogo já aceita instalador: asset-regex .*[.](zip|exe|msi)$ (commit
+       71287b6 do caracore-cso-quarkus). Mudar o downloadUrl exige liberação.
+     - Corpo da release v1.0.0 tem 1 linha e não nomeia os 7 assets nem os hash.
+     - Canal cso segue 404 no_release enquanto o catálogo (Opção A) afirma que
+       ele aponta para os artefatos de Frotas.
+
+  FRENTES CONGELADAS PELO DONO (06/12/2026): camada sazonal de Natal · CaraCore
+  Eco · Gaspar e Gasparzinho · Retrô e blog pessoal · gateway/API do CSO ·
+  vitrines educacionais (OIDC, Circuito, ETE).
+  FRENTES ATIVAS: 6 — PDV · CSO Frotas · CSO Transportes · Ink Agenda · Hub ·
+  copy de ecossistema da matriz. No teto da Regra < 6: ordem nova só fecha,
+  congela ou substitui uma das seis.
+
+  PENDÊNCIAS DE GOVERNANÇA NOMEADAS (decisão do dono):
+  - [FECHADA em 06/12/2026] «Este arquivo não está no git nem no ar; AGENTS.md §7
+    não aponta para cá» — o lote de publicação do mesmo dia commitou este caminho,
+    empurrou para o remoto e abriu os dois ponteiros (AGENTS.md §7 e a linha de
+    2026-12-06 do changelog em docs/ECOSYSTEM_MEMORIA.md). A cópia do antes segue
+    em scratch/, fora do commit.
+  - Os três ponteiros do adendo de 06/12 no AGENTS.md mudaram com a edição da
+    diretriz (:83→:106, :87→:110, :96→:119) e os valores "120 linhas",
+    "10.523 B" e o digest a4fac797… ficaram vencidos.
+  - caracore-wiki sem posse escrita (proposta em §4).
+
+
+§8 — REGRAS DE OURO E ORÇAMENTO COGNITIVO
+
+  LINGUAGEM DE VITRINE E ENTREGA PROFISSIONAL AO CLIENTE FINAL
+  Repositórios e páginas públicas de cliente (caracore-cso-releases,
+  caracore-transporte-releases, caracore-site, caracore-loja, caracore-wiki)
+  devem usar português claro, sem jargão interno. A entrega comercial visa
+  instalação simples e profissional em Windows (.exe ou .msi) e Linux. É
+  proibido exigir montagem técnica ou compilação de pacote .zip pelo usuário
+  leigo, rotular arquivo compactado como instalador pronto e anunciar recursos
+  inexistentes ou antecipados (como roteirização automática antes de existir).
+
+  PROTEÇÕES DE CÓDIGO E ARQUIVO (higiene exigida pelo Portão B)
+  - README.md, CHANGELOG.md e LICENSE presentes e limpos: UTF-8 sem BOM, LF
+    puro (CR = 0, medido com "tr -cd '\r' | wc -c" e não com grep -c), 0
+    caracteres U+FFFD, "git diff --check" limpo, mensagem de commit em ASCII.
+  - lastmod do sitemap par com o último commit da página, na data local do
+    commit, comparado na direção "lastmod < data_do_commit".
+
+  A MATEMÁTICA DO BAIXO ESFORÇO COGNITIVO (Lei de Brooks, C = n(n - 1) / 2)
+    3 nós (Dono + Builder + Validator) = 3 interações: o triângulo limpo.
+    5 nós = 10 interações: limite confortável sob supervisão direta.
+    6 nós = 15 interações: ponto de virada — coordenação passa a custar mais
+         que a própria entrega.
+   24 agentes em malha aberta = 276 interações: paralisia analítica. A conta
+         volta de 25 para 24 nesta passada porque o «Furo Validator» sai da
+         lista como agente e passa a ser o Portão B do Stress Validator; os 24
+         são os 23 nomes vivos do catálogo + o perfil executável do Retrô.
+   Daí o teto operacional: no máximo 5 a 6 frentes ativas por sessão.
+
++-------------------------------------------------------------------------+
+|          TOPOLOGIA ESTRELA E CELULAS ISOLADAS (< 6 NOS ATIVOS)         |
++-------------------------------------------------------------------------+
+ 1. CELULA TRIANGULAR DE ENTREGA (3 nos / 3 canais por oficina):
+                  [ Christian (Dono do Negocio) ]
+                             ▲       ▲
+         Ordem / Escopo     │       │ Resumo de Balcao
+                            ▼       ▼
+                    [ BUILDER ] <---> [ VALIDATOR ]
+                              Auditoria Read-Only
+ 2. TOPOLOGIA ESTRELA GERAL (canais estritamente lineares, n - 1):
+                          [ Christian ]
+                    ┌───────┼───────┬───────┐
+                    ▼       ▼       ▼       ▼
+                 [ PDV ] [ CSO ] [ Ink ] [ Hub ]
+                    │       │       │       │
+                    x       x       x       x      <-- SEM MALHA CRUZADA
+                 (Oficinas isoladas nunca conversam diretamente entre si)
+ 3. TETO OPERACIONAL SIMULTANEO:
+    - 4 produtos na linha de frente · 5 frentes de produto no Portão A (§5).
+    - Máximo de 5 a 6 frentes ou agentes mobilizados na mesma sessão.
+
+  REGRAS PRÁTICAS ANTI-ESTRESSE
+  - Nunca manter abertas mais de 5 a 6 frentes/agentes na mesma sessão; ordem
+    nova exige consolidar, fechar ou congelar uma ponta antes de abrir a outra.
+  - Toda conclusão de ciclo se reporta em até 3 frases; logs brutos, dumps e
+    relatórios longos não sobem para o dono.
+  - Isolamento entre trabalho técnico nas oficinas, visão comercial e os
+    períodos de descanso pessoal.
+
+
+§9 — O QUE MUDOU NESTA REORGANIZAÇÃO (06/12/2026) E O QUE FICA POR DECIDIR
+
+  Depois desta reorganização e da passada de ruído do mesmo dia (medido no
+  arquivo final): 46.324 B · 645 linhas · 0 CR (LF puro) · sem BOM ·
+  0 caracteres U+FFFD · 0 linhas com TAB · 5 caixas-título ASCII ·
+  10 seções (§0 a §9) · 24 agentes em linhas de tabela.
+
+  Preservado: os dois papéis, a regra de isolamento, a decisão da Opção A, as
+  5 caixas-título (a de «ARQUITETURA DA LINHA CSO (OPCAO A + HORIZONTE)», que
+  tinha saído da primeira reescrita, foi reposta em §5 com o diagrama dos dois
+  lados), os 5 domínios, a cadeia assinada, o mapa de produtos e o orçamento
+  cognitivo com a Lei de Brooks.
+
+  Cópia do antes: scratch/agentes_cc_antes_2026-12-06.txt — 30.886 B · 387 linhas.
+  O arquivo não estava no git, então a única via de recuperação do texto original
+  era o registro da sessão. Conteúdo fiel; bytes não: a reconstrução saiu sem BOM
+  e sem CR, e a conta 30.886 + 386 CR + 3 BOM fecha em 31.275 contra os 31.274 B
+  medidos no disco (1 byte de diferença, não localizado).
+  A cópia NÃO está protegida por .gitignore — as linhas 86 e 109 do ignore falam de
+  docs_old/ e /docs/archive/, e "git status --porcelain" mostra "?? scratch/" como
+  não rastreado. Commitar este arquivo não arrasta a cópia; ela só entra se for
+  nomeada no pedido.
+
+  Corrigido por medição:
+  1. A "Tabela Detalhada de Agentes" estava colapsada — 124 linhas com um campo
+     por linha; virou tabela real em §3, com os 23 nomes vivos + o perfil
+     executável do Retrô = 24 linhas de agente.
+  2. Higiene do arquivo: BOM removido e CRLF → LF, contra .gitattributes:1.
+     Medido: a primeira reescrita manteve BOM e CR (o gravador herdou a codificação
+     do arquivo que estava no disco); só fechou depois de conversão explícita em
+     bytes, conferida com o mesmo instrumento dos dois lados.
+  3. A loja do Hub estava grafada como "chmulato/caracore-hub", que é a oficina;
+     a vitrine e os pacotes ficam em caracore-hub-releases (§5).
+  4. Contagem 4 produtos × 5 produtos reconciliada em §5 (produtos × frentes).
+  5. O Portão A (este catálogo o chamava de «Portão 1») pedia "foco nos 4
+     produtos centrais"; passou a remitir às frentes prioritárias de §5, que é o
+     que o teto de sessões controla.
+  6. Acrescentada a posse por repositório (§4): 15 nomeados + 14 propostos + 9
+     sem agente aberto, sobre os 38 repositórios git do workspace.
+  7. Acrescentado o índice de onde mora a regra de cada agente (§2), incluindo o
+     perfil executável "QA — Homologação do Site" do caracore-retro, que não
+     constava no catálogo (hoje é a 24ª linha de agente da tabela).
+  8. Acrescido o estado vivo por agente (§7), datado, com o que o Release Builder
+     tem congelado e o que o CSO Builder Transport tem de artefato.
+  9. Lei de Brooks contada sobre o catálogo real: 24 = 276 interações passaram a
+     25 = 300 quando o perfil do Retrô entrou e voltaram a 24 = 276 na passada do
+     item 13, com o «Furo Validator» aposentado.
+  10. A primeira reescrita deixou cair a prosa descritiva dos domínios e a
+      referência ao par da frota. Reposto em §3 como "Escopo:" nos 5 domínios, com
+      o texto original literal; a nota de apelido curto ("CSO Builder" /
+      "CSO Validator") foi aposentada na passada do item 13, porque nomeia dois
+      pares diferentes conforme o repositório.
+  11. Prova de cobertura refeita contra a cópia do antes: 26 dos 27 nomes de
+      agente que o original grafava seguem presentes no depois. O 27º é o
+      "Furo Validator", aposentado no item 13 com a função transferida — o
+      conteúdo dele não saiu do fluxo, saiu o nome. Fragmentos de texto com mais
+      de 90 caracteres do original seguem parafraseados nas seções de papel,
+      protocolo e regras de ouro — o conteúdo está, a redação não é cópia. Quem
+      precisar da redação de antes lê a cópia em scratch/.
+  12. GRAFIA DO PAR DO CSO UNIFICADA (pedido do dono em 06/12/2026): as quatro
+      linhas de §3 passaram a papel-primeiro — CSO Builder Transport ·
+      CSO Validator Transport · CSO Builder Frota · CSO Validator Frota —, que é
+      como as duas oficinas já escrevem. §4 e §7 acompanharam (as duas linhas de
+      posse e o item 2 do estado vivo). A nota de apelido virou nota de grafia
+      com o mapa das divergências medidas.
+  13. PORTÃO DUPLO PASSOU A UM EXECUTOR: a linha do "Furo Validator" saiu da
+      tabela de §3 e a caixa de §6 foi redesenhada como Portão A e Portão B do
+      mesmo agente, com um veredito. Prova na fonte:
+      .github/agents/stress-validator-diretrizes.md define A (:22-59) e B
+      (:60-82), os passos 3 e 4 (:114-115) mandam o Stress Validator rodar os
+      dois e :100 exige um veredito único. Medido no workspace: "Furo Validator"
+      tinha 1 ocorrência (a deste arquivo), 0 arquivos de diretriz, 0 perfis
+      executáveis e 0 citações em AGENTS.md de oficina. Consequência nos
+      contadores: 25 → 24 linhas de agente e Brooks 300 → 276.
+  14. Ficou FORA desta passada, cada item em pedido próprio ao dono: a variante
+      "CSO Builder Transporte" em caracore-cso-quarkus/AGENTS.md:66 e a grafia
+      dos apelidos nas oficinas; o "Release Builder" citado 109 vezes em
+      oficinas alheias ao papel; e os 11 de 38 AGENTS.md de oficina que têm regra
+      escrita. A quarta cláusula que este item trazia — «este catálogo continuar
+      fora do git e órfão de ponteiros» — saiu da lista porque o lote de
+      publicação do mesmo dia a fechou (item 15).
+  15. PUBLICADO NO GIT (pedido do dono em 06/12/2026): este caminho foi
+      commitado sozinho — "git add" só deste arquivo, sem "scratch/" — e empurrado
+      em fast-forward, sem "--force" e sem etiqueta. O Pages da matriz é
+      build_type "legacy" com fonte "master /", então a publicação deste arquivo é
+      a esteira: a URL https://caracore.com.br/docs/agentes_cc.txt deixa de
+      responder 404. A cópia do antes fica em scratch/ e continua fora do
+      versionamento. O SHA do commit não se grafa aqui: o resultado do push não
+      pode ser escrito no commit que ele empurra — fica na linha de 2026-12-06 do
+      changelog em docs/ECOSYSTEM_MEMORIA.md, commitada depois da prova.
+
+  FICAM POR DECISÃO EXPLÍCITA DO DONO (a passada de ruído não decidiu nada; a
+  alínea c) foi decidida e executada no lote de publicação de 06/12/2026):
+  a) Confirmar Site Builder como dono do caracore-wiki.
+  b) Confirmar os 14 donos propostos e os 9 repositórios sem agente aberto.
+  c) [DECIDIDA E EXECUTADA em 06/12/2026] Versionar este arquivo no git — o dono
+     pediu a publicação no mesmo dia. Commit só deste caminho, empurrado em
+     fast-forward sem "--force" e sem etiqueta; publicado, o Pages passou a servi-lo
+     em /docs/agentes_cc.txt. A cópia de antes fica em scratch/ e não entrou no
+     commit, como previsto.
+  d) Liberar ou manter congelada a frente do gateway para o canal transporte.
+
+  Resumo de Balcão: o catálogo tinha 387 linhas com a tabela desfeita em um campo
+  por linha, BOM, CRLF e 23 repositórios sem dono escrito — passou a 645 linhas em
+  10 seções, LF sem BOM, tabela real dos 24 agentes e os 38 repositórios mapeados.
+  Três alegações estavam erradas e foram corrigidas no lugar: a loja do Hub (era a
+  oficina), a contagem 4 × 5 de produtos (são produtos × frentes) e o segundo
+  executor do portão de conformidade, que nunca existiu — o Portão B é do próprio
+  Stress Validator. Na prática: quem lê o arquivo hoje chama um agente para auditar
+  carga e vitrine, e o par do CSO passa a ter um nome só em vez de três. A passada
+  de ruído não commitou nada; o lote de publicação do mesmo dia (06/12/2026)
+  commitou e empurrou este caminho, e a cópia do texto anterior ficou em scratch/
+  porque o arquivo não tinha histórico no git antes daquele commit.
+

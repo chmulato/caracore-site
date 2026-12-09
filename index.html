@@ -565,11 +565,11 @@
       <p class="p2-others-foot">O mapa completo, com o estado de cada projeto, está em <a href="ecosistema.html">Ecossistema</a>.</p>
     </div>
 
-    <!-- Seção 5 — Detalhes técnicos -->
+    <!-- Seção 5 — Especificações técnicas -->
     <div class="p2-band p2-band--tech" id="p2-tecnicos">
       <div class="p2-band-head">
-        <h3 class="p2-band-title">Detalhes técnicos</h3>
-        <p class="p2-band-lead">Versões, builds, requisitos e cronogramas. Downloads e hashes completos ficam na <a href="https://download.caracore.com.br/" target="_blank" rel="noopener noreferrer">Central de Downloads</a>; o Gaspar tem cartão próprio lá, com a versão publicada e o SHA-256 no <code>SHA256SUMS.txt</code> de cada versão.</p>
+        <h3 class="p2-band-title">Especificações técnicas</h3>
+        <p class="p2-band-lead">Versões publicadas, requisitos e cronogramas. Os arquivos de conferência de cada versão — soma de verificação e assinaturas — ficam na <a href="https://download.caracore.com.br/" target="_blank" rel="noopener noreferrer">Central de Downloads</a> e nas especificações técnicas de cada produto.</p>
       </div>
 
       <details class="p2-details" id="p2-tec-pdv">
@@ -580,15 +580,15 @@
         <div class="p2-details-body">
           <dl class="p2-spec">
             <dt>Publicado</dt>
-            <dd><strong>v3.2.12-free</strong> — versão anterior, com os pacotes ainda disponíveis; manutenção de transição encerrada em 08/11/2026. Pacotes Windows, Linux e macOS; SHA-256 Windows <code>6d7a50b0…f7c0e2</code> e Linux/macOS <code>795a3963…9fd9c1</code>.</dd>
+            <dd><strong>v3.2.12-free</strong> — versão anterior, com os pacotes ainda disponíveis; manutenção de transição encerrada em 08/11/2026. Pacotes Windows, Linux e macOS.</dd>
             <dt>v4 publicada</dt>
-            <dd><strong>v4.0.0</strong> — lançada em 08/11/2026: ZIP Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code> e duas assinaturas Ed25519. Prévia anterior, no histórico: <strong>v4.0.0-candidato-20261031</strong> (build de 31/10/2026, sem MSI e sem assinatura; SHA-256 <code>0c2003b0…83434d</code>).</dd>
+            <dd><strong>v4.0.0</strong> — lançada em 08/11/2026, com pacote Windows x64 e arquivos de conferência publicados na Central. Prévia anterior, no histórico: <strong>v4.0.0-candidato-20261031</strong> (build de 31/10/2026, sem MSI e sem assinatura).</dd>
             <dt>Piloto</dt>
             <dd>PDV Rust v0.1.4 para Windows, limitado a 100 vendas na vida do piloto; não substitui a linha Java. <a href="https://pdv-rust.caracore.com.br/">Loja do piloto</a> · <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4">Release v0.1.4</a></dd>
             <dt>Stack</dt>
-            <dd>Java 25 · Quarkus · SQLite local · interface no navegador. Piloto em Rust + Tauri 2 + React.</dd>
+            <dd>Java 25 · Quarkus · SQLite local · interface no navegador.</dd>
             <dt>Requisitos</dt>
-            <dd>Windows, Linux ou macOS; aplicação local em <code>127.0.0.1:8080</code>. A v4 exige Windows x64 e Edge. Planos Free e Pro: na <strong>v4.0.0 publicada</strong> não há PIX integrado nem emissão de NF-e/NFC-e, no Free ou no Pro.</dd>
+            <dd>Windows, Linux ou macOS; a aplicação roda no próprio computador, aberta no navegador. A v4 exige Windows x64 e Edge. Planos Free e Pro: na <strong>v4.0.0 publicada</strong> não há PIX integrado nem emissão de NF-e/NFC-e, no Free ou no Pro.</dd>
             <dt>Pagamento e fiscal</dt>
             <dd>PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) são <strong>módulos do Plano Pro na v4.1.0, cada um ativado pela credencial do próprio provedor</strong>, com meta em 24/03/2027, sujeita a testes, homologação e aprovação — não estão na v4.0.0 que se baixa hoje. NF-e e NFS-e fora do escopo planejado. A Cara Core não cobra por cupom emitido; integrações de provedor externo têm condições e custos próprios.</dd>
             <dt>Recado no celular</dt>
@@ -598,7 +598,7 @@
           </dl>
           <p class="p2-details-links">
             <a href="https://pdv.caracore.com.br/index.html">Loja</a>
-            <a href="https://pdv.caracore.com.br/tecnologia.html">Arquitetura Local-First</a>
+            <a href="https://pdv.caracore.com.br/tecnologia.html">Especificações técnicas</a>
             <a href="https://pdv.caracore.com.br/roadmap-2026.html">Roadmap</a>
             <a href="https://pdv.caracore.com.br/homologacao-v4.html">Homologação da v4</a>
             <a href="portfolio.html#caracore-pdv">Portfólio</a>
@@ -630,6 +630,7 @@
           </dl>
           <p class="p2-details-links">
             <a href="https://download.caracore.com.br/download.html#gaspar">Central de Downloads</a>
+            <a href="https://wiki.caracore.com.br/gaspar/">Especificações técnicas</a>
             <a href="https://wiki.caracore.com.br/gaspar/instalacao.html">Instalação e ajuda</a>
           </p>
         </div>
@@ -651,13 +652,14 @@
             <dt>Roadmap</dt>
             <dd><strong>Virtual Tracker</strong>, a localização pelo celular do motorista dentro do Transportes, com alvo em 08/11/2028, sujeito a prova móvel, capacidade e homologação. É capacidade integrada, não um terceiro produto: a data não libera entrega automática e acompanhar o veículo exige conexão dos dois lados.</dd>
             <dt>Stack</dt>
-            <dd>Frotas: Java 21 · Quarkus · PostgreSQL · Qute/HTMX. Transportes: Quarkus · JavaFX · Vue 3 · SQLite.</dd>
+            <dd>Frotas: Java 21 · Quarkus · PostgreSQL na nuvem Cara Core. Transportes: Quarkus · JavaFX · SQLite local.</dd>
             <dt>Requisitos</dt>
             <dd>Frotas no navegador, sem instalação. Gestão web somente online; a PWA de gestão offline foi cancelada. Transportes no computador da empresa, em Windows ou Linux: há instalador (Windows <code>.exe</code>/<code>.msi</code>, Linux <code>.deb</code>/<code>.rpm</code>) e um pacote ZIP portable.</dd>
           </dl>
           <p class="p2-details-links">
             <a href="https://cso.caracore.com.br/">Aplicação Frotas</a>
             <a href="https://cso-transp.caracore.com.br/">Loja CSO · Frotas e Transportes</a>
+            <a href="https://cso-transp.caracore.com.br/tecnologia.html">Especificações técnicas</a>
             <a href="https://download.caracore.com.br/download.html#cso-transportes">Central de Downloads</a>
             <a href="portfolio.html#caracore-cso">Portfólio</a>
           </p>
@@ -672,13 +674,13 @@
         <div class="p2-details-body">
           <dl class="p2-spec">
             <dt>Pré-release</dt>
-            <dd><strong>v2.1.0-rc1.10</strong> em ZIP portátil Windows x64, sem assinatura; SHA-256 <code>0b18fbcf…8dae00</code> (228.354.977 bytes). O aceite formal de QA desta build está pendente.</dd>
+            <dd><strong>v2.1.0-rc1.10</strong> em ZIP portátil Windows x64, sem assinatura digital. O aceite formal de QA desta build está pendente.</dd>
             <dt>GA previsto</dt>
             <dd>Instalador Windows em 06/04/2027. Mac e Linux ficam fora desta tag.</dd>
             <dt>Canais</dt>
             <dd>Mercado Livre, Shopee e Temu. Amazon e B2W não são promessa pública.</dd>
             <dt>Stack</dt>
-            <dd>Java 25 · Jakarta EE 10 · Tomcat embutido · SQLite local em WAL · Electron no launcher.</dd>
+            <dd>Java 25 · Jakarta EE 10 · SQLite local; o banco fica no computador da loja.</dd>
             <dt>Requisitos</dt>
             <dd>Windows x64; aplicação web local, sem dependência de nuvem. Login por telefone com recuperação por código offline de uso único.</dd>
             <dt>Suporte</dt>
@@ -687,6 +689,7 @@
           <p class="p2-details-links">
             <a href="https://hub.caracore.com.br/index.html">Loja</a>
             <a href="https://github.com/chmulato/caracore-hub-releases/releases/tag/v2.1.0-rc1.10" target="_blank" rel="noopener">Release v2.1.0-rc1.10</a>
+            <a href="https://wiki.caracore.com.br/hub/">Especificações técnicas</a>
             <a href="portfolio.html#caracore-hub">Portfólio</a>
           </p>
         </div>
@@ -700,19 +703,20 @@
         <div class="p2-details-body">
           <dl class="p2-spec">
             <dt>Publicado</dt>
-            <dd><strong>Desktop v2.2.1</strong>, de 04/11/2026, para Windows (instalador 62.947.840 bytes, SHA-256 <code>39eafa4a…270c124b</code>; ZIP 61.477.189 bytes, <code>4baf257d…deef98b1</code>) e Linux (<code>.deb</code> 53.419.622 bytes, <code>1b89bb76…841cef14</code>); sem assinatura Authenticode — o SmartScreen pode avisar.</dd>
+            <dd><strong>Desktop v2.2.1</strong>, de 04/11/2026, para Windows (instalador e ZIP) e Linux (<code>.deb</code>); sem assinatura digital de código — o SmartScreen pode avisar.</dd>
             <dt>Perfis</dt>
             <dd>Um executável, três perfis: Tatuagem &amp; Arte Corporal, Odontologia &amp; Saúde e Beleza &amp; Estética. Equipe com papéis (Administrador, Agenda e Financeiro) e mensagem pronta para WhatsApp ou Telegram — o app abre com o texto, não envia sozinho.</dd>
             <dt>Próxima versão</dt>
             <dd><strong>Desktop 2.3.0</strong> planejada para 29/01/2027, com a Onda 1 (fundação multi-perfil, profissional e presença). O conteúdo dessa versão ainda não está publicado.</dd>
             <dt>Stack</dt>
-            <dd>Java 25 · JavaFX · SQLite local · runtime embutido no instalador. Bases 2.0.1 a 2.2.0 abrem sem migração nova (esquema V26).</dd>
+            <dd>Java 25 · JavaFX · SQLite local, com o Java já embutido no instalador. As bases das versões 2.0.1 a 2.2.0 abrem na 2.2.1 sem migração nova.</dd>
             <dt>Limites</dt>
             <dd>macOS sem instalador. A linha 3.0 em PWA está em roadmap e não sai antes de 2028.</dd>
           </dl>
           <p class="p2-details-links">
             <a href="https://ink.caracore.com.br/index.html">Loja</a>
             <a href="https://github.com/chmulato/caracore-ink-releases/releases/tag/v2.2.1" target="_blank" rel="noopener">Release v2.2.1</a>
+            <a href="https://ink.caracore.com.br/tecnologia.html">Especificações técnicas</a>
             <a href="portfolio.html#caracore-ink-agenda">Portfólio</a>
           </p>
         </div>

@@ -14,10 +14,10 @@
  */
 window.CARACORE_PLANNING = {
   AS_OF: "2026-12",
-  AS_OF_LABEL: "03/12/2026",
+  AS_OF_LABEL: "10/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 03/12/2026. Os principais são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. Novembro fechou com o que estava publicado: a PDV v4.0.0, lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 —, é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.0.0-rc6 e a v4.0.0-rc5 ficam no histórico. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027. Entram na grelha duas torres que estavam fora: CaraCore Eco, na v1.0.1 publicada em 30/11/2026, e Gaspar, na v1.7.4. Dezembro abre sem alta de percentual nas torres já medidas: entre as duas leituras não houve entrega verificável nova, e o número não sobe por lançamento que ainda não saiu. O que muda é a fila e o calendário — a janela pós-GA do PDV fecha em 04/12/2026, o Hub assume a cota até 06/04/2027, e caem neste mês as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12). Seed 0.1.5 é pré-release candidata para avaliação, sem homologação independente. BioReator 4.0 Community 1.1.1 foi publicada em 13/10; permanece na torre 10, com o percentual em 12%. A Premium chega em 18/06/2027, sem preço e sem PIX. Helianto e MKT ficam fora desta grelha. Um produto pesado por ciclo. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 10/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. No PDV, a v4.0.0 lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.1.0, com PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro ativados pela credencial do próprio provedor, tem meta em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio, está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -25,8 +25,8 @@ window.CARACORE_PLANNING = {
    * text permanece o parágrafo-fonte. lead + detail são as duas linhas públicas; tip vai para hover e ficha.
    */
   EXEC: {
-    owner: { period: "09/nov–04/dez/2026", who: "PDV v4 pós-GA + copy CSO M1" },
-    ownerNext: { period: "dez/2026–06/04/2027", who: "Hub · GA do instalador Windows" },
+    owner: { period: "dez/2026–06/04/2027", who: "Hub · GA do instalador Windows" },
+    ownerNext: { period: "08/04–dez/2027", who: "Sem dono · FRO já publicado" },
     next: {
       when: "29/01/2027",
       what: "Ink Desktop 2.3.0",
@@ -65,9 +65,9 @@ window.CARACORE_PLANNING = {
         icon: "cash-stack",
         kicker: "Produto 01 · Varejo",
         status: "Em operação · v4.0.0 lançada em 08/11/2026",
-        milestone: "Sem data pública · evolução da linha v4",
+        milestone: "24/03/2027 · meta da v4.1.0 (PIX e NFC-e do Plano Pro)",
         priority: "Alta",
-        priorityNote: "dono da cota até 04/12/2026, no pós-GA; depois o Hub assume",
+        priorityNote: "em pós-GA; o Hub assumiu a cota em 04/12/2026",
         line: "A v4.0.0 está em operação desde 08/11/2026, com migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free passa a versão anterior.",
       },
       hub: {
@@ -77,7 +77,7 @@ window.CARACORE_PLANNING = {
         status: "Pré-release Windows · sem aceite de QA",
         milestone: "06/04/2027 · GA do instalador Windows",
         priority: "Alta",
-        priorityNote: "assume a cota em 04/12/2026 e segue dono até 06/04/2027",
+        priorityNote: "assume a cota desde 04/12/2026 e segue dono até 06/04/2027",
         line: "A rc1.10 está no ar como pré-release unsigned desde 07/11/2026. O GA depende do aceite de QA e dos gates ainda abertos.",
       },
       cso: {
@@ -85,7 +85,7 @@ window.CARACORE_PLANNING = {
         icon: "truck",
         kicker: "Produto 03 · Frotas e transporte",
         status: "Frotas em operação · Transportes com pacote 1.0.0 publicado",
-        milestone: "08/11/2028 · Virtual Tracker integrado ao Transportes (alvo conjunto)",
+        milestone: "30/12/2026 · RC do Transportes; alvo comercial 08/11/2028",
         priority: "Alta",
         priorityNote: "execução paralela, sem cota de Agent hoje",
         line: "Frotas roda desde 06/10/2026, sem GPS. O Transportes tem o pacote 1.0.0 publicado desde 06/12/2026, no computador da empresa. Localizar o veículo pelo celular, integrado ao Virtual Tracker, tem alvo conjunto em 08/11/2028.",
@@ -150,25 +150,17 @@ window.CARACORE_PLANNING = {
     roadmap: [
       {
         tag: "Agora",
-        when: "09/nov–04/dez/2026",
-        title: "PDV v4 pós-GA e copy do CSO M1",
-        ship: "A v4.0.0 já está em operação desde 08/11/2026; agora é estabilização e a migração do banco da 3.2.x pelos clientes.",
-        impact: "A linha 3.2.x sai de cena e a v4 passa a ser a única versão do PDV Java.",
-        depends: "Acompanhamento pós-lançamento e suporte à migração; a copy do CSO M1 acompanha o freeze do Frotas.",
-      },
-      {
-        tag: "Dezembro",
-        when: "04/dez/2026",
-        title: "A cota passa do PDV para o Hub",
-        ship: "O PDV v4 encerra o ciclo pós-GA e o Hub assume a frente pesada da fila, dono até 06/04/2027. Caem neste mês as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12).",
-        impact: "Novembro fechou com o Eco na v1.0.1 (30/11) e o Gaspar na v1.7.4 no ar; nenhum outro percentual subiu entre as duas leituras.",
-        depends: "Aceite de QA da rc1.10 e as decisões do dono do roadmap do Hub. O Ink segue com os 5 dias/mês até 29/01/2027, sem ocupar a cota pesada.",
+        when: "30/12/2026",
+        title: "CSO Transportes · Release Candidate inicial",
+        ship: "Primeiro marco técnico da operação local-first de entregas e rotas para equipes locais, preparado sobre o pacote 1.0.0 de Transportes publicado em 06/12/2026.",
+        impact: "O Transportes sai do pacote de lançamento e entra no ciclo de RC, antes do lançamento comercial.",
+        depends: "O próximo pacote e o número da versão saem na loja quando forem publicados; a RC não substitui o instalador 1.0.0 já disponível.",
       },
       {
         tag: "Próximo marco",
         when: "29/01/2027",
         title: "Ink Agenda · Desktop 2.3.0",
-        ship: "Atualização do Desktop com a Onda 1 da P1 (fundação multi-perfil, profissional e presença) na linha 2.x.",
+        ship: "Onda 1 da P1 na linha 2.x: profissional em cada agendamento e presença separando atendido, falta e cancelado, com a edição Equipe a R$ 79,90/mês por estabelecimento.",
         impact: "O Ink recebe a atualização planejada sem tirar dias do Hub nem do PDV.",
         depends: "Onda 1 fechada tecnicamente em 08/11/2026; faltam os prints e a homologação de release. A PWA segue fora, não antes de 2028.",
       },
@@ -176,25 +168,33 @@ window.CARACORE_PLANNING = {
         tag: "Meta 2027",
         when: "24/03/2027",
         title: "PDV · v4.1.0",
-        ship: "PIX integrado (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, cada um ativado pela credencial do próprio provedor.",
-        impact: "O caixa passa a emitir NFC-e e receber PIX pelo sistema, sem servidor no meio do caminho.",
+        ship: "PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, com os controles de transição tributária (CBS/IBS) e cada módulo ativado pela credencial do próprio provedor.",
+        impact: "O caixa passa a receber PIX e emitir NFC-e pelo sistema, sem servidor no meio do caminho. A v4.0.0 em operação não tem PIX integrado nem emissão fiscal, e NF-e e NFS-e não estão no escopo planejado.",
         depends: "Corte e empacotamento oficiais da v4.1.0 na loja e, só na NFC-e, homologação real junto ao fisco. Sandbox é simulação, não homologação.",
       },
       {
         tag: "Próxima entrega",
         when: "06/04/2027",
-        title: "Hub · instalador Windows",
-        ship: "Instalador com Tomcat embutido e SQLite local para pontos de retirada.",
+        title: "Hub · lançamento GA",
+        ship: "Instalador Windows com Tomcat embutido e SQLite local: o orquestrador local-first de encomendas sai do beta com a edição gratuita e o plano comercial para pontos de coleta PUDO.",
         impact: "O Hub deixa de ser pré-release e ganha entrada comercial estável.",
         depends: "Aceite de QA independente, decisões abertas do dono (meta de subida, Defender e leitor físico) e a janela de cota dez/2026–06/04/2027.",
       },
       {
-        tag: "Meta 2029",
-        when: "30/12/2029",
-        title: "Helianto Condominium",
-        ship: "GA do Helianto — e, antes dele, o alvo conjunto do Virtual Tracker integrado ao CSO Transportes em 08/11/2028.",
-        impact: "Abre a frente condominial sobre a mesma base de engenharia, sem reabrir o que já está publicado.",
-        depends: "INT-03 fechar a capacidade do Virtual Tracker integrado, prova móvel do VT e a cota de 2028–2029 sem on-demand.",
+        tag: "Depois do GA",
+        when: "18/06/2027",
+        title: "Hub · v2.2.0",
+        ship: "PUDO Clássico e Condomínio: a evolução do orquestrador local-first de encomendas depois do GA.",
+        impact: "Amplia os modelos de operação sem mexer no que o GA entrega.",
+        depends: "Planejada para depois do GA de 06/04/2027. A linha 2.2.0 ainda não tem pacote publicado, e a data é previsão pública.",
+      },
+      {
+        tag: "Alvo 2028",
+        when: "08/11/2028",
+        title: "CSO Transportes · lançamento comercial",
+        ship: "Consolidação comercial do módulo de transporte e da gestão de entregas locais, com a parte do celular do motorista integrada ao Virtual Tracker.",
+        impact: "Fecha a operação de Transportes como produto comercial, além do pacote 1.0.0 e da RC.",
+        depends: "Alvo condicionado à prova móvel, capacidade e homologação; não é data de pacote publicado.",
       },
     ],
 
@@ -238,7 +238,7 @@ window.CARACORE_PLANNING = {
         kind: "Cronograma",
         title: "Datas que dependem de capacidade não medida",
         lead: "O alvo conjunto do Virtual Tracker integrado ao CSO Transportes em 08/11/2028 depende do INT-03, que ainda não fechou o total de sprints.",
-        effect: "Se a capacidade não fechar, a data de 2028 escorrega e leva a de 2029 junto.",
+        effect: "Se a capacidade não fechar, a data de 2028 escorrega.",
         mitigation: "Fechar INT-03 antes de comprometer prazo público.",
       },
       {

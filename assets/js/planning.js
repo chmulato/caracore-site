@@ -866,9 +866,9 @@
       w +
       " " +
       h +
-      '" role="img" aria-label="Média das ' +
+      '" role="img" aria-label="Média dos ' +
       data.PRODUCTS.length +
-      " torres: " +
+      " produtos: " +
       escapeHtml(caption) +
       '">' +
       grids +
@@ -880,9 +880,9 @@
       '" fill="none" stroke="#175cd3" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>' +
       dots +
       "</svg>" +
-      '<p class="pl-chart-fallback">Média das ' +
+      '<p class="pl-chart-fallback">Média dos ' +
       data.PRODUCTS.length +
-      " torres · " +
+      " produtos · " +
       escapeHtml(caption) +
       "</p>";
   }

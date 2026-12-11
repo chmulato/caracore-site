@@ -18,7 +18,7 @@
   'use strict';
 
   var CATALOGO = {
-    atualizadoEm: '03/12/2026',
+    atualizadoEm: '11/12/2026',
 
     /**
      * Quatro estágios canônicos. Toda página da matriz usa estes rótulos.
@@ -176,8 +176,8 @@
         nome: 'CaraCore Eco',
         categoria: 'satelite',
         estagio: 'disponivel',
-        versao: 'v1.0.1',
-        detalhe: 'Pacote Android publicado em 30/11/2026; versão de validação, com as telas de operação na onda seguinte.',
+        versao: 'v1.0.6',
+        detalhe: 'Pacote Android publicado em 09/12/2026; a próxima versão tem lançamento previsto para 30/12/2026, ainda sem pacote publicado.',
         free: 'Gratuito e de código aberto (MIT), baixado na Central de Downloads.',
         pago: 'Sem edição paga publicada.',
         preco: 'R$ 0',
@@ -185,7 +185,7 @@
         loja: 'eco.caracore.com.br',
         url: 'https://eco.caracore.com.br/',
         portfolio: 'portfolio.html#caracore-eco',
-        nota: 'APK de 226.192 bytes, SHA-256 9aded617… (o digest completo está na Central de Downloads), assinado com a chave da casa, Android 7.0+ (API 24). O app não baixa versão nova sozinho: o aviso depende do canal, ainda desarmado.'
+        nota: 'APK de 3.417.188 bytes, SHA-256 57a04d27… (o digest completo está na Central de Downloads), assinado com a chave da casa, Android 7.0+ (API 24). O canal de atualização está publicado e ativo, servindo esta versão; o aviso dentro do app depende do envelope assinado, então a atualização se faz pelo arquivo da Central.'
       },
       {
         id: 'gaspar',

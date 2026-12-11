@@ -1,5 +1,5 @@
 /**
- * Planning Cara Core — dados mensais das torres (0–100%).
+ * Planning Cara Core — dados mensais dos produtos (0–100%).
  *
  * Actualização (1.º dia útil do mês):
  * 1. Alterar AS_OF para "YYYY-MM".
@@ -14,10 +14,10 @@
  */
 window.CARACORE_PLANNING = {
   AS_OF: "2026-12",
-  AS_OF_LABEL: "10/12/2026",
+  AS_OF_LABEL: "11/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 10/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. No PDV, a v4.0.0 lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.1.0, com PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro ativados pela credencial do próprio provedor, tem meta em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio, está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. No PDV, a v4.0.0 lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.1.0, com PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro ativados pela credencial do próprio provedor, tem meta em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -37,11 +37,11 @@ window.CARACORE_PLANNING = {
       {
         id: "cso",
         kind: "desvio",
-        title: "CSO · freeze M1: L3 fechado em 04/12/2026",
-        lead: "Frotas em produção desde 06/10. O L3 do freeze M1 de 08/11/2026 está fechado em 04/12/2026: o smoke -Full passou na ponta 9808a9c com 515 testes em 97 classes, igual à esteira, e o Railway está online com /q/health UP medido na mesma data.",
+        title: "CSO · freeze M1: bateria fechada em 04/12/2026",
+        lead: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 fechou a bateria em 04/12/2026: a verificação completa passou com 515 testes em 97 classes, o mesmo placar do servidor de integração, e o serviço está no ar com a checagem de saúde respondendo, medidos na mesma data.",
         detail: "Transportes com pacote 1.0.0 publicado em 06/12/2026 · Virtual Tracker integrado: alvo conjunto 08/11/2028",
         tip: "Frotas sem GPS hoje. Integração futura exige prova móvel, capacidade e homologação; histórico somente no desktop.",
-        text: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada, sem produto novo. O L3 fecha em 04/12/2026 com as duas pernas medidas: smoke -Full com saída 0 na ponta 9808a9c e 515 testes em 97 classes, o mesmo placar da esteira, e Railway online com deployment de 03/12 concluído e /q/health UP, além de /, /login e /cadastro em 200 medidos em 04/12. Nada de feature na janela: 0 migração Flyway nova, baseline no V34 e o monitoramento reservado em V35+. Ressalva medida: a suíte roda em H2, então o gate não aplica migrações em PostgreSQL. Sem jornada, app offline nem GPS.",
+        text: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada, sem produto novo. A bateria fecha em 04/12/2026 com as duas pernas medidas: a verificação completa com saída 0 e 515 testes em 97 classes, o mesmo placar do servidor de integração, e o serviço no ar com a publicação de 03/12 concluída e a checagem de saúde respondendo, além da página inicial, do login e do cadastro respondendo em 04/12. Nada de recurso novo na janela: nenhuma migração de banco nova, esquema na versão 34 e o monitoramento reservado da versão 35 em diante. Ressalva medida: a suíte roda numa base de teste em memória, não no banco de produção, então o portão não aplica migrações no banco real. Sem jornada, app offline nem GPS.",
       },
       {
         id: "hub",
@@ -140,9 +140,9 @@ window.CARACORE_PLANNING = {
       "rebeldia-mecatronica": "Livro e PDF publicados; app em estudo.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
-      cso: "L3 do freeze M1 fechado em 04/12/2026; sem jornada, app offline nem GPS.",
+      cso: "Freeze M1 fechado em 04/12/2026; sem jornada, app offline nem GPS.",
       seed: "Candidata 0.1.5 sem homologação independente.",
-      eco: "v1.0.1 publicada em 30/11/2026; é versão de validação, e o canal de atualização ainda não publica envelope.",
+      eco: "v1.0.6 publicada em 09/12/2026; o canal de atualização está publicado e ativo servindo esta versão, e o aviso dentro do app depende do envelope assinado.",
       gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
       "pdv-java": "v4.0.0 em operação desde 08/11/2026; a 3.2.12-free vira versão anterior.",
     },
@@ -176,7 +176,7 @@ window.CARACORE_PLANNING = {
         tag: "Próxima entrega",
         when: "06/04/2027",
         title: "Hub · lançamento GA",
-        ship: "Instalador Windows com Tomcat embutido e SQLite local: o orquestrador local-first de encomendas sai do beta com a edição gratuita e o plano comercial para pontos de coleta PUDO.",
+        ship: "Instalador Windows com Tomcat embutido e SQLite local: o orquestrador local-first de encomendas sai do beta com a edição gratuita e o plano comercial para pontos de coleta PUDO — ponto de retirada e entrega de encomendas.",
         impact: "O Hub deixa de ser pré-release e ganha entrada comercial estável.",
         depends: "Aceite de QA independente, decisões abertas do dono (meta de subida, Defender e leitor físico) e a janela de cota dez/2026–06/04/2027.",
       },
@@ -184,7 +184,7 @@ window.CARACORE_PLANNING = {
         tag: "Depois do GA",
         when: "18/06/2027",
         title: "Hub · v2.2.0",
-        ship: "PUDO Clássico e Condomínio: a evolução do orquestrador local-first de encomendas depois do GA.",
+        ship: "PUDO Clássico e Condomínio (ponto de retirada e entrega de encomendas): a evolução do orquestrador local-first de encomendas depois do GA.",
         impact: "Amplia os modelos de operação sem mexer no que o GA entrega.",
         depends: "Planejada para depois do GA de 06/04/2027. A linha 2.2.0 ainda não tem pacote publicado, e a data é previsão pública.",
       },
@@ -209,7 +209,7 @@ window.CARACORE_PLANNING = {
       {
         kind: "Capacidade",
         title: "O CSO executa sem cota de Agent",
-        lead: "É produto núcleo, está em 40% e o L3 do freeze M1 foi fechado em 04/12/2026 com medição das duas pernas. O que resta é de fila: a execução segue paralela, sem dono de ciclo.",
+        lead: "É produto núcleo, está em 40% e o freeze M1 foi fechado em 04/12/2026 com medição das duas pernas. O que resta é de fila: a execução segue paralela, sem dono de ciclo.",
         effect: "O alvo do Virtual Tracker integrado em 08/11/2028 depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
         mitigation: "Dar um ciclo ao CSO em 2027 ou revisar o alvo de 2028 antes de comprometer prazo.",
       },
@@ -335,7 +335,7 @@ window.CARACORE_PLANNING = {
       label: "2026",
       subtitle: "PDV v4 · freeze CSO M1 · Eco na vitrine",
       pct: 80,
-      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 ainda responde sem release (medido em 03/12/2026). O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; as duas torres entram na grelha neste mês. O L3 do freeze M1 do CSO está fechado em 04/12/2026 com as duas pernas medidas — smoke -Full com 515 testes em 97 classes na ponta 9808a9c e Railway com /q/health UP na mesma data. BioReator Community 1.1.1 publicada em 13/10 na torre 10, percentual em 12%. Premium em 18/06/2027. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
+      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 responde com a versão 4.0.0 desde 06/12/2026. O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; o Eco chegou à v1.0.6 em 09/12/2026, e os dois entram no quadro neste mês. O freeze M1 do CSO está fechado em 04/12/2026 com as duas pernas medidas — a verificação completa com 515 testes em 97 classes e o serviço no ar com a checagem de saúde respondendo na mesma data. BioReator Community 1.1.1 publicada em 13/10 no quadro, com percentual em 12%. Premium em 18/06/2027. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
     },
     {
       id: "y2027",
@@ -570,7 +570,7 @@ window.CARACORE_PLANNING = {
       tone: "cso",
       shop: "https://cso-transp.caracore.com.br/",
       hundred: "Meta em 08/11/2028: Frotas disponível e o Virtual Tracker integrado ao Transportes homologado — condicionado aos gates INT, sem disponibilidade automática.",
-      now: "Frotas em produção desde 06/10, sem GPS hoje; o L3 do freeze M1 de 08/11/2026 está fechado em 04/12/2026, com smoke -Full em 515 testes na ponta 9808a9c e Railway com /q/health UP. O Transportes tem o pacote 1.0.0 publicado desde 06/12/2026, com preço e condições ainda não definidos. A integração com o Virtual Tracker está em desenvolvimento: 0/21 tarefas INT, total de sprints/capacidade pendente em INT-03. Sem contratação antecipada.",
+      now: "Frotas em produção desde 06/10, sem GPS hoje; o freeze M1 de 08/11/2026 está fechado em 04/12/2026, com a verificação completa em 515 testes e o serviço no ar com a checagem de saúde respondendo. O Transportes tem o pacote 1.0.0 publicado desde 06/12/2026, com preço e condições ainda não definidos. A integração com o Virtual Tracker está em desenvolvimento: 0 de 21 tarefas de integração, com o total de etapas e a capacidade ainda a fechar na terceira etapa de integração. Sem contratação antecipada.",
       history: [
         { m: "2026-06", p: 30 },
         { m: "2026-07", p: 34 },
@@ -605,8 +605,8 @@ window.CARACORE_PLANNING = {
       state: "watch",
       tone: "eco",
       shop: "https://eco.caracore.com.br/",
-      hundred: "Pacote Android aberto no ar desde 30/11/2026 (v1.0.1). Telas de operação e canal de atualização sem data pública.",
-      now: "v1.0.1 publicada em 30/11/2026: APK de 226.192 bytes, Android 7.0+ (API 24), gratuito e de código aberto (MIT), baixado na Central de Downloads. É versão de validação — o app não baixa pacote novo sozinho, porque o canal de atualização ainda não publica envelope.",
+      hundred: "Pacote Android no ar desde 30/11/2026, hoje na v1.0.6 (09/12/2026). O canal de atualização está publicado; o aviso dentro do app depende do envelope assinado.",
+      now: "v1.0.6 publicada em 09/12/2026: APK de 3.417.188 bytes, Android 7.0+ (API 24), gratuito e de código aberto (MIT), baixado na Central de Downloads. O canal está publicado e ativo servindo esta versão; a atualização pelo app depende do envelope assinado, então se faz pelo arquivo da Central.",
       history: [
         { m: "2026-11", p: 24 },
         { m: "2026-12", p: 24 },

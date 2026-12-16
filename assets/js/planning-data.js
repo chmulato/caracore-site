@@ -125,7 +125,7 @@ window.CARACORE_PLANNING = {
 
     /** Uma linha por projeto: por que ele está naquela cor do semáforo. */
     semaforo: {
-      area51: "Baseline 0.1.0-dev no ar.",
+      area51: "Baseline 0.1.0-dev publicada; loja pública fora do ar.",
       ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
       "rebeldia-mecatronica": "Livro e PDF publicados; app em estudo.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
@@ -418,7 +418,7 @@ window.CARACORE_PLANNING = {
       state: "done",
       tone: "area51",
       shop: "",
-      hundred: "Baseline institucional 0.1.0-dev no ar (loja + wiki).",
+      hundred: "Baseline institucional 0.1.0-dev publicada; a loja pública está fora do ar.",
       now: "Pacote licenciado publicado. Não é o Hub nem o CSO.",
       history: [
         { m: "2026-06", p: 90 },

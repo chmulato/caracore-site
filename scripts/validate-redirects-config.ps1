@@ -13,7 +13,6 @@ $ProductBases = @{
     'circuito'     = 'https://circuito.caracore.com.br'
     'oidc'         = 'https://oidc.caracore.com.br'
     'seed'         = 'https://seed.caracore.com.br'
-    'area51'       = 'https://area51.caracore.com.br'
     'ru'           = 'https://ru.caracore.com.br'
     'cso'          = 'https://cso.caracore.com.br'
     'ink'          = 'https://ink.caracore.com.br'
@@ -21,6 +20,11 @@ $ProductBases = @{
     'mkt'          = 'https://mkt.caracore.com.br'
     'sala'         = 'https://tools.caracore.com.br/sala/'
 }
+
+# Produtos com loja aposentada nao podem ter regra em _redirects: o destino
+# nao existe (area51.caracore.com.br e NXDOMAIN, medido 2026-12-16). O stub
+# HTML correspondente serve aviso, nao redirecionamento.
+$RetiredProducts = @('area51')
 
 function Normalize-RedirectBase([string]$Url) {
     $d = $Url.Trim().ToLowerInvariant()
@@ -58,6 +62,19 @@ foreach ($product in $ProductBases.Keys | Sort-Object) {
         }
     } else {
         [void]$issues.Add("_redirects: falta regra catch-all /delivery/$product/*")
+    }
+}
+
+if (Test-Path -LiteralPath $redirectsPath) {
+    foreach ($line in Get-Content -LiteralPath $redirectsPath -Encoding UTF8) {
+        $t = $line.Trim()
+        if (-not $t -or $t.StartsWith('#')) { continue }
+        foreach ($retired in $RetiredProducts) {
+            $from = ($t -split '\s+')[0]
+            if ($from -eq "/delivery/$retired" -or $from.StartsWith("/delivery/$retired/")) {
+                [void]$issues.Add("RETIRED_RULE_PRESENT: _redirects guarda regra de produto aposentado -> $t")
+            }
+        }
     }
 }
 

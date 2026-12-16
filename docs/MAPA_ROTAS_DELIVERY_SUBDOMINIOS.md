@@ -21,7 +21,7 @@
 | Circuito Ferradura | /delivery/circuito/ | https://circuito.caracore.com.br/ | mapeado |
 | Reino OIDC | /delivery/oidc/ | https://oidc.caracore.com.br/ | mapeado |
 | Seed | /delivery/seed/ | https://seed.caracore.com.br/ | mapeado |
-| Area 51 | /delivery/area51/ | https://area51.caracore.com.br/ | mapeado |
+| Area 51 | /delivery/area51/ | — (loja fora do ar) | aposentado 16/12/2026; stub serve aviso, sem redirect |
 | RU | /delivery/ru/ | https://ru.caracore.com.br/ | mapeado |
 | CSO | /delivery/cso/ | https://cso.caracore.com.br/ | mapeado (aplicação) |
 | Ink | /delivery/ink/ | https://ink.caracore.com.br/ | mapeado |
@@ -30,6 +30,8 @@
 | Helianto | /delivery/helianto/ | https://helianto.caracore.com.br/ | vitrine restaurada 10/10/2026; GA 30/12/2029 |
 
 O destino oficial acima é a vitrine. Em 10/10/2026 o arquivo `_redirects` da matriz ainda envia `/delivery/mkt/` para a Sala e `/delivery/helianto/` para o portfólio. Esse apontamento legado fica para a camada da matriz.
+
+**Exceção aposentada:** a Área 51 não tem loja no ar — `area51.caracore.com.br` não resolve no DNS (NXDOMAIN, medido 16/12/2026). As rotas `/delivery/area51...` respondem o aviso estático local e não têm regra em `_redirects`; a identidade da frente segue no portfólio (`portfolio.html#area-51`) e na wiki local (`area51/wiki/`).
 
 ## Prioridade por impacto (baseline 2026-04-04)
 Referencias fora de delivery para cada rota legado, usadas para ordenar a migracao.
@@ -86,11 +88,11 @@ Referencias fora de delivery para cada rota legado, usadas para ordenar a migrac
 | Circuito Ferradura | /delivery/circuito/index.html | https://circuito.caracore.com.br/ |
 | Circuito Ferradura | /delivery/circuito/canal-feedback.html | https://circuito.caracore.com.br/canal-feedback.html |
 | Circuito Ferradura | /delivery/circuito/licenca-uso.html | https://circuito.caracore.com.br/licenca-uso.html |
-| Area 51 | /delivery/area51/ | https://area51.caracore.com.br/ |
-| Area 51 | /delivery/area51/index.html | https://area51.caracore.com.br/ |
-| Area 51 | /delivery/area51/download.html | https://area51.caracore.com.br/download.html |
-| Area 51 | /delivery/area51/canal-feedback.html | https://area51.caracore.com.br/canal-feedback.html |
-| Area 51 | /delivery/area51/licenca-uso.html | https://area51.caracore.com.br/licenca-uso.html |
+| Area 51 | /delivery/area51/ | aviso estático em `delivery/area51/index.html` (sem loja) |
+| Area 51 | /delivery/area51/index.html | aviso estático em `delivery/area51/index.html` (sem loja) |
+| Area 51 | /delivery/area51/download.html | aviso estático em `delivery/area51/download.html` (sem loja) |
+| Area 51 | /delivery/area51/canal-feedback.html | aviso estático em `delivery/area51/canal-feedback.html` (sem loja) |
+| Area 51 | /delivery/area51/licenca-uso.html | aviso estático em `delivery/area51/licenca-uso.html` (sem loja) |
 | RU | /delivery/ru/ | https://ru.caracore.com.br/ |
 | RU | /delivery/ru/index.html | https://ru.caracore.com.br/ |
 | RU | /delivery/ru/canal-feedback.html | https://ru.caracore.com.br/canal-feedback.html |
@@ -119,4 +121,4 @@ Referencias fora de delivery para cada rota legado, usadas para ordenar a migrac
 ## Edge / hospedeiro (implementado no repo)
 
 - **`_redirects`** (Netlify e compatíveis): na raiz do `caracore-site` — redirects 301 para `/delivery/{produto}/...` → lojas, `/delivery/pdv-rust/*` → pdv-rust, `/delivery/sala/*` → Sala canónica, etc. É o mapa declarado; o Pages não aplica o ficheiro.
-- **GitHub Pages** (produção actual): stubs HTML mínimos em `delivery/{produto}/` (meta refresh + `location.replace`); ver `delivery/README.md`.
+- **GitHub Pages** (produção actual): stubs HTML mínimos em `delivery/{produto}/` (meta refresh + `location.replace`); ver `delivery/README.md`. Produto aposentado foge da regra: o stub serve aviso com `noindex`, sem redirect e sem ligação absoluta para a loja morta.

@@ -70,9 +70,8 @@
 /delivery/seed/     https://seed.caracore.com.br/   301
 /delivery/seed/*    https://seed.caracore.com.br/:splat   301
 
-/delivery/area51      https://area51.caracore.com.br/   301
-/delivery/area51/     https://area51.caracore.com.br/   301
-/delivery/area51/*    https://area51.caracore.com.br/:splat   301
+# Área 51: loja aposentada — area51.caracore.com.br não resolve no DNS (NXDOMAIN, medido 16/12/2026).
+# Sem regra 301 para um destino inexistente; os stubs em delivery/area51/ servem aviso estático.
 
 /delivery/ru      https://ru.caracore.com.br/   301
 /delivery/ru/     https://ru.caracore.com.br/   301

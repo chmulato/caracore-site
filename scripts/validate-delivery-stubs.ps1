@@ -12,7 +12,6 @@ $ProductBases = @{
     'circuito'     = 'https://circuito.caracore.com.br'
     'oidc'         = 'https://oidc.caracore.com.br'
     'seed'         = 'https://seed.caracore.com.br'
-    'area51'       = 'https://area51.caracore.com.br'
     'ru'           = 'https://ru.caracore.com.br'
     'cso'          = 'https://cso.caracore.com.br'
     'ink'          = 'https://ink.caracore.com.br'
@@ -25,6 +24,11 @@ $ProductBases = @{
 $FileAliases = @{
     'download-oficial.html' = 'download.html'
 }
+
+# Produtos com loja aposentada: o stub nao redireciona, ele avisa. A loja
+# area51.caracore.com.br nao resolve no DNS (NXDOMAIN, medido 2026-12-16),
+# entao um stub desses produtos nao pode levar redirect nem ligacao absoluta.
+$RetiredProducts = @('area51')
 
 function Normalize-RedirectUrl([string]$Url) {
     if (-not $Url) { return '' }
@@ -81,6 +85,18 @@ foreach ($file in Get-ChildItem -Path $deliveryRoot -Recurse -Filter '*.html' -F
     if ($parts.Count -lt 2) { continue }
     $product = $parts[0]
     $fileName = $parts[-1]
+    if ($RetiredProducts -contains $product) {
+        $checked++
+        $retiredHtml = [IO.File]::ReadAllText($file.FullName)
+        $autoNav = [regex]::Matches($retiredHtml, 'http-equiv="refresh"|location\.replace\(|href="https?://', 'IgnoreCase')
+        if ($autoNav.Count -gt 0) {
+            [void]$issues.Add("RETIRED_HAS_REDIRECT: delivery/$rel ($($autoNav.Count) ligacoes para loja aposentada)")
+        }
+        if ($retiredHtml -notmatch 'name="robots"[^>]+content="noindex"') {
+            [void]$issues.Add("RETIRED_MISSING_NOINDEX: delivery/$rel")
+        }
+        continue
+    }
     $expected = Get-ExpectedRedirectUrl -Product $product -FileName $fileName
     if (-not $expected) {
         [void]$issues.Add("UNKNOWN_PRODUCT: delivery/$rel (produto '$product')")

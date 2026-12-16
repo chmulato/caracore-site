@@ -119,13 +119,6 @@ Objetivo: Todas as lojas do ecossistema Cara Core devem ter o mesmo "molde" de c
     index  download  tecnologia  canal-feedback  ativacao  compra  readme  portal-controle  .nojekyll  tools/README (opcional)
     Observacao: ferramenta interna — nao a venda; badge "Interno"; sem CTAs comerciais.
 
-  AREA 51 — IDENTIDADE INSTITUCIONAL
-    Matriz: portfolio.html#area-51 + secure/ (OIDC matriz)
-    Loja:   caracore-caracol-releases/docs/
-    index  produto  servicos  wiki  download (como comecar)  apresentacao-tecnica  licenca-uso  canal-feedback
-    Oficina: caracore-area51 (baseline 0.1.0-dev)
-    Observacao: produto licenciado (titularidade GF); entrega via licenca — nao download publico. Suporte Area 51 = servico contratado (niveis 2-3). Repo renomeado de caracore-area51-releases (vitrine do Caracol Lab); loja area51.caracore.com.br fora do ar.
-
   HELIANTO CONDOMINIUM
     Matriz: portfolio.html#caracore-helianto
     Oficina: caracore-helianto/

@@ -471,10 +471,6 @@
         <h3 class="eco2-group-title"><i class="bi bi-building" aria-hidden="true"></i> Ferramentas institucionais</h3>
         <ul class="eco2-support-list">
           <li>
-            <a href="portfolio.html#area-51">Área 51</a>
-            <span>Identidade e acesso institucional licenciado (OAuth 2.1 · OIDC).</span>
-          </li>
-          <li>
             <a href="https://seed.caracore.com.br/" target="_blank" rel="noopener">Seed</a>
             <span>Gestão local de clientes e licenças; piloto público sob MIT.</span>
           </li>
@@ -614,7 +610,7 @@
       <details class="eco2-detail">
         <summary>
           <span class="eco2-detail-title"><i class="bi bi-table" aria-hidden="true"></i> Catálogo canônico</span>
-          <span class="eco2-detail-meta">13 produtos · 4 estágios</span>
+          <span class="eco2-detail-meta">12 produtos · 4 estágios</span>
         </summary>
         <div class="eco2-detail-body">
           <!-- Catálogo canônico -->
@@ -1024,24 +1020,6 @@
         </div>
       </article>
 
-      <article class="eco-product-card eco-product-card--institucional cc-card-area51">
-        <div class="eco-product-card-head">
-          <i class="bi bi-shield-lock eco-product-icon" aria-hidden="true"></i>
-          <span class="eco-status eco-status-done">Disponível</span>
-        </div>
-        <h3>Área 51 — identidade e acesso institucional</h3>
-        <p class="eco-product-stack">OAuth 2.1 · OIDC · PKCE · baseline 0.1.0-dev</p>
-        <ul class="eco-product-bullets">
-          <li>Nível 1: pacote licenciado (baseline, laboratório e documentação)</li>
-          <li>Níveis 2-3: implantação assistida e suporte institucional</li>
-        </ul>
-        <p class="eco-product-meta"><strong>Loja:</strong> fora do ar nesta data; a presença institucional fica no portfólio da matriz e na wiki do produto.</p>
-        <div class="eco-product-cta">
-          <a href="https://wiki.caracore.com.br/projeto-area51.html" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Wiki do produto</a>
-          <a href="portfolio.html#area-51" class="btn btn-sm btn-outline-secondary">Portfólio</a>
-        </div>
-      </article>
-
       <article class="eco-product-card eco-product-card--gratuito cc-card-mkt">
         <div class="eco-product-card-head">
           <i class="bi bi-gift eco-product-icon" aria-hidden="true"></i>
@@ -1160,7 +1138,6 @@
         <a href="portfolio.html#caracore-pdv-rust" class="eco-map-node eco-map-node--satelite">PDV Rust · piloto</a>
         <a href="portfolio.html#caracore-cso" class="eco-map-node eco-map-node--satelite">CSO Transportes · pacote 1.0.0</a>
         <a href="https://caracol.caracore.com.br/" class="eco-map-node eco-map-node--satelite" target="_blank" rel="noopener">Caracol Lab Escola e Aprendizado</a>
-        <a href="portfolio.html#area-51" class="eco-map-node eco-map-node--satelite">Área 51</a>
       </div>
       <div class="eco-map-row">
         <a href="portfolio.html#caracore-mkt" class="eco-map-node eco-map-node--gratuito"><i class="bi bi-gift"></i> MKT · gratuito</a>
@@ -1224,7 +1201,7 @@
         <div class="eco-audience-card">
           <i class="bi bi-shield-lock"></i>
           <h3>Governança de identidade</h3>
-          <p class="small text-muted mb-0">Área 51 (identidade institucional licenciada: pacote + suporte).</p>
+          <p class="small text-muted mb-0">A casa documenta a arquitetura de identidade e acesso que usa (OAuth 2.1 · OIDC); não é produto à venda.</p>
         </div>
       </div>
       <div class="col-md-6 col-lg-4">
@@ -1377,7 +1354,7 @@ flowchart TB
     end
     subgraph BRINCOS["Complementos"]
         P1r[PDV Rust + Tauri — piloto]
-        P6[Área 51]
+        P_CL[Caracol Lab Escola e Aprendizado]
         P7[Cara Core Seed]
         P8[Cara Core MKT]
     end
@@ -1387,7 +1364,7 @@ flowchart TB
         O_CSO[caracore-cso-quarkus]
         O5[caracore-hub]
         O_INK[caracore-ink]
-        O6[caracore-area51]
+        O_CL[caracore-caracol]
         O7[caracore-seed]
         O8[caracore-mkt]
     end
@@ -1404,13 +1381,13 @@ flowchart TB
         G10[Helianto Condominium]
     end
     M --> P1 & P5 & P_CSO & P_INK
-    M --> P1r & P6 & P7 & P8
+    M --> P1r & P7 & P8
     P1 --> O1
     P1r --> O1r
     P_CSO --> O_CSO
     P5 --> O5
     P_INK --> O_INK
-    P6 --> O6
+    P_CL --> O_CL
     P7 --> O7
     P8 --> O8
     O1 --> L1
@@ -1418,13 +1395,13 @@ flowchart TB
     O_CSO --> L_CSO
     O5 --> L5
     O_INK --> L_INK
-    O6 --> L6
+    O_CL --> L6
     O7 --> L7
     M --> G10
           </div>
         </div>
         <p class="small text-muted mb-4">
-          <strong>Produtos principais (núcleo):</strong> PDV (v4.0.0 lançada em 08/11/2026, com a v3.2.12-free como versão anterior), Hub (gestão logística de ponto de retirada com banco SQLite local, pré-release Windows v2.1.0-rc1.10 com aceite de QA pendente; GA planejado para 06/04/2027), CSO (Frotas em produção e Transportes com pacote 1.0.0 publicado em 06/12/2026; a integração com o Virtual Tracker tem alvo em 2028) e Ink Agenda (Desktop v2.2.1 publicado em 04/11/2026; 2.3.0 planejada para 29/01/2027). <strong>Complementos:</strong> PDV Rust (piloto v0.1.4), Área 51, Cara Core MKT, Cara Core Seed e a frente educacional no guarda-chuva <a href="https://caracol.caracore.com.br/" target="_blank" rel="noopener">Caracol Lab Escola e Aprendizado</a>; Helianto (2029) na Garagem.
+          <strong>Produtos principais (núcleo):</strong> PDV (v4.0.0 lançada em 08/11/2026, com a v3.2.12-free como versão anterior), Hub (gestão logística de ponto de retirada com banco SQLite local, pré-release Windows v2.1.0-rc1.10 com aceite de QA pendente; GA planejado para 06/04/2027), CSO (Frotas em produção e Transportes com pacote 1.0.0 publicado em 06/12/2026; a integração com o Virtual Tracker tem alvo em 2028) e Ink Agenda (Desktop v2.2.1 publicado em 04/11/2026; 2.3.0 planejada para 29/01/2027). <strong>Complementos:</strong> PDV Rust (piloto v0.1.4), Cara Core MKT, Cara Core Seed e a frente educacional no guarda-chuva <a href="https://caracol.caracore.com.br/" target="_blank" rel="noopener">Caracol Lab Escola e Aprendizado</a>; Helianto (2029) na Garagem.
         </p>
 
         

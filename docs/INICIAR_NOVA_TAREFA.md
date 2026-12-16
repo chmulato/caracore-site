@@ -253,7 +253,7 @@ Redirect legado: `docs/portfolio.html` → matriz.
 
 1. **Tratar Rust como substituto do Java** — são linhas paralelas (v3.2.x ≠ v0.1.x).
 2. **Usar `/releases/latest` de `caracore-pdv-releases` para o Rust** — esse latest é o canal **Java**. Rust = `caracore-rust-pdv-releases/releases`.
-3. **Descrever Hub como Flask / central telefônica** — Hub é encomendas (Jakarta EE). Flask é Área 51.
+3. **Descrever Hub como Flask / central telefônica** — Hub é encomendas (Jakarta EE). Flask é o backend da área restrita.
 4. **Descrever o banco do Hub como PostgreSQL, Docker ou Java 17** — o banco é SQLite local (WAL) no computador. Stack pública: Java 25, Jakarta EE 10, Tomcat 10.1.
 5. **Vender CSO como GPS** — Frotas é gestão administrativa; Virtual Tracker™ é produto separado.
 6. **Duplicar vitrine longa na matriz** — resumo + CTA para loja.

@@ -42,12 +42,12 @@ python scripts/teste.py
 
 **Páginas Testadas:**
 
-- `/index.html` - Página inicial com link "Área 51"
+- `/index.html` - Página inicial com link para a área restrita
 - `/secure/index.html` - Login OAuth
 - `/secure/callback.html` - Callback OAuth
 - `/secure/restrita.html` - Área protegida
 - `/secure/logout.html` - Logout
-- `/secure/historia.html` - História da Área 51
+- `/secure/historia.html` - História da área restrita
 - `/secure/super-admin-setup.html` - Configuração de super admin
 - `/secure/request-access-enhanced.html` - Solicitação de acesso
 - `/secure/approval-requests.html` - Aprovação de solicitações

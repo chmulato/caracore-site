@@ -34,11 +34,6 @@
   color: white;
 }
 
-.nav-badge-area51 {
-  background: linear-gradient(120deg, #667eea 0%, #764ba2 100%);
-  color: white;
-}
-
 .nav-badge-python {
   background: linear-gradient(120deg, #2E8B57 0%, #228B22 100%);
   color: white;
@@ -132,10 +127,6 @@
 
 .project-header.reino {
   background: linear-gradient(120deg, #8f6ed5 0%, #5f2c82 100%);
-}
-
-.project-header.area51 {
-  background: linear-gradient(120deg, #667eea 0%, #764ba2 100%);
 }
 
 .project-header.circuito-python,

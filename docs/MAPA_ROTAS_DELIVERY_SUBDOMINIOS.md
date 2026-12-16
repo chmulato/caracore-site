@@ -21,7 +21,7 @@
 | Circuito Ferradura | /delivery/circuito/ | https://circuito.caracore.com.br/ | mapeado |
 | Reino OIDC | /delivery/oidc/ | https://oidc.caracore.com.br/ | mapeado |
 | Seed | /delivery/seed/ | https://seed.caracore.com.br/ | mapeado |
-| Area 51 | /delivery/area51/ | — (loja fora do ar) | aposentado 16/12/2026; stub serve aviso, sem redirect |
+| Rota aposentada | /delivery/area51/ | — (sem destino) | desativada 16/12/2026; stub serve aviso genérico, sem redirect |
 | RU | /delivery/ru/ | https://ru.caracore.com.br/ | mapeado |
 | CSO | /delivery/cso/ | https://cso.caracore.com.br/ | mapeado (aplicação) |
 | Ink | /delivery/ink/ | https://ink.caracore.com.br/ | mapeado |
@@ -31,7 +31,7 @@
 
 O destino oficial acima é a vitrine. Em 10/10/2026 o arquivo `_redirects` da matriz ainda envia `/delivery/mkt/` para a Sala e `/delivery/helianto/` para o portfólio. Esse apontamento legado fica para a camada da matriz.
 
-**Exceção aposentada:** a Área 51 não tem loja no ar — `area51.caracore.com.br` não resolve no DNS (NXDOMAIN, medido 16/12/2026). As rotas `/delivery/area51...` respondem o aviso estático local e não têm regra em `_redirects`; a identidade da frente segue no portfólio (`portfolio.html#area-51`) e na wiki local (`area51/wiki/`).
+**Exceção aposentada:** a frente que ocupava esta rota deixou de existir como produto e não tem loja no ar — o subdomínio antigo não resolve no DNS (NXDOMAIN, medido 16/12/2026). As rotas `/delivery/area51...` respondem o aviso estático local e não têm regra em `_redirects`; a identidade da frente segue no portfólio (`portfolio.html#area-51`) e na wiki local (`area51/wiki/`).
 
 ## Prioridade por impacto (baseline 2026-04-04)
 Referencias fora de delivery para cada rota legado, usadas para ordenar a migracao.
@@ -88,11 +88,11 @@ Referencias fora de delivery para cada rota legado, usadas para ordenar a migrac
 | Circuito Ferradura | /delivery/circuito/index.html | https://circuito.caracore.com.br/ |
 | Circuito Ferradura | /delivery/circuito/canal-feedback.html | https://circuito.caracore.com.br/canal-feedback.html |
 | Circuito Ferradura | /delivery/circuito/licenca-uso.html | https://circuito.caracore.com.br/licenca-uso.html |
-| Area 51 | /delivery/area51/ | aviso estático em `delivery/area51/index.html` (sem loja) |
-| Area 51 | /delivery/area51/index.html | aviso estático em `delivery/area51/index.html` (sem loja) |
-| Area 51 | /delivery/area51/download.html | aviso estático em `delivery/area51/download.html` (sem loja) |
-| Area 51 | /delivery/area51/canal-feedback.html | aviso estático em `delivery/area51/canal-feedback.html` (sem loja) |
-| Area 51 | /delivery/area51/licenca-uso.html | aviso estático em `delivery/area51/licenca-uso.html` (sem loja) |
+| Rota aposentada | /delivery/area51/ | aviso estático em `delivery/area51/index.html` (sem loja) |
+| Rota aposentada | /delivery/area51/index.html | aviso estático em `delivery/area51/index.html` (sem loja) |
+| Rota aposentada | /delivery/area51/download.html | aviso estático em `delivery/area51/download.html` (sem loja) |
+| Rota aposentada | /delivery/area51/canal-feedback.html | aviso estático em `delivery/area51/canal-feedback.html` (sem loja) |
+| Rota aposentada | /delivery/area51/licenca-uso.html | aviso estático em `delivery/area51/licenca-uso.html` (sem loja) |
 | RU | /delivery/ru/ | https://ru.caracore.com.br/ |
 | RU | /delivery/ru/index.html | https://ru.caracore.com.br/ |
 | RU | /delivery/ru/canal-feedback.html | https://ru.caracore.com.br/canal-feedback.html |

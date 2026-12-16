@@ -1,5 +1,7 @@
 ﻿# Área 51 - Adicionado ao Portfólio
 
+> **Registro arquivado em 16/12/2026.** Este documento descreve o bloco de portfólio de uma frente que a Cara Core Informática deixou de oferecer como produto. Nada aqui é oferta vigente: o texto acima é fotografia de 2025.
+
 ## ✅ Atualização Concluída
 
 ### Projeto Adicionado: Área 51 - Sistema de Autenticação Enterprise

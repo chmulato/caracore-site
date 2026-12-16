@@ -69,7 +69,7 @@ cara-core/
 
 | Arquivo | Descrição | Projeto |
 |---------|-----------|---------|
-| `area51-architecture.mmd` | Arquitetura OAuth 2.1 + OIDC | Área 51 |
+| `area51-architecture.mmd` | Arquitetura OAuth 2.1 + OIDC | área restrita (`secure/`) |
 | `caracore-hub-architecture.mmd` | Sistema Hub multi-usuário | Caracore Hub |
 | `caracore-seed-architecture.mmd` | Template Seed base | Caracore Seed |
 | `reino-oidc-journey.mmd` | Jornada educacional OIDC | Reino OIDC |

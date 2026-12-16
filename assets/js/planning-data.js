@@ -119,13 +119,12 @@ window.CARACORE_PLANNING = {
         label: "Ferramentas complementares",
         icon: "tools",
         hint: "Apoio à operação e a projetos de nicho.",
-        items: ["area51", "eco", "gaspar"],
+        items: ["eco", "gaspar"],
       },
     ],
 
     /** Uma linha por projeto: por que ele está naquela cor do semáforo. */
     semaforo: {
-      area51: "Baseline 0.1.0-dev publicada; loja pública fora do ar.",
       ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
       "rebeldia-mecatronica": "Livro e PDF publicados; app em estudo.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
@@ -263,7 +262,7 @@ window.CARACORE_PLANNING = {
       },
       {
         term: "O que significa protótipo",
-        text: "Protótipo é prova técnica ou demonstração, sem compromisso de suporte nem de prazo — o baseline 0.1.0-dev da Área 51 está nesse estágio. Protótipo não entra na fila da cota.",
+        text: "Protótipo é prova técnica ou demonstração, sem compromisso de suporte nem de prazo. Protótipo não entra na fila da cota.",
       },
     ],
   },
@@ -411,28 +410,8 @@ window.CARACORE_PLANNING = {
       ],
     },
     {
-      id: "area51",
-      n: 4,
-      name: "Área 51",
-      core: false,
-      state: "done",
-      tone: "area51",
-      shop: "",
-      hundred: "Baseline institucional 0.1.0-dev publicada; a loja pública está fora do ar.",
-      now: "Pacote licenciado publicado. Não é o Hub nem o CSO.",
-      history: [
-        { m: "2026-06", p: 90 },
-        { m: "2026-07", p: 95 },
-        { m: "2026-08", p: 100 },
-        { m: "2026-09", p: 100 },
-        { m: "2026-10", p: 100 },
-        { m: "2026-11", p: 100 },
-        { m: "2026-12", p: 100 },
-      ],
-    },
-    {
       id: "ink",
-      n: 5,
+      n: 4,
       name: "Ink Agenda",
       core: true,
       state: "ok",
@@ -452,7 +431,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "seed",
-      n: 6,
+      n: 5,
       name: "Seed",
       core: false,
       state: "watch",
@@ -472,7 +451,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "cso",
-      n: 7,
+      n: 6,
       name: "CSO",
       core: true,
       state: "watch",
@@ -492,7 +471,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "rebeldia-mecatronica",
-      n: 8,
+      n: 7,
       name: "A Rebeldia da Mecatrônica",
       core: false,
       state: "ok",
@@ -508,7 +487,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "eco",
-      n: 9,
+      n: 8,
       name: "CaraCore Eco",
       core: false,
       state: "watch",
@@ -523,7 +502,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "gaspar",
-      n: 10,
+      n: 9,
       name: "Gaspar",
       core: false,
       state: "watch",

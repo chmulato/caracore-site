@@ -20,7 +20,7 @@ O site de cada produto **é** o produto na web (oferta, download, docs, feedback
   Reino OIDC                   https://oidc.caracore.com.br/
   Minerador 4.0 ETE            https://ete.caracore.com.br/
   Cara Core Seed               https://seed.caracore.com.br/
-  Suporte Área 51              https://area51.caracore.com.br/
+  Caracol Lab Escola           https://caracol.caracore.com.br/                      Escola e aprendizado; vitrine da frente educacional (não é produto à venda).
   RU Soberano                  https://ru.caracore.com.br/
   CaraCore CSO                 https://cso-transp.caracore.com.br/                      Loja única: Transportes + Virtual Tracker integrado em desenvolvimento, alvo 08/11/2028 condicionado aos gates INT; sem contratação antecipada. Frotas disponível em cso.caracore.com.br, sem GPS. Clone: D:\onedrive\dev\caracore-cso-releases.
   Ink Agenda                   https://ink.caracore.com.br/                 Desktop v2.2.1 (Latest, 04/11/2026) para Windows e Linux, unsigned, 3 perfis, equipe com papéis e mensageria WhatsApp/Telegram · próximo: Desktop 2.3.0 em 06/04/2027 (5 dias/mês de nov/2026 a abril) · PWA pós-Hub, não antes de 2028 (/pwa.html); macOS sem instalador

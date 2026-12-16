@@ -21,7 +21,7 @@ assets/
     ├── logo_p.png        # Logotipo pequeno
     ├── security.png      # Imagem de segurança
     └── portfolio/        # Imagens e diagramas do portfólio
-        ├── area51-architecture.mmd      # Diagrama Área 51
+        ├── area51-architecture.mmd      # Diagrama do sistema de acesso
         ├── caracore-hub-architecture.mmd  # Diagrama Hub
         ├── caracore-seed-architecture.mmd # Diagrama Seed
         └── reino-oidc-journey.mmd        # Diagrama Reino OIDC
@@ -125,7 +125,7 @@ Contém recursos visuais do portfólio:
 #### Diagramas Disponíveis
 
 1. **area51-architecture.mmd**
-   - Arquitetura do sistema Área 51
+   - Arquitetura do sistema de acesso da casa
    - Componentes: Frontend, Backend, Provedores OIDC, Armazenamento
    - Fluxo completo de autenticação OAuth 2.1 + OIDC
 

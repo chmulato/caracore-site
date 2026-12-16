@@ -1,4 +1,5 @@
 # Validação de negócio — ecossistema Cara Core
+> **Nota de 16/12/2026:** laudo datado, preservado como registro. A frente institucional nomeada "Área 51" saiu do catálogo da casa — não é produto, vitrine nem loja; as linhas que a nomeiam refletem a data do documento, não o estado de hoje.
 
 Objetivo: checklist de coerência comercial — produtos, preços, fluxos e discurso.
 Uso interno. Atualizado: 2026-11-04 (secção Ink; restantes leituras anteriores).

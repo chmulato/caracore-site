@@ -77,7 +77,6 @@ Referências vivas: [ECOSYSTEM_CARA_CORE.md](ECOSYSTEM_CARA_CORE.md) · [ECOSYST
 | Reino OIDC | `#reino-oidc` | oidc.* | Entrega activa |
 | Circuito Ferradura | `#circuito-python` | circuito.* | Entrega activa |
 | Hub | `#caracore-hub` | hub.* | Evolução |
-| Área 51 | `#area-51` | area51.* | Serviço |
 | Seed | `#caracore-seed` | seed.* | Só informativo |
 | Mkt / Sala | `#caracore-mkt` | mkt.* (Sala: tools/sala) | Ferramenta interna · vitrine gratuita |
 | RU Soberano | `#caracore-ru` | ru.* | Garagem → 18/06/2027 |

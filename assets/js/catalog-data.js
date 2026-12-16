@@ -204,22 +204,6 @@
         nota: 'Livro e app de estudo do mesmo produto. É material didático, não núcleo: não consome a cota de Agent.'
       },
       {
-        id: 'area51',
-        nome: 'Área 51',
-        categoria: 'institucional',
-        estagio: 'disponivel',
-        versao: 'baseline 0.1.0-dev',
-        detalhe: 'Identidade e acesso institucional: pacote licenciado, implantação assistida e suporte.',
-        free: 'Sem edição gratuita publicada.',
-        pago: 'Níveis 1 a 3 (licença, implantação e suporte institucional).',
-        preco: 'sob proposta',
-        pagamento: 'Contratação institucional.',
-        loja: 'loja pública fora do ar nesta data',
-        url: 'portfolio.html#area-51',
-        portfolio: 'portfolio.html#area-51',
-        nota: 'Não confundir com a área restrita do site (secure/), também chamada Área 51 no menu.'
-      },
-      {
         id: 'seed',
         nome: 'Cara Core Seed',
         categoria: 'institucional',
@@ -275,8 +259,7 @@
     notas: [
       'Marca: "Cara Core Informática" nomeia a empresa; "CaraCore" é prefixo de produto (CaraCore PDV, CaraCore Hub, CaraCore CSO, CaraCore Seed), como nos instaladores e nas lojas.',
       'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local, versão anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
-      'A frente educacional da casa é o guarda-chuva "Caracol Lab Escola e Aprendizado" (caracol.caracore.com.br); a oferta institucional de identidade é a "Área 51".',
-      '"Área 51" do catálogo é o produto institucional da casa; a loja pública está fora do ar nesta data e a área restrita do site (secure/) é outro destino.',
+      'A frente educacional da casa é o guarda-chuva "Caracol Lab Escola e Aprendizado" (caracol.caracore.com.br).',
       '"A Rebeldia da Mecatrônica" é o livro; "Universo Rebeldia" é o app de estudo do mesmo produto, não um segundo produto do catálogo.',
       'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta (RC)" são estágios; "Gratuito" é preço.',
       'Planos de desenvolvimento de sites são serviço de engenharia, fora deste catálogo: consulte a página Sites da matriz.'

@@ -1,5 +1,5 @@
 /**
- * Área 51 Wiki - JavaScript
+ * Wiki de Autenticação e Acesso - JavaScript
  * Controla navegação suave e highlight de seções ativas
  */
 

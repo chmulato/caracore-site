@@ -8,7 +8,7 @@ param(
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
 $items = @(
-    @{ Dir = "caracore-caracol-releases"; Title = "Área 51"; Proj = "projeto-area51.html"; Desc = "Reino das Entidades Federadas (OpenID Connect), autenticação enterprise e consultoria OIDC."; ExtraHref = "../download.html"; ExtraLabel = "Download / o que entrega" }
+    @{ Dir = "caracore-caracol-releases"; Title = "Caracol Lab"; Proj = "projeto-area51.html"; Desc = "Caracol Lab Escola e Aprendizado: material de estudo de OAuth 2.1 e OpenID Connect."; ExtraHref = "../download.html"; ExtraLabel = "Download / o que entrega" }
     @{ Dir = "caracore-pdv-releases"; Title = "CaraCore PDV"; Proj = "projeto-pdv.html"; Desc = "PDV Bunker Digital, SQLite, Reforma Tributária, PIX e operação offline."; ExtraHref = "../download.html"; ExtraLabel = "Download / releases" }
     @{ Dir = "caracore-seed-releases"; Title = "Cara Core Seed"; Proj = "projeto-seed.html"; Desc = "Contador de licenças e gestão de ativos Windows."; ExtraHref = "../download.html"; ExtraLabel = "Download" }
     @{ Dir = "caracore-oidc-releases"; Title = "Reino OIDC"; Proj = "projeto-reino.html"; Desc = "Educação OAuth 2.1 e OpenID Connect (material educacional)."; ExtraHref = "../download.html"; ExtraLabel = "Download" }

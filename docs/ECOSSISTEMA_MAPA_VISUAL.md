@@ -23,7 +23,7 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 ```text
               [ PDV 4 ]  [ CaraCore Hub ]  [ CSO Frotas ]  [ Ink Agenda ]
                   ─── Produtos Principais · caixa, encomendas, frota e agenda ───
-     PDV Rust · CSO Transportes · Caracol Lab Escola e Aprendizado · Área 51  (complementos)
+     PDV Rust · CSO Transportes · Caracol Lab Escola e Aprendizado  (complementos)
                     MKT gratuito · Seed piloto público
                     Helianto · Dez/2029  (Garagem — data futura)
 ```
@@ -32,7 +32,7 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 |--------|------------|----------|
 | Núcleo | `.eco-map-node--nucleo` | PDV 4, CaraCore Hub, CSO Frotas, Ink Agenda |
 | Bunker | `.eco-map-core` | Faixa central: produtos principais |
-| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Transportes, Caracol Lab Escola e Aprendizado, Área 51 |
+| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Transportes, Caracol Lab Escola e Aprendizado |
 | Gratuitos | `.eco-map-node--gratuito` | MKT, Seed |
 | Garagem | `.eco-map-node--garagem` | Helianto (Dez/2029) |
 
@@ -40,7 +40,7 @@ Legenda: `.eco-map-legend` — Produtos principais (núcleo) · Complementos e f
 
 A frente educacional da casa é o guarda-chuva **Caracol Lab Escola e Aprendizado** (caracol.caracore.com.br); os antigos projetos educacionais avulsos não têm mais nó próprio na matriz.
 
-Nós clicáveis apontam para `portfolio.html#{âncora}` ou URL da loja quando aplicável. O nó **Área 51** aponta para a âncora interna `portfolio.html#area-51`: a loja pública `area51.caracore.com.br` está fora do ar nesta data, e a linha dele saiu da tabela `#lojas-oficiais` (laudo P2 do Stress Validator, 16/12/2026).
+Nós clicáveis apontam para `portfolio.html#{âncora}` ou URL da loja quando aplicável.
 
 ---
 

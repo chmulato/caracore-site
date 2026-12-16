@@ -33,7 +33,7 @@ Todas as páginas carregam `<script defer src="/assets/js/analytics.js"></script
 `</body>` (na matriz, com caminho relativo `assets/js/analytics.js`).
 
 **Fora da medição, de propósito:** `secure/` (área autenticada, bloqueada no `robots.txt`), as
-lojas fora do núcleo (OIDC, Circuito, Seed, RU, Helianto, ETE, Área 51, MKT e afins) e `404.html`
+lojas fora do núcleo (OIDC, Circuito, Seed, RU, Helianto, ETE, MKT e afins) e `404.html`
 (o teste `404 remains an error page without automatic navigation or heavy resources` exige página
 sem `<script>`; e `aligned/index.html`, que é só o seletor de idioma que redireciona em 2 s).
 

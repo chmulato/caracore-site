@@ -69,7 +69,7 @@ Regra de ouro: [FONTES_CANONICAS_MATRIZ_LOJAS.md](FONTES_CANONICAS_MATRIZ_LOJAS.
 - Varejo e caixa — PDV Java, PDV Rust, Ink Agenda
 - Operação — Hub, CSO
 - Educação — Reino OIDC, Circuito Ferradura
-- Infraestrutura — Área 51, Seed, Sala Cara Core (Mkt)
+- Infraestrutura — Seed, Sala Cara Core (Mkt)
 - Nicho — Minerador 4.0, RU Soberano
 
 Detalhes: [PORTFOLIO_README.md](PORTFOLIO_README.md).

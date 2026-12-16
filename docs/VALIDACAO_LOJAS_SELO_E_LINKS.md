@@ -1,4 +1,5 @@
 # Validação: Selo StartUp (Seed) e links externos — Lojas GitHub
+> **Nota de 16/12/2026:** laudo datado, preservado como registro. A frente institucional nomeada "Área 51" saiu do catálogo da casa — não é produto, vitrine nem loja; as linhas que a nomeiam refletem a data do documento, não o estado de hoje.
 
 **Data:** 06/02/2026  
 **Escopo:** 8 lojas (Área 51, ETE Minerador 4.0, HUB, PDV, Soberania RU, Contador Seed, Circuito Python, Reino OIDC)

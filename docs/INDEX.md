@@ -129,12 +129,12 @@ PDV Rust: redirect para `https://pdv-rust.caracore.com.br/`. Histórico: `docs/a
 
 ---
 
-## Área 51 e backend (referência)
+## Área restrita e backend (referência)
 
 | Documento | Conteúdo |
 |-----------|----------|
 | [../secure/README.md](../secure/README.md) | Fluxo OIDC na matriz |
-| [AREA51_PORTFOLIO.md](AREA51_PORTFOLIO.md) | Bloco Área 51 no portfólio |
+| [archive/AREA51_PORTFOLIO.md](archive/AREA51_PORTFOLIO.md) | Registro histórico do bloco aposentado do portfólio |
 | `docs/archive/backend-auth/` | Deploy Azure, OAuth, fases (histórico; fora da árvore publicada) |
 
 ---
@@ -178,7 +178,7 @@ Fora da árvore publicada desde 27/11/2026: os arquivos continuam no disco e no 
 | ECOSYSTEM_LOJAS.md | PORTFOLIO_README.md | DILEMA_HISTORICO.md |
 | COMPONENTES_LOJA.md | ECOSISTEMA.md | FEEDBACK.md |
 | VALIDACAO_LOJAS_MATRIZ.md | ECOSSISTEMA_MAPA_VISUAL.md | |
-| VALIDACAO_NEGOCIO.md | AREA51_PORTFOLIO.md | |
+| VALIDACAO_NEGOCIO.md | | |
 | STATUS_ATUAL_ESTRATEGIA_DE_NEGOCIO_CC.md | | |
 
 | Índice e fluxo | Checklists e rotas |

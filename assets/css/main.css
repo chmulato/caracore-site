@@ -464,7 +464,6 @@ section, header {
 .cc-card-hub,
 .cc-card-seed,
 .cc-card-reino,
-.cc-card-area51,
 .cc-card-circuito,
 .cc-card-ete,
 .cc-card-ink,
@@ -476,8 +475,7 @@ section, header {
   border-left-width: 4px !important;
 }
 
-.cc-card-pdv,
-.cc-card-area51 {
+.cc-card-pdv {
   border-color: rgba(102, 126, 234, 0.22) !important;
   border-left-color: #667eea !important;
 }
@@ -534,7 +532,6 @@ section, header {
 .btn-cc-hub,
 .btn-cc-seed,
 .btn-cc-reino,
-.btn-cc-area51,
 .btn-cc-circuito,
 .btn-cc-ete,
 .btn-cc-ink,
@@ -546,7 +543,6 @@ section, header {
 .btn-cc-outline-hub,
 .btn-cc-outline-seed,
 .btn-cc-outline-reino,
-.btn-cc-outline-area51,
 .btn-cc-outline-circuito,
 .btn-cc-outline-ete,
 .btn-cc-outline-ink,
@@ -563,8 +559,7 @@ section, header {
   transition: transform 0.2s ease, box-shadow 0.25s ease, color 0.25s ease, background 0.25s ease;
 }
 
-.btn-cc-pdv,
-.btn-cc-area51 {
+.btn-cc-pdv {
   background: linear-gradient(120deg, #667eea 0%, #764ba2 100%);
   color: #fff !important;
   border: none;
@@ -620,8 +615,7 @@ section, header {
   border: none;
 }
 
-.btn-cc-outline-pdv,
-.btn-cc-outline-area51 {
+.btn-cc-outline-pdv {
   background: linear-gradient(120deg, #f8faff 0%, #ecefff 100%);
   color: #4b5fcf !important;
   border: 2px solid #667eea;
@@ -682,7 +676,6 @@ section, header {
 .btn-cc-hub:hover,
 .btn-cc-seed:hover,
 .btn-cc-reino:hover,
-.btn-cc-area51:hover,
 .btn-cc-circuito:hover,
 .btn-cc-ete:hover,
 .btn-cc-ink:hover,
@@ -694,7 +687,6 @@ section, header {
 .btn-cc-outline-hub:hover,
 .btn-cc-outline-seed:hover,
 .btn-cc-outline-reino:hover,
-.btn-cc-outline-area51:hover,
 .btn-cc-outline-circuito:hover,
 .btn-cc-outline-ete:hover,
 .btn-cc-outline-ink:hover,
@@ -711,7 +703,6 @@ section, header {
 .cc-badge-hub,
 .cc-badge-seed,
 .cc-badge-reino,
-.cc-badge-area51,
 .cc-badge-circuito,
 .cc-badge-ete,
 .cc-badge-ink,
@@ -722,8 +713,7 @@ section, header {
   border: none !important;
 }
 
-.cc-badge-pdv,
-.cc-badge-area51 {
+.cc-badge-pdv {
   background: linear-gradient(120deg, #667eea 0%, #764ba2 100%) !important;
 }
 

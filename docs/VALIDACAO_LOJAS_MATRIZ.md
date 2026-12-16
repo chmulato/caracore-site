@@ -1,4 +1,5 @@
 # Validação — lojas alinhadas com a matriz
+> **Nota de 16/12/2026:** laudo datado, preservado como registro. A frente institucional nomeada "Área 51" saiu do catálogo da casa — não é produto, vitrine nem loja; as linhas que a nomeiam refletem a data do documento, não o estado de hoje.
 
 Objetivo: Verificar alinhamento entre a **matriz institucional** (caracore.com.br) e as **lojas canónicas** (*.caracore.com.br). A matriz apresenta e encaminha; a loja é a fonte de vitrine, download e documentação comercial.
 

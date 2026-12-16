@@ -260,7 +260,7 @@ COMO LER ESTE ARQUIVO
   | caracore-helianto / -releases | sem agente           | PROP — GA 30/12/2029, vitrine |
   | caracore-mkt / mkt-releases  | Site Builder          | PROP — vitrine gratuita |
   | caracore-tools               | Site Builder          | PROP — Sala e ferramentas internas |
-  | caracore-area51 / -releases  | Site Builder          | PROP — consultoria |
+  | caracore-area51 / -releases  | Site Builder          | PROP — identidade e acesso |
 
   Fechamento da conta: 38 repositórios · 15 já nomeados · 14 propostos com dono ·
   9 ficam sem agente aberto (fora do núcleo ou frente congelada).

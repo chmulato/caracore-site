@@ -130,7 +130,7 @@ PRÓXIMOS PASSOS SUGERIDOS
 
 ---
 
-• Revisar páginas de delivery (PDV, RU, Ink, CSO, Área 51) para alinhar títulos e descrições ao Bunker Digital.
+• Revisar páginas de delivery (PDV, RU, Ink, CSO) para alinhar títulos e descrições ao Bunker Digital.
 • Revisar publicações (artigos) que citem "nuvem", "assinatura", "simples" ou "IA" no sentido genérico.
 ## • Considerar glosário na Wiki com definições oficiais: Bunker Digital, Soberania Local, Licenciamento de Ativo, Cognição Local via Python.
 

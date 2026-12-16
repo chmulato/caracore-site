@@ -484,9 +484,11 @@
           escapeHtml(c.priorityNote) +
           "</dd></div></dl>" +
           '<p class="pl2-core-actions">' +
-          '<a class="pl2-btn pl2-btn--primary" href="' +
-          escapeHtml(p.shop) +
-          '" rel="noopener">Abrir a loja</a>' +
+          (p.shop
+            ? '<a class="pl2-btn pl2-btn--primary" href="' +
+              escapeHtml(p.shop) +
+              '" rel="noopener">Abrir a loja</a>'
+            : "") +
           '<a class="pl2-btn" href="#produto-' +
           p.id +
           '">Histórico mensal</a></p></article>'
@@ -523,9 +525,12 @@
               '<a href="#produto-' +
               p.id +
               '">Detalhe</a>' +
-              '<a href="' +
-              escapeHtml(p.shop) +
-              '" rel="noopener">Loja</a></p></article>'
+              (p.shop
+                ? '<a href="' +
+                  escapeHtml(p.shop) +
+                  '" rel="noopener">Loja</a>'
+                : "") +
+              "</p></article>"
             );
           })
           .join("");
@@ -1107,9 +1112,13 @@
       (flag && flag.tip ? '<p class="pl-fiche-tip">' + escapeHtml(flag.tip) + "</p>" : "") +
       '<p class="pl-fiche-links"><a href="#produto-' +
       p.id +
-      '">Histórico mensal</a> · <a href="' +
-      escapeHtml(p.shop) +
-      '" rel="noopener">Abrir a loja</a></p>';
+      '">Histórico mensal</a>' +
+      (p.shop
+        ? ' · <a href="' +
+          escapeHtml(p.shop) +
+          '" rel="noopener">Abrir a loja</a>'
+        : "") +
+      "</p>";
   }
 
   function bindTowers() {

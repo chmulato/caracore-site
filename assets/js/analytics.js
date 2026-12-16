@@ -33,7 +33,6 @@
     'ru.caracore.com.br',
     'seed.caracore.com.br',
     'helianto.caracore.com.br',
-    'area51.caracore.com.br',
     'mkt.caracore.com.br'
   ];
 

@@ -417,7 +417,7 @@ window.CARACORE_PLANNING = {
       core: false,
       state: "done",
       tone: "area51",
-      shop: "https://area51.caracore.com.br/",
+      shop: "",
       hundred: "Baseline institucional 0.1.0-dev no ar (loja + wiki).",
       now: "Pacote licenciado publicado. Não é o Hub nem o CSO.",
       history: [

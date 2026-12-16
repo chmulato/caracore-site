@@ -99,8 +99,9 @@ Para cada linha: (M) matriz · (L) loja · OK / rever
 ## 8. SUPORTE ÁREA 51
 
    (M) portfolio.html#area-51
-   (L) caracore-area51-releases → area51.caracore.com.br
-   Status: OK
+   (L) repo renomeado: caracore-area51-releases → caracore-caracol-releases (vitrine do Caracol Lab)
+   Loja area51.caracore.com.br: fora do ar
+   Status: rever — loja pública fora do ar; vitrine movida para o Caracol Lab
 
 
 ## 9. MINERADOR 4.0 (ETE)

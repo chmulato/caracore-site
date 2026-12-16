@@ -12,7 +12,7 @@ function Normalize-Lf([string]$s) {
 }
 
 $stores = @(
-    @{ Rel = "caracore-area51-releases\docs\wiki\projeto-area51.html"; Proj = "projeto-area51.html"; Extra = @{ Href = "../download.html"; Label = "Download / entregas" }; Area51 = $true }
+    @{ Rel = "caracore-caracol-releases\docs\wiki\projeto-area51.html"; Proj = "projeto-area51.html"; Extra = @{ Href = "../download.html"; Label = "Download / entregas" }; Area51 = $true }
     @{ Rel = "caracore-pdv-releases\docs\wiki\projeto-pdv.html"; Proj = "projeto-pdv.html"; Extra = @{ Href = "../download.html"; Label = "Download / entregas" }; Area51 = $false }
     @{ Rel = "caracore-seed-releases\docs\wiki\projeto-seed.html"; Proj = "projeto-seed.html"; Extra = @{ Href = "../download.html"; Label = "Download / entregas" }; Area51 = $false }
     @{ Rel = "caracore-oidc-releases\docs\wiki\projeto-reino.html"; Proj = "projeto-reino.html"; Extra = @{ Href = "../download.html"; Label = "Download / entregas" }; Area51 = $false }

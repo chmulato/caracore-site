@@ -46,7 +46,7 @@ VISÃO GERAL
   caracore-oidc                 Oficina do Reino OIDC (identidade)          OAuth 2.1 / OIDC; ReinoOIDC.exe
   caracore-oidc-releases        Loja online e releases do Reino OIDC        GitHub Pages: oidc.caracore.com.br
   caracore-area51               Oficina da Área 51 (código do sistema)      Desenvolvimento; autenticação enterprise OAuth 2.1/OIDC/PKCE
-  caracore-area51-releases      Loja online do Suporte Área 51              Vitrine do serviço de consultoria; GitHub Pages
+  caracore-caracol-releases     Vitrine do Caracol Lab                      renomeado de caracore-area51-releases; loja Área 51 fora do ar
   caracore-helianto             Oficina do Helianto Condominium             Java 25 + Spring Boot 4 + React; GA 30/12/2029
   caracore-helianto-releases    Loja do Helianto Condominium                GitHub Pages: helianto.caracore.com.br (CNAME restaurado 10/10/2026)
   caracore-cso-quarkus          Oficina — CSO Gestão de Frotas (Web)        Produção `b90d1dc`, Flyway V33, FRO 24/24 desde 06/10 · freeze M1 até 08/11/2026 · `e193d6d` é commit anterior de COE · janela 08/abr–dez/2027 não reabre
@@ -110,7 +110,7 @@ Pilotos em validação
   Cara Core Seed: piloto público local gratuito sob MIT, sem ativação do próprio Seed; sem convite, checkout nem monitoramento remoto de heartbeats. Loja: seed.caracore.com.br. Pré-release candidata Windows 0.1.5 publicada para avaliação (0.1.4 é a release estável anterior), unsigned; homologação independente pendente. Linux fica fora desta etapa; o código-fonte da oficina não está publicado.
 
 Serviço institucional
-  Suporte Área 51: caracore-area51 + caracore-area51-releases. Loja: area51.caracore.com.br
+  Suporte Área 51: caracore-area51. Loja: area51.caracore.com.br (fora do ar); o repo de releases renomeou-se para caracore-caracol-releases (vitrine do Caracol Lab)
 
 
 ---

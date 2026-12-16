@@ -40,7 +40,7 @@ Legenda: `.eco-map-legend` — Produtos principais (núcleo) · Complementos e f
 
 A frente educacional da casa é o guarda-chuva **Caracol Lab Escola e Aprendizado** (caracol.caracore.com.br); os antigos projetos educacionais avulsos não têm mais nó próprio na matriz.
 
-Nós clicáveis apontam para `portfolio.html#{âncora}` ou URL da loja quando aplicável.
+Nós clicáveis apontam para `portfolio.html#{âncora}` ou URL da loja quando aplicável. O nó **Área 51** aponta para a âncora interna `portfolio.html#area-51`: a loja pública `area51.caracore.com.br` está fora do ar nesta data, e a linha dele saiu da tabela `#lojas-oficiais` (laudo P2 do Stress Validator, 16/12/2026).
 
 ---
 

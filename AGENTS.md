@@ -135,7 +135,7 @@ A Cara Core Informática desenvolve soluções sob o modelo de **Engenharia B2B*
 
 ### Produtos principais (núcleo) e demais frentes
 
-Os **quatro produtos principais** são **PDV**, **CSO**, **Hub** e **Ink Agenda** (decisão de 09/11/2026; substitui o trio anterior). As demais frentes do portfólio (PDV Rust piloto, OIDC, Seed, Circuito, Área 51, RU, BioReator 4.0, Helianto, MKT, Minerador) ficam **fora do núcleo** — satélites, o MKT gratuito e o Helianto na garagem: existem, têm loja ou vitrine, e **não** mandam na fila de Agent, na headline pública, no catálogo nem no discurso de negócio. Em conflito de cota ou de data, a frente **cede**.
+Os **quatro produtos principais** são **PDV**, **CSO**, **Hub** e **Ink Agenda** (decisão de 09/11/2026; substitui o trio anterior). As demais frentes do portfólio (PDV Rust piloto, Seed, Área 51, A Rebeldia da Mecatrônica, Eco, Gaspar, MKT, Helianto) ficam **fora do núcleo** — complementos, o MKT gratuito e o Helianto na garagem: existem, têm loja ou vitrine, e **não** mandam na fila de Agent, na headline pública, no catálogo nem no discurso de negócio. A frente educacional da matriz é apresentada só pelo guarda-chuva **Caracol Lab Escola e Aprendizado** (caracol.caracore.com.br); os projetos educacionais avulsos (Reino OIDC, Minerador/ETE, RU/BioReator, Circuito Ferradura) não têm mais entrada própria na matriz — vivem nas lojas e no guarda-chuva. Em conflito de cota ou de data, a frente **cede**.
 
 | Chave | O que é | Status público honesto |
 |---|---|---|

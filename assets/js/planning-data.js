@@ -17,7 +17,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "11/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é satélite e não manda na cota. No PDV, a v4.0.0 lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.1.0, com PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro ativados pela credencial do próprio provedor, tem meta em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.0.0 lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.1.0, com PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro ativados pela credencial do próprio provedor, tem meta em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -104,12 +104,6 @@ window.CARACORE_PLANNING = {
 
     satellites: [
       {
-        label: "Pesquisa",
-        icon: "diagram-3",
-        hint: "Modelos e simulação aplicada.",
-        items: ["minerador", "ru"],
-      },
-      {
         label: "Laboratório",
         icon: "beaker",
         hint: "Pilotos com limite explícito, fora da fila de execução.",
@@ -118,8 +112,8 @@ window.CARACORE_PLANNING = {
       {
         label: "Educação",
         icon: "mortarboard",
-        hint: "Conteúdo e trilhas de estudo, mantidos sem Agent.",
-        items: ["circuito", "oidc", "rebeldia-mecatronica"],
+        hint: "Conteúdo e trilhas de estudo, mantidos sem Agent; a frente educacional da casa vive no guarda-chuva Caracol Lab Escola e Aprendizado.",
+        items: ["rebeldia-mecatronica"],
       },
       {
         label: "Ferramentas complementares",
@@ -131,12 +125,8 @@ window.CARACORE_PLANNING = {
 
     /** Uma linha por projeto: por que ele está naquela cor do semáforo. */
     semaforo: {
-      minerador: "v1.2.3 estável; sem GA novo no horizonte.",
-      oidc: "Free 2.0.2 publicada; edição paga em desenvolvimento.",
-      circuito: "v2.0.24 na loja desde 08/10/2026.",
       area51: "Baseline 0.1.0-dev no ar.",
       ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
-      ru: "Community 1.1.1 publicada em 13/10/2026.",
       "rebeldia-mecatronica": "Livro e PDF publicados; app em estudo.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
@@ -230,7 +220,7 @@ window.CARACORE_PLANNING = {
       {
         kind: "Patrocínio",
         title: "O envelope não cobre tudo o que foi pedido",
-        lead: "US$ 20/mês até 2029 cobrem cinco marcos. Momento 2 do CSO, mês de Agent para o BioReator e PIX Split antes do Hub ficam fora.",
+        lead: "US$ 20/mês até 2029 cobrem cinco marcos. Momento 2 do CSO e PIX Split antes do Hub ficam fora.",
         effect: "Quem espera essas frentes espera por patrocínio extra, não por uma data.",
         mitigation: "Segunda cota ou on-demand pontual abre a frente sem reabrir o que já está publicado.",
       },
@@ -244,8 +234,8 @@ window.CARACORE_PLANNING = {
       {
         kind: "Projetos críticos",
         title: "Cinco produtos concentram o risco",
-        lead: "Hub, CSO, Seed, Eco e Gaspar estão em amarelo; o PDV saiu do vermelho com o lançamento da v4.0.0 em 08/11/2026. Os outros nove projetos não têm pendência que trave entrega.",
-        effect: "Nenhuma frente satélite compensa um atraso no Hub ou no Transportes.",
+        lead: "Hub, CSO, Seed, Eco e Gaspar estão em amarelo; o PDV saiu do vermelho com o lançamento da v4.0.0 em 08/11/2026. Os outros cinco projetos não têm pendência que trave entrega.",
+        effect: "Nenhuma frente complementar compensa um atraso no Hub ou no Transportes.",
         mitigation: "Semáforo acima e a lista de pontos fora do ritmo logo abaixo, item por item.",
       },
     ],
@@ -320,11 +310,10 @@ window.CARACORE_PLANNING = {
       "Ink PWA com Agent antes de 2028 (linha 3.0 em Tab até folga do núcleo)",
       "Epic Momento 2 completo, além do recorte aprovado para integração INT",
       "PWA de gestão offline cancelada; sem fila ou recuperação de trajetos offline",
-      "BioReator 4.0 com mês de Agent (Community 1.1.1 publicada; Premium em 18/06/2027, sem preço e sem PIX)",
       "PIX Split PDV em código antes do Hub no ar",
     ],
     sponsorAdds:
-      "Patrocínio acima deste envelope (segunda cota, on-demand pontual ou mês extra de Agent) abre Momento 2 ou dá mês ao BioReator. Não substitui os GAs já calendariados nem reabre o FRO.",
+      "Patrocínio acima deste envelope (segunda cota, on-demand pontual ou mês extra de Agent) abre Momento 2. Não substitui os GAs já calendariados nem reabre o FRO.",
     contactHref: "index.html#contato",
     source: "docs/CALENDARIO_COTA_CURSOR.md",
   },
@@ -335,7 +324,7 @@ window.CARACORE_PLANNING = {
       label: "2026",
       subtitle: "PDV v4 · freeze CSO M1 · Eco na vitrine",
       pct: 80,
-      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 responde com a versão 4.0.0 desde 06/12/2026. O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; o Eco chegou à v1.0.6 em 09/12/2026, e os dois entram no quadro neste mês. O freeze M1 do CSO está fechado em 04/12/2026 com as duas pernas medidas — a verificação completa com 515 testes em 97 classes e o serviço no ar com a checagem de saúde respondendo na mesma data. BioReator Community 1.1.1 publicada em 13/10 no quadro, com percentual em 12%. Premium em 18/06/2027. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
+      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 responde com a versão 4.0.0 desde 06/12/2026. O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; o Eco chegou à v1.0.6 em 09/12/2026, e os dois entram no quadro neste mês. O freeze M1 do CSO está fechado em 04/12/2026 com as duas pernas medidas — a verificação completa com 515 testes em 97 classes e o serviço no ar com a checagem de saúde respondendo na mesma data. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
     },
     {
       id: "y2027",
@@ -402,68 +391,8 @@ window.CARACORE_PLANNING = {
       ],
     },
     {
-      id: "minerador",
-      n: 3,
-      name: "Minerador 4.0",
-      core: false,
-      state: "done",
-      tone: "ete",
-      shop: "https://ete.caracore.com.br/",
-      hundred: "Canal público estável (v1.2.3) no horizonte.",
-      now: "v1.2.3 Windows/Linux/macOS. Manutenção, sem GA novo.",
-      history: [
-        { m: "2026-06", p: 88 },
-        { m: "2026-07", p: 92 },
-        { m: "2026-08", p: 100 },
-        { m: "2026-09", p: 100 },
-        { m: "2026-10", p: 100 },
-        { m: "2026-11", p: 100 },
-        { m: "2026-12", p: 100 },
-      ],
-    },
-    {
-      id: "oidc",
-      n: 4,
-      name: "Reino OIDC",
-      core: false,
-      state: "done",
-      tone: "reino",
-      shop: "https://oidc.caracore.com.br/",
-      hundred: "Sala de estudo Windows. Edição Free 2.0.2 publicada.",
-      now: "Edição Free v2.0.2-free. Três Eras gratuitas. A edição paga está em desenvolvimento, sem PIX nesta etapa. v2.0.1-free e v2.0.0 no histórico. Sem mês de Agent na fila 2026–2028.",
-      history: [
-        { m: "2026-06", p: 85 },
-        { m: "2026-07", p: 90 },
-        { m: "2026-08", p: 92 },
-        { m: "2026-09", p: 92 },
-        { m: "2026-10", p: 92 },
-        { m: "2026-11", p: 92 },
-        { m: "2026-12", p: 92 },
-      ],
-    },
-    {
-      id: "circuito",
-      n: 5,
-      name: "Circuito Ferradura",
-      core: false,
-      state: "done",
-      tone: "circuito",
-      shop: "https://circuito.caracore.com.br/",
-      hundred: "Trilha ativa (PF grátis · escolas R$ 5/aluno/mês).",
-      now: "v2.0.24 na loja (08/10/2026). Demo de console Windows sem assinatura; curso HTML e pacote macOS. v2.0.23 no histórico.",
-      history: [
-        { m: "2026-06", p: 95 },
-        { m: "2026-07", p: 96 },
-        { m: "2026-08", p: 98 },
-        { m: "2026-09", p: 98 },
-        { m: "2026-10", p: 98 },
-        { m: "2026-11", p: 98 },
-        { m: "2026-12", p: 98 },
-      ],
-    },
-    {
       id: "hub",
-      n: 6,
+      n: 3,
       name: "Hub",
       core: true,
       state: "watch",
@@ -483,7 +412,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "area51",
-      n: 7,
+      n: 4,
       name: "Área 51",
       core: false,
       state: "done",
@@ -503,7 +432,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "ink",
-      n: 8,
+      n: 5,
       name: "Ink Agenda",
       core: true,
       state: "ok",
@@ -523,7 +452,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "seed",
-      n: 9,
+      n: 6,
       name: "Seed",
       core: false,
       state: "watch",
@@ -542,28 +471,8 @@ window.CARACORE_PLANNING = {
       ],
     },
     {
-      id: "ru",
-      n: 10,
-      name: "BioReator 4.0",
-      core: false,
-      state: "ok",
-      tone: "ru",
-      shop: "https://ru.caracore.com.br/",
-      hundred: "Community 1.1.1 publicada em 13/10/2026. Distingue biomassa viável/total, calcula P/V pelo volume líquido e registra critérios de término. Premium em 18/06/2027, sem preço e sem PIX.",
-      now: "Community 1.1.1 na loja, MSI e ZIP na release. Premium em 18/06/2027. Sem mês de Agent.",
-      history: [
-        { m: "2026-06", p: 8 },
-        { m: "2026-07", p: 10 },
-        { m: "2026-08", p: 12 },
-        { m: "2026-09", p: 12 },
-        { m: "2026-10", p: 12 },
-        { m: "2026-11", p: 12 },
-        { m: "2026-12", p: 12 },
-      ],
-    },
-    {
       id: "cso",
-      n: 11,
+      n: 7,
       name: "CSO",
       core: true,
       state: "watch",
@@ -583,7 +492,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "rebeldia-mecatronica",
-      n: 12,
+      n: 8,
       name: "A Rebeldia da Mecatrônica",
       core: false,
       state: "ok",
@@ -599,7 +508,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "eco",
-      n: 13,
+      n: 9,
       name: "CaraCore Eco",
       core: false,
       state: "watch",
@@ -614,7 +523,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "gaspar",
-      n: 14,
+      n: 10,
       name: "Gaspar",
       core: false,
       state: "watch",

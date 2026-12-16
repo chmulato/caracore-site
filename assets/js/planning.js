@@ -50,7 +50,6 @@
     ["v4.0.0-rc5", "Prévia anterior. Fica no histórico."],
     ["v3.2.12-free", "Versão anterior do PDV Java Free, última da linha 3.2.x, para Windows, Linux e macOS; manutenção encerrada em 08/11/2026, com os pacotes ainda disponíveis."],
     ["v2.1.0-rc1.10", "Pré-release Windows publicada em 07/11/2026, em ZIP portátil e sem assinatura. O lançamento estável do Hub está previsto para 06/04/2027."],
-    ["v2.0.2-free", "Edição Free do Reino OIDC. As três Eras são gratuitas para estudo pessoal. A edição paga está em desenvolvimento, sem PIX nesta etapa."],
     ["T032", "Gate interno do roteiro operacional."],
     ["Agent", "Sessão pesada do Cursor. É o que consome a cota do mês."],
     ["FRO", "Frente da frota 24/24, publicada em 06/10/2026. Freeze M1 em 08/11/2026."],
@@ -261,7 +260,7 @@
   function projectCardFace(p) {
     const pct = lastPct(p);
     const state = p.state || "ok";
-    const role = p.core ? "Núcleo" : "Satélite";
+    const role = p.core ? "Núcleo" : "Complemento";
     const delivery = nextDelivery(p);
     return (
       '<article class="pl-proj is-' +
@@ -333,7 +332,7 @@
     const other = products.filter(function (p) {
       return !p.core;
     });
-    rows.innerHTML = projectGroup("Núcleo", core, "") + projectGroup("Satélites", other, "Cada um declara o estágio. Não mandam na cota.");
+    rows.innerHTML = projectGroup("Núcleo", core, "") + projectGroup("Complementos", other, "Cada um declara o estágio. Não mandam na cota.");
   }
 
   function panel() {
@@ -397,7 +396,7 @@
       dashTile({
         label: "Projetos ativos",
         value: String(data.PRODUCTS.length),
-        sub: core.length + " no núcleo · " + (data.PRODUCTS.length - core.length) + " satélites",
+        sub: core.length + " no núcleo · " + (data.PRODUCTS.length - core.length) + " complementos",
       }),
     ];
     if (next) {
@@ -1004,7 +1003,7 @@
         return "<li><span>" + fmtMonth(pt.m) + "</span><strong>" + pt.p + "%</strong></li>";
       })
       .join("");
-    const role = p.core ? "Núcleo" : "Satélite";
+    const role = p.core ? "Núcleo" : "Complemento";
     return (
       '<article class="pl-card is-' +
       state +
@@ -1082,7 +1081,7 @@
     const p = productById(id);
     if (!box || !p) return;
     const flag = flagById(id);
-    const role = p.core ? "Núcleo" : "Satélite";
+    const role = p.core ? "Núcleo" : "Complemento";
     const state = p.state || "ok";
     box.hidden = false;
     box.className = "pl-fiche is-" + state;

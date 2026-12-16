@@ -2,7 +2,7 @@
 
 Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.html](../ecosistema.html) (`#mapa-visual`).
 
-**Atualizado:** 2026-06-07
+**Atualizado:** 2026-12-16
 
 ---
 
@@ -21,22 +21,24 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 ## 2. Camadas do mapa (`.eco-map`)
 
 ```text
-                    [ PDV Java ]  [ PDV Rust ]
-              ─── Núcleo Bunker · SQLite · offline-first ───
-    OIDC · Minerador · Circuito · Ink · Área 51  (satélites)
-              MKT gratuito · Seed institucional
-              Hub · RU · CSO  (Garagem — datas futuras)
+              [ PDV 4 ]  [ CaraCore Hub ]  [ CSO Frotas ]  [ Ink Agenda ]
+                  ─── Produtos Principais · caixa, encomendas, frota e agenda ───
+     PDV Rust · CSO Transportes · Caracol Lab Escola e Aprendizado · Área 51  (complementos)
+                    MKT gratuito · Seed piloto público
+                    Helianto · Dez/2029  (Garagem — data futura)
 ```
 
 | Camada | Classe CSS | Conteúdo |
 |--------|------------|----------|
-| Núcleo | `.eco-map-node--nucleo` | PDV Java + PDV Rust |
-| Bunker | `.eco-map-core` | SQLite local, offline-first |
-| Satélites | `.eco-map-node--satelite` | OIDC, ETE, Circuito, Ink, Área 51 |
+| Núcleo | `.eco-map-node--nucleo` | PDV 4, CaraCore Hub, CSO Frotas, Ink Agenda |
+| Bunker | `.eco-map-core` | Faixa central: produtos principais |
+| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Transportes, Caracol Lab Escola e Aprendizado, Área 51 |
 | Gratuitos | `.eco-map-node--gratuito` | MKT, Seed |
-| Garagem | `.eco-map-node--garagem` | Hub (Abr/2027), RU (Jun/2027), CSO (Nov/2028) |
+| Garagem | `.eco-map-node--garagem` | Helianto (Dez/2029) |
 
-Legenda: `.eco-map-legend` — Prateleira · Educação · Garagem · Gratuito.
+Legenda: `.eco-map-legend` — Produtos principais (núcleo) · Complementos e frente educacional (Caracol Lab) · Gratuito / ferramentas base · Garagem / roadmap.
+
+A frente educacional da casa é o guarda-chuva **Caracol Lab Escola e Aprendizado** (caracol.caracore.com.br); os antigos projetos educacionais avulsos não têm mais nó próprio na matriz.
 
 Nós clicáveis apontam para `portfolio.html#{âncora}` ou URL da loja quando aplicável.
 

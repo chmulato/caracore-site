@@ -18,7 +18,7 @@
   'use strict';
 
   var CATALOGO = {
-    atualizadoEm: '11/12/2026',
+    atualizadoEm: '16/12/2026',
 
     /**
      * Quatro estágios canônicos. Toda página da matriz usa estes rótulos.
@@ -52,7 +52,7 @@
      */
     categorias: [
       { id: 'nucleo', rotulo: 'Núcleo', descricao: 'PDV, CSO, Hub e Ink Agenda — os produtos principais.' },
-      { id: 'satelite', rotulo: 'Satélite', descricao: 'Verticais próprias que complementam o núcleo.' },
+      { id: 'complemento', rotulo: 'Complemento', descricao: 'Verticais próprias que complementam o núcleo.' },
       { id: 'educacao', rotulo: 'Educação', descricao: 'Formação, estudo e critério técnico.' },
       { id: 'institucional', rotulo: 'Institucional', descricao: 'Identidade, licenciamento e ferramentas internas.' },
       { id: 'garagem', rotulo: 'Garagem', descricao: 'Lançamento futuro, sem venda antecipada.' }
@@ -126,7 +126,7 @@
       {
         id: 'pdv-rust',
         nome: 'CaraCore PDV Rust (piloto)',
-        categoria: 'satelite',
+        categoria: 'complemento',
         estagio: 'piloto',
         versao: 'v0.1.4',
         detalhe: 'Piloto Windows; linha independente da Java, nenhuma substitui a outra.',
@@ -140,41 +140,9 @@
         nota: 'Rust + Tauri 2 + React. Não é migração forçada nem substituto do PDV Java.'
       },
       {
-        id: 'minerador',
-        nome: 'Minerador 4.0',
-        categoria: 'satelite',
-        estagio: 'disponivel',
-        versao: 'v1.2.3',
-        detalhe: 'Canal público Ouro 4.0.',
-        free: 'Edição Free.',
-        pago: 'Módulo mineração Premium.',
-        preco: 'R$ 29,90 (módulo Premium)',
-        pagamento: 'Compra na loja do produto.',
-        loja: 'ete.caracore.com.br',
-        url: 'https://ete.caracore.com.br/',
-        portfolio: 'portfolio.html#minerador-ete',
-        nota: '"ETE" é o domínio de aplicação (efluentes), não outro produto. O nome público é Minerador 4.0.'
-      },
-      {
-        id: 'bioreator',
-        nome: 'BioReator 4.0',
-        categoria: 'satelite',
-        estagio: 'disponivel',
-        versao: 'Community 1.1.1',
-        detalhe: 'Community publicada em 13/10/2026; Premium prevista para 18/06/2027.',
-        free: 'Community 1.1.1 (MSI e ZIP Windows x64).',
-        pago: 'Premium: catálogo, batelada alimentada, custos e PDF.',
-        preco: 'a definir',
-        pagamento: 'Sem PIX nesta etapa; Premium sem preço publicado.',
-        loja: 'ru.caracore.com.br',
-        url: 'https://ru.caracore.com.br/bioreator.html',
-        portfolio: 'portfolio.html#bioreator40',
-        nota: 'Produto da oficina do RU; a loja do RU hospeda a vitrine. Parâmetros são simulações.'
-      },
-      {
         id: 'eco',
         nome: 'CaraCore Eco',
-        categoria: 'satelite',
+        categoria: 'complemento',
         estagio: 'disponivel',
         versao: 'v1.0.6',
         detalhe: 'Pacote Android publicado em 09/12/2026; a próxima versão tem lançamento previsto para 30/12/2026, ainda sem pacote publicado.',
@@ -190,7 +158,7 @@
       {
         id: 'gaspar',
         nome: 'Gaspar',
-        categoria: 'satelite',
+        categoria: 'complemento',
         estagio: 'disponivel',
         versao: 'v1.7.4',
         detalhe: 'Complemento do PDV: leva o recado do caixa ao celular da própria loja, no chip e no plano já contratados.',
@@ -204,36 +172,20 @@
         nota: 'Sem mensalidade por mensagem. O PDV v4.0.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. A linha 2.0 — o Gaspar do computador e o Gasparzinho do celular — está em evolução gradual e contínua, sem data de lançamento marcada; o que se baixa hoje é o Desktop 1.7.4 e o app Android 1.7.'
       },
       {
-        id: 'reino',
-        nome: 'Reino OIDC',
+        id: 'caracol-lab',
+        nome: 'Caracol Lab Escola e Aprendizado',
         categoria: 'educacao',
         estagio: 'disponivel',
-        versao: 'v2.0.2-free',
-        detalhe: 'Três Eras gratuitas para estudo pessoal.',
-        free: 'Currículo completo das três Eras.',
-        pago: 'Edição paga em desenvolvimento.',
-        preco: 'a definir',
-        pagamento: 'Sem PIX nesta etapa.',
-        loja: 'oidc.caracore.com.br',
-        url: 'https://oidc.caracore.com.br/',
-        portfolio: 'portfolio.html#reino-oidc',
-        nota: 'Produto educativo de estudo. A oferta institucional de identidade é a Área 51.'
-      },
-      {
-        id: 'circuito',
-        nome: 'Circuito Ferradura',
-        categoria: 'educacao',
-        estagio: 'disponivel',
-        versao: 'v2.0.24',
-        detalhe: 'Curso e demo de console; Windows, macOS e HTML.',
-        free: 'Gratuito para pessoa física (estudo).',
-        pago: 'Escolas: R$ 5 por aluno/mês.',
-        preco: 'R$ 5/aluno/mês',
-        pagamento: 'Contratação escolar na loja do produto.',
-        loja: 'circuito.caracore.com.br',
-        url: 'https://circuito.caracore.com.br/',
-        portfolio: 'portfolio.html#circuito-python',
-        nota: 'Executável apenas Windows, sem assinatura digital.'
+        versao: 'Vitrine no ar',
+        detalhe: 'O guarda-chuva educacional da casa: ferramentas e materiais da escola, com acesso 100% gratuito para educação.',
+        free: 'Acesso 100% gratuito para educação.',
+        pago: 'Sem edição paga publicada.',
+        preco: 'R$ 0',
+        pagamento: 'Sem checkout; a vitrine apresenta as frentes da escola.',
+        loja: 'caracol.caracore.com.br',
+        url: 'https://caracol.caracore.com.br/',
+        portfolio: '—',
+        nota: 'Códigos-fonte privados; a vitrine cresce por busca orgânica. As ferramentas da escola vivem na vitrine do Caracol Lab, fora deste catálogo.'
       },
       {
         id: 'rebeldia-mecatronica',
@@ -323,9 +275,8 @@
     notas: [
       'Marca: "Cara Core Informática" nomeia a empresa; "CaraCore" é prefixo de produto (CaraCore PDV, CaraCore Hub, CaraCore CSO, CaraCore Seed), como nos instaladores e nas lojas.',
       'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local, versão anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
-      'Produto educacional e oferta institucional: "Reino OIDC" ensina identidade e login; "Área 51" licencia identidade e acesso institucional.',
+      'A frente educacional da casa é o guarda-chuva "Caracol Lab Escola e Aprendizado" (caracol.caracore.com.br); a oferta institucional de identidade é a "Área 51".',
       '"Área 51" do catálogo é o produto em area51.caracore.com.br; a área restrita do site (secure/) é outro destino.',
-      '"Minerador 4.0" é o único nome público; "ETE" descreve o domínio de aplicação e não é um segundo produto.',
       '"A Rebeldia da Mecatrônica" é o livro; "Universo Rebeldia" é o app de estudo do mesmo produto, não um segundo produto do catálogo.',
       'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta (RC)" são estágios; "Gratuito" é preço.',
       'Planos de desenvolvimento de sites são serviço de engenharia, fora deste catálogo: consulte a página Sites da matriz.'

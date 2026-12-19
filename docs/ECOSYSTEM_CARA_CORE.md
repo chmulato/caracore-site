@@ -50,7 +50,7 @@ VISÃO GERAL
   caracore-helianto             Oficina do Helianto Condominium             Java 25 + Spring Boot 4 + React; GA 30/12/2029
   caracore-helianto-releases    Loja do Helianto Condominium                GitHub Pages: helianto.caracore.com.br (CNAME restaurado 10/10/2026)
   caracore-cso-quarkus          Oficina — CSO Gestão de Frotas (Web)        Produção `b90d1dc`, Flyway V33, FRO 24/24 desde 06/10 · freeze M1 até 08/11/2026 · `e193d6d` é commit anterior de COE · janela 08/abr–dez/2027 não reabre
-  caracore-cso-transportes      Oficina — CSO Gestão de Transportes         Desktop JavaFX/SQLite + integração VT; alvo conjunto 08/11/2028, condicionado aos gates INT
+  caracore-cso-transportes      Oficina — CSO Gestão de Transportes         v1.0.0 publicada 06/12/2026 · Quarkus 3.32 + SPA Vue 3 no navegador + SQLite local; integração VT com alvo em 08/11/2028, condicionado aos gates INT
   caracore-cso-releases         Loja única CSO                             Transportes + VT em desenvolvimento; Frotas disponível como complemento. Pages: cso-transp.caracore.com.br (app: cso.caracore.com.br)
   caracore-mkt                  Oficina do Cara Core MKT                    Ferramenta interna. Sala: tools.caracore.com.br/sala/
   caracore-mkt-releases         Loja do Cara Core MKT                       GitHub Pages: mkt.caracore.com.br (CNAME restaurado 10/10/2026); vitrine gratuita; não vendemos

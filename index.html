@@ -551,24 +551,24 @@
       <details class="p2-details" id="p2-tec-pdv">
         <summary>
           <span class="p2-details-title">CaraCore PDV</span>
-          <span class="p2-details-meta">v4.0.0 indicada para operar desde 08/11/2026 · v3.2.12-free é a versão anterior</span>
+          <span class="p2-details-meta">v4.1.0 publicada em 19/12/2026 · v3.2.12-free é a versão anterior</span>
         </summary>
         <div class="p2-details-body">
           <dl class="p2-spec">
             <dt>Publicado</dt>
             <dd><strong>v3.2.12-free</strong> — versão anterior, com os pacotes ainda disponíveis; manutenção de transição encerrada em 08/11/2026. Pacotes Windows, Linux e macOS.</dd>
             <dt>v4 publicada</dt>
-            <dd><strong>v4.0.0</strong> — lançada em 08/11/2026, com pacote Windows x64 e arquivos de conferência publicados na Central. Prévia anterior, no histórico: <strong>v4.0.0-candidato-20261031</strong> (build de 31/10/2026, sem MSI e sem assinatura).</dd>
+            <dd><strong>v4.1.0</strong> — publicada em 19/12/2026, com corte Windows x64 (instalador .msi e ZIP portátil) e corte Linux x64 (.tar.gz), atualizada pelo canal oficial do PDV (pdv-v4): o app avisa quando há versão nova e baixa o arquivo conferido por hash e assinatura. A <strong>v4.0.0</strong> (lançada em 08/11/2026) segue publicada. Prévia anterior, no histórico: <strong>v4.0.0-candidato-20261031</strong> (build de 31/10/2026, sem MSI e sem assinatura).</dd>
             <dt>Piloto</dt>
             <dd>PDV Rust v0.1.4 para Windows, limitado a 100 vendas na vida do piloto; não substitui a linha Java. <a href="https://pdv-rust.caracore.com.br/">Loja do piloto</a> · <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4">Release v0.1.4</a></dd>
             <dt>Stack</dt>
             <dd>Java 25 · Quarkus · SQLite local · interface no navegador.</dd>
             <dt>Requisitos</dt>
-            <dd>Windows, Linux ou macOS; a aplicação roda no próprio computador, aberta no navegador. A v4 exige Windows x64 e Edge. Planos Free e Pro: na <strong>v4.0.0 publicada</strong> não há PIX integrado nem emissão de NF-e/NFC-e, no Free ou no Pro.</dd>
+            <dd>Windows, Linux ou macOS; a aplicação roda no próprio computador, aberta no navegador. A v4 exige Windows x64 e Edge (o corte Linux x64 da v4.1.0 é de instalação manual). Planos Free e Pro: na <strong>v4.1.0 publicada</strong> não há PIX integrado nem emissão de NF-e/NFC-e, no Free ou no Pro.</dd>
             <dt>Pagamento e fiscal</dt>
-            <dd>PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) são <strong>módulos do Plano Pro na v4.1.0, cada um ativado pela credencial do próprio provedor</strong>, com meta em 24/03/2027, sujeita a testes, homologação e aprovação — não estão na v4.0.0 que se baixa hoje. NF-e e NFS-e fora do escopo planejado. A Cara Core não cobra por cupom emitido; integrações de provedor externo têm condições e custos próprios.</dd>
+            <dd>PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) são <strong>módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor</strong>, com meta em 24/03/2027, sujeita a testes, homologação e aprovação — não estão na v4.1.0 que se baixa hoje. NF-e e NFS-e fora do escopo planejado. A Cara Core não cobra por cupom emitido; integrações de provedor externo têm condições e custos próprios.</dd>
             <dt>Recado no celular</dt>
-            <dd>O aviso no celular do cliente sai pelo <a href="https://gaspar.caracore.com.br/">Gaspar</a>, ferramenta do PDV 4 com instalação separada: usa o chip e o plano da loja, sem mensalidade por mensagem. No PDV 4.0.0 publicado, quem chama o envio é você no painel do Gaspar; a chamada automática pelo PDV não tem versão nem data combinadas.</dd>
+            <dd>O aviso no celular do cliente sai pelo <a href="https://gaspar.caracore.com.br/">Gaspar</a>, ferramenta do PDV 4 com instalação separada: usa o chip e o plano da loja, sem mensalidade por mensagem. No PDV 4 publicado, quem chama o envio é você no painel do Gaspar; a chamada automática pelo PDV não tem versão nem data combinadas.</dd>
             <dt>Cronograma</dt>
             <dd>Manutenção da 3.2.12 encerrada em 08/11/2026, quando a v4.0.0 foi lançada.</dd>
           </dl>
@@ -596,7 +596,7 @@
             <dt>Próxima versão</dt>
             <dd>O aplicativo Android <strong>2.0</strong> já existe — escrito, compilado e empacotado pela esteira da casa, mas guardado como rascunho. Não há download público dele em lugar nenhum e nenhuma data foi anunciada. Hoje ele roda na bancada de quem o desenvolve, que testa no próprio celular como qualquer loja faria. O que muda no 2.0 é o celular passar a consultar a loja antes de instalar e só oferecer pacote conferido e assinado. Não há menu nem área para o cliente usar: as telas do app são todas do lojista. No computador não existe 2.0 — a linha do desktop continua na 1.7.4.</dd>
             <dt>Integração</dt>
-            <dd>O PDV 4.0.0 publicado ainda não chama o Gaspar: hoje o recado é chamado por você no painel dele. A chamada automática é possibilidade futura, sem compromisso de inclusão na v4.1.0 e sem data definida.</dd>
+            <dd>O PDV 4 publicado ainda não chama o Gaspar: hoje o recado é chamado por você no painel dele. A chamada automática é possibilidade futura, sem compromisso de inclusão na v4.2.0 e sem data definida.</dd>
             <dt>Rede</dt>
             <dd>O recado circula na rede Wi-Fi local entre o computador e o celular pareado, cifrado até o app do celular, com teto de fábrica de 20 envios por minuto e 300 por dia. A única consulta à internet é o canal de atualização: no computador, o aviso de versão nova é automático e a instalação só começa com o seu aceite (no Windows ela roda em silêncio; no Linux, o botão abre a página de download). Quem está na 1.7.0, na 1.7.1 ou na 1.7.2 instala a 1.7.4 uma vez à mão para passar a receber o aviso.</dd>
             <dt>Stack</dt>

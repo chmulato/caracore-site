@@ -233,7 +233,7 @@
           <dt>Benefício principal</dt>
           <dd>A venda continua com a internet fora: caixa, catálogo e estoque ficam no seu computador — os dados não saem da loja.</dd>
         </dl>
-        <p class="eco2-core-note">v4.0.0 indicada para operar desde 08/11/2026 · v3.2.12-free é a versão anterior. PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.1.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027. Linha Java (madura) e Rust (piloto) coexistem — nenhuma substitui a outra.</p>
+        <p class="eco2-core-note">v4.1.0 publicada em 19/12/2026 · v3.2.12-free é a versão anterior. PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027. Linha Java (madura) e Rust (piloto) coexistem — nenhuma substitui a outra.</p>
         <div class="eco2-actions">
           <a class="eco2-btn eco2-btn--primary" href="https://pdv.caracore.com.br/" target="_blank" rel="noopener">Conhecer o CaraCore PDV</a>
           <a class="eco2-btn eco2-btn--quiet" href="portfolio.html#caracore-pdv">No portfólio</a>
@@ -339,8 +339,8 @@
         <h3 class="eco2-group-title"><i class="bi bi-check-circle" aria-hidden="true"></i> Em produção</h3>
         <ul class="eco2-support-list">
           <li>
-            <a href="https://pdv.caracore.com.br/" target="_blank" rel="noopener">CaraCore PDV v4.0.0</a>
-            <span>Release publicada em 06/11/2026 e lançada em 08/11/2026, com a lista de somas SHA-256 assinada por duas chaves Ed25519. Free com tetos declarados; Pro a R$ 79,90/mês.</span>
+            <a href="https://pdv.caracore.com.br/" target="_blank" rel="noopener">CaraCore PDV v4.1.0</a>
+            <span>Release publicada em 19/12/2026, com corte Windows (instalador .msi e ZIP portátil) e pacote Linux; a v4.0.0, de 08/11/2026, segue disponível. A lista de somas SHA-256 assinada por duas chaves Ed25519 cobre o corte Windows. Free com tetos declarados; Pro a R$ 79,90/mês.</span>
           </li>
           <li>
             <a href="https://cso.caracore.com.br/" target="_blank" rel="noopener">CSO Gestão de Frotas</a>
@@ -369,14 +369,14 @@
             <span>ZIP portátil Windows, sem assinatura digital, com aceite de QA pendente — é o que se baixa hoje, e não é GA. Encomendas de Mercado Livre, Shopee e Temu no computador do ponto de retirada.</span>
           </li>
         </ul>
-        <p class="eco2-note">Nenhuma edição nova do PDV está nesta faixa: o que circula da v4 é a 4.0.0 publicada, e a v3.2.12-free segue como versão anterior.</p>
+        <p class="eco2-note">Nenhuma edição nova do PDV está nesta faixa: o que circula da v4 é a 4.1.0 publicada (19/12/2026), com a 4.0.0 (08/11/2026) também disponível, e a v3.2.12-free segue como versão anterior.</p>
       </div>
 
       <div class="eco2-support-group">
         <h3 class="eco2-group-title"><i class="bi bi-signpost-split" aria-hidden="true"></i> Planejado</h3>
         <ul class="eco2-support-list">
           <li>
-            <a href="https://pdv.caracore.com.br/roadmap-2026.html" target="_blank" rel="noopener">PDV v4.1.0 — meta 24/03/2027</a>
+            <a href="https://pdv.caracore.com.br/roadmap-2026.html" target="_blank" rel="noopener">PDV v4.2.0 — meta 24/03/2027</a>
             <span>PIX integrado (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, cada um ativado pela credencial do próprio provedor, sujeitos a testes, homologação e aprovação.</span>
           </li>
           <li>
@@ -398,7 +398,7 @@
 
     <blockquote class="eco-bunker-callout">
       <p class="mb-2"><strong>Distribuição verificável:</strong> cada versão tem página própria na loja do produto, com tamanho e SHA-256 publicados, e a <a href="https://download.caracore.com.br/download.html#ajuda-integridade" target="_blank" rel="noopener">Central de Downloads explica como conferir</a> no Windows e no Linux.</p>
-      <p class="small text-muted mb-0">Autenticidade por Ed25519 está publicada como arquivo assinado hoje apenas no PDV v4.0.0 (duas chaves); no Ink e no Hub a mesma conferência vive na assinatura do manifesto que o próprio aplicativo verifica ao atualizar. Nenhum instalador tem assinatura digital de código: o SHA-256 confere a integridade do download, não a origem do arquivo.</p>
+      <p class="small text-muted mb-0">Autenticidade por Ed25519 está publicada como arquivo assinado hoje apenas no PDV v4 (4.0.0 e 4.1.0, duas chaves cada); no Ink e no Hub a mesma conferência vive na assinatura do manifesto que o próprio aplicativo verifica ao atualizar. Nenhum instalador tem assinatura digital de código: o SHA-256 confere a integridade do download, não a origem do arquivo.</p>
     </blockquote>
 
     <p class="eco2-note">O horizonte de 2026 a 2036 é o compromisso de sustentação da base instalada, não um cronograma de recursos: o que entra em cada versão é decidido por produto e publicado no <a href="#roadmap">roadmap desta página</a> e em <a href="planning.html">Planning</a>. Data escrita como planejada ou como meta não é promessa de entrega — só conta como publicado o pacote que está na loja do produto, e só vale para a versão que se baixa hoje o que está descrito nela. O mesmo se aplica à integridade da base: migração aditiva e retrocompatível é regra de projeto, não garantia de resultado, e contra falha de disco, de energia ou de furto a proteção continua sendo o backup que o lojista mantém no próprio equipamento ou em mídia removível.</p>
@@ -670,6 +670,11 @@
             <p class="eco-timeline-label">CSO Transportes</p>
             <p class="eco-timeline-date">pacote 1.0.0 · 06/12/2026</p>
           </div>
+          <div class="eco-timeline-item eco-timeline-done" role="listitem">
+            <div class="eco-timeline-dot">✓</div>
+            <p class="eco-timeline-label">PDV Java</p>
+            <p class="eco-timeline-date">v4.1.0 · 19/12/2026</p>
+          </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
             <div class="eco-timeline-dot">…</div>
             <p class="eco-timeline-label">CSO Transporte · RC</p>
@@ -682,7 +687,7 @@
           </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
             <div class="eco-timeline-dot">…</div>
-            <p class="eco-timeline-label">PDV · v4.1.0</p>
+            <p class="eco-timeline-label">PDV · v4.2.0</p>
             <p class="eco-timeline-date">24/03/2027 · meta</p>
           </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
@@ -709,7 +714,7 @@
 
         <div class="alert alert-info mt-4 mb-4" role="note">
           <h3 class="h5 mb-2"><i class="bi bi-calendar2-check me-2"></i>CaraCore PDV — v4.0.0 lançada em 08/11/2026; 3.2.12 é a versão anterior</h3>
-          <p class="mb-2">A <strong>v3.2.12-free</strong> é a versão anterior: última da linha 3.2.x, disponível para Windows, Linux e macOS, com manutenção de transição encerrada em 08/11/2026. O <strong>PDV v4.0.0 foi lançado em 08/11/2026</strong> e a <strong>release foi publicada em 06/11/2026</strong> no repositório de distribuição: ZIP portátil Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code>, com duas assinaturas Ed25519 sobre a lista de hashes. No próprio ZIP: T032 17/17, matriz de homologação com 11 itens medidos e 11 aprovados (a medição de desempenho, M11, não foi feita), banco 3.2.12 migrado 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta e 0 bloqueadas; o canal <code>pdv-v4</code> já serve esse hash e a aplicação do pacote é manual. O SCA do pacote é OSV datado de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido. A <strong>prévia de avaliação v4.0.0-candidato-20261031</strong> fica no histórico: build de 31/10/2026 em ZIP portátil Windows x64 unsigned, sem MSI, onde T032 e matriz foram medidos em <code>ff400efd</code> e que não tem SCA medido. A <strong>v4.0.0-rc6</strong> (10/10/2026) também fica no histórico. O lançamento foi em 08/11/2026. Sem PIX integrado nem emissão de NF-e/NFC-e na v4.0.0 — no Free e no Pro.</p>
+          <p class="mb-2">A <strong>v3.2.12-free</strong> é a versão anterior: última da linha 3.2.x, disponível para Windows, Linux e macOS, com manutenção de transição encerrada em 08/11/2026. O <strong>PDV v4.0.0 foi lançado em 08/11/2026</strong> e a <strong>release foi publicada em 06/11/2026</strong> no repositório de distribuição: ZIP portátil Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code>, com duas assinaturas Ed25519 sobre a lista de hashes. No próprio ZIP: T032 17/17, matriz de homologação com 11 itens medidos e 11 aprovados (a medição de desempenho, M11, não foi feita), banco 3.2.12 migrado 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta e 0 bloqueadas; o canal <code>pdv-v4</code> é o controle oficial de atualização do PDV — hoje ele serve o corte v4.1.0 — e a aplicação do pacote é manual. O SCA do pacote é OSV datado de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido. A <strong>prévia de avaliação v4.0.0-candidato-20261031</strong> fica no histórico: build de 31/10/2026 em ZIP portátil Windows x64 unsigned, sem MSI, onde T032 e matriz foram medidos em <code>ff400efd</code> e que não tem SCA medido. A <strong>v4.0.0-rc6</strong> (10/10/2026) também fica no histórico. O lançamento foi em 08/11/2026. Sem PIX integrado nem emissão de NF-e/NFC-e na v4.0.0 — no Free e no Pro.</p>
           <p class="small mb-2"><strong>3.2.12 publicada em 15/10 por autorização explícita com validações pendentes:</strong> 19/19 testes focados Java 25/H2 e integridade dos ZIPs aprovados. Suíte completa, teste do pacote portátil com SQLite, execução Linux/macOS e homologação operacional completa pendentes. <a href="https://pdv.caracore.com.br/wiki-release-v3-2-12-free.html">Notas e ressalvas da 3.2.12</a>.</p>
           <div class="row g-3">
             <div class="col-md-6 col-xl-3"><strong>Operação local</strong><br><span class="small">SQLite no computador da loja e menor dependência da internet.</span></div>
@@ -753,21 +758,21 @@
             <tbody>
               <tr>
                 <td><a href="https://pdv.caracore.com.br/" class="fw-semibold text-decoration-none">CaraCore PDV Java (desktop local)</a></td>
-                <td class="text-muted small">PDV Java Free · Quarkus + Edge · v4.0.0 lançada em 08/11/2026; a v3.2.12-free é a versão anterior.</td>
+                <td class="text-muted small">PDV Java Free · Quarkus + Edge · v4.1.0 publicada em 19/12/2026; a v3.2.12-free é a versão anterior.</td>
                 <td class="small">Equipe Cara Core</td>
-                <td><span class="badge bg-success">Disponível · v4.0.0</span></td>
+                <td><span class="badge bg-success">Disponível · v4.1.0</span></td>
                 <td class="small">01/04/2026</td>
-                <td class="small">08/11/2026</td>
-                <td class="small">Release <a href="https://pdv.caracore.com.br/download.html" class="text-decoration-none">v4.0.0</a> publicada em 06/11/2026 e lançada em 08/11/2026; a 3.2.12-free segue com os pacotes disponíveis.</td>
+                <td class="small">19/12/2026</td>
+                <td class="small">Release <a href="https://pdv.caracore.com.br/download.html" class="text-decoration-none">v4.1.0</a> publicada em 19/12/2026; a v4.0.0 (08/11/2026) e a 3.2.12-free seguem com os pacotes disponíveis.</td>
               </tr>
               <tr class="eco-roadmap-row-upcoming">
-                <td><a href="https://pdv.caracore.com.br/roadmap-2026.html" class="fw-semibold text-decoration-none">CaraCore PDV · v4.1.0</a></td>
+                <td><a href="https://pdv.caracore.com.br/roadmap-2026.html" class="fw-semibold text-decoration-none">CaraCore PDV · v4.2.0</a></td>
                 <td class="text-muted small">PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, com os controles de transição tributária (CBS/IBS).</td>
                 <td class="small">Equipe Cara Core</td>
                 <td><span class="badge bg-secondary">Planejada</span></td>
                 <td class="small">nov/2026</td>
                 <td class="small">24/03/2027</td>
-                <td class="small">Cada módulo é ativado pela credencial do próprio provedor. A v4.0.0 em operação não tem PIX integrado nem emissão de NF-e/NFC-e, e NF-e e NFS-e não estão no escopo planejado.</td>
+                <td class="small">Cada módulo é ativado pela credencial do próprio provedor. A v4.1.0 publicada não tem PIX integrado nem emissão de NF-e/NFC-e, e NF-e e NFS-e não estão no escopo planejado.</td>
               </tr>
               <tr>
                 <td><a href="https://ink.caracore.com.br/" class="fw-semibold text-decoration-none">Ink Agenda</a></td>
@@ -871,7 +876,7 @@
         <p class="eco-product-meta"><strong>Loja:</strong> pdv.caracore.com.br</p>
         <div class="eco-product-cta">
           <a href="https://pdv.caracore.com.br/" class="btn btn-sm btn-primary">Acessar loja</a>
-          <a href="https://pdv.caracore.com.br/roadmap-2026.html" class="btn btn-sm btn-outline-secondary">CaraCore PDV 4 · v4.0.0, lançada em 08/11</a>
+          <a href="https://pdv.caracore.com.br/roadmap-2026.html" class="btn btn-sm btn-outline-secondary">CaraCore PDV 4 · v4.1.0, publicada em 19/12</a>
           <a href="portfolio.html#caracore-pdv" class="btn btn-sm btn-outline-secondary">Portfólio</a>
         </div>
       </article>
@@ -879,16 +884,17 @@
       <article class="eco-product-card eco-product-card--prateleira cc-card-pdv">
         <div class="eco-product-card-head">
           <i class="bi bi-calendar2-check eco-product-icon" aria-hidden="true"></i>
-          <span class="eco-status eco-status-done">Disponível · v4.0.0</span>
+          <span class="eco-status eco-status-done">Disponível · v4.1.0</span>
         </div>
         <h3>CaraCore PDV v4</h3>
         <p class="eco-product-stack">Quarkus · SQLite local · web/PWA · launcher Windows</p>
         <ul class="eco-product-bullets">
-          <li><strong>v4.0.0</strong> lançada em 08/11/2026: ZIP Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code>, duas assinaturas Ed25519 sobre a lista de hashes</li>
-          <li>No próprio ZIP: T032 17/17, matriz com 11 itens medidos e 11 aprovados (M11 não medido), banco 3.2.12 migrado 9/9 e sonda 20/0/1/0; o canal <code>pdv-v4</code> já serve esse hash</li>
-          <li>Portátil unsigned, sem MSI; Windows 10/11 x64 + Microsoft Edge, Java 25 incluído, sem instalar JDK/Python</li>
+          <li><strong>v4.1.0</strong> publicada em 19/12/2026: corte Windows x64 com instalador .msi e ZIP portátil (177.793.781 bytes) e corte Linux x64 em .tar.gz; a lista assinada <code>SHA256SUMS.txt</code> (duas chaves Ed25519) cobre o corte Windows, e o hash do Linux é conferido à parte</li>
+          <li><strong>v4.0.0</strong> lançada em 08/11/2026: ZIP Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code>, duas assinaturas Ed25519 sobre a lista de hashes; segue publicada</li>
+          <li>No próprio ZIP da 4.0.0: T032 17/17, matriz com 11 itens medidos e 11 aprovados (M11 não medido), banco 3.2.12 migrado 9/9 e sonda 20/0/1/0; o canal <code>pdv-v4</code> serve o corte atual (v4.1.0), com aviso no dashboard e download conferido pelo próprio app</li>
+          <li>Portátil sem assinatura digital; a partir da v4.1.0 há também instalador .msi por usuário; Windows 10/11 x64 + Microsoft Edge, Java 25 incluído, sem instalar JDK/Python</li>
           <li><strong>v4.0.0-candidato-20261031</strong> fica no histórico como prévia de avaliação, build de 31/10/2026, com SHA-256 <code>0c2003b0f99a75328f7ebe632fc20b07cb5834a3f75b6f0e97ccfb7aef83434d</code>; a RC6 (10/10/2026) também fica no histórico</li>
-          <li>Sem PIX integrado nem emissão de NF-e/NFC-e na v4.0.0 — no Free e no Pro. PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.1.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027</li>
+          <li>Sem PIX integrado nem emissão de NF-e/NFC-e na v4.1.0 publicada — no Free e no Pro. PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027</li>
           <li>A v3.2.12-free é a versão anterior, última da linha 3.2.x, com os pacotes ainda disponíveis. Não substitui a linha Rust.</li>
         </ul>
         <p class="eco-product-meta"><strong>Oficina:</strong> caracore-pdv · <strong>Detalhes:</strong> roadmap da loja</p>
@@ -1173,7 +1179,7 @@
         <div class="eco-audience-card">
           <i class="bi bi-shop"></i>
           <h3>PME de varejo</h3>
-          <p class="small text-muted mb-0">PDV Java web local ou Rust desktop, com operação local mesmo quando a internet oscila e os dados na máquina da loja. A v4 traz a projeção de IBS/CBS no preço, sem emitir documento fiscal; PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) estão no Plano Pro da v4.1.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027.</p>
+          <p class="small text-muted mb-0">PDV Java web local ou Rust desktop, com operação local mesmo quando a internet oscila e os dados na máquina da loja. A v4 traz a projeção de IBS/CBS no preço, sem emitir documento fiscal; PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) estão no Plano Pro da v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027.</p>
         </div>
       </div>
       <div class="col-md-6 col-lg-4">
@@ -1246,7 +1252,7 @@
               </tr>
               <tr>
                 <td class="text-center text-muted">1</td>
-                <td class="fw-semibold">CaraCore PDV (v4.0.0)</td>
+                <td class="fw-semibold">CaraCore PDV (v4.1.0)</td>
                 <td class="text-center"><span class="badge bg-primary eco-badge-nucleo">Núcleo</span></td>
                 <td><a href="https://pdv.caracore.com.br/" class="text-decoration-none" target="_blank" rel="noopener">pdv.caracore.com.br</a></td>
               </tr>
@@ -1401,7 +1407,7 @@ flowchart TB
           </div>
         </div>
         <p class="small text-muted mb-4">
-          <strong>Produtos principais (núcleo):</strong> PDV (v4.0.0 lançada em 08/11/2026, com a v3.2.12-free como versão anterior), Hub (gestão logística de ponto de retirada com banco SQLite local, pré-release Windows v2.1.0-rc1.10 com aceite de QA pendente; GA planejado para 06/04/2027), CSO (Frotas em produção e Transportes com pacote 1.0.0 publicado em 06/12/2026; a integração com o Virtual Tracker tem alvo em 2028) e Ink Agenda (Desktop v2.2.1 publicado em 04/11/2026; 2.3.0 planejada para 29/01/2027). <strong>Complementos:</strong> PDV Rust (piloto v0.1.4), Cara Core MKT, Cara Core Seed e a frente educacional no guarda-chuva <a href="https://caracol.caracore.com.br/" target="_blank" rel="noopener">Caracol Lab Escola e Aprendizado</a>; Helianto (2029) na Garagem.
+          <strong>Produtos principais (núcleo):</strong> PDV (v4.1.0 publicada em 19/12/2026, com a v3.2.12-free como versão anterior), Hub (gestão logística de ponto de retirada com banco SQLite local, pré-release Windows v2.1.0-rc1.10 com aceite de QA pendente; GA planejado para 06/04/2027), CSO (Frotas em produção e Transportes com pacote 1.0.0 publicado em 06/12/2026; a integração com o Virtual Tracker tem alvo em 2028) e Ink Agenda (Desktop v2.2.1 publicado em 04/11/2026; 2.3.0 planejada para 29/01/2027). <strong>Complementos:</strong> PDV Rust (piloto v0.1.4), Cara Core MKT, Cara Core Seed e a frente educacional no guarda-chuva <a href="https://caracol.caracore.com.br/" target="_blank" rel="noopener">Caracol Lab Escola e Aprendizado</a>; Helianto (2029) na Garagem.
         </p>
 
         

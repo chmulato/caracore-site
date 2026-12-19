@@ -17,7 +17,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "11/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.0.0 lançada em 08/11/2026 — release publicada em 06/11/2026, pacote assinado com duas chaves Ed25519 — é a versão indicada para operar, e a v3.2.12-free passa a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; a v4.1.0, com PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro ativados pela credencial do próprio provedor, tem meta em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.0 publicada em 19/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519 no canal pdv-v4 —; a v4.0.0 foi lançada em 08/11/2026 e segue publicada, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém o Frotas em produção desde 06/10/2026, sem GPS, e o Transportes com o pacote 1.0.0 publicado em 06/12/2026; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -64,11 +64,11 @@ window.CARACORE_PLANNING = {
         display: "CaraCore PDV",
         icon: "cash-stack",
         kicker: "Produto 01 · Varejo",
-        status: "Em operação · v4.0.0 lançada em 08/11/2026",
-        milestone: "24/03/2027 · meta da v4.1.0 (PIX e NFC-e do Plano Pro)",
+        status: "Em operação · v4.1.0 publicada em 19/12/2026",
+        milestone: "24/03/2027 · meta da v4.2.0 (PIX e NFC-e do Plano Pro)",
         priority: "Alta",
         priorityNote: "em pós-GA; o Hub assumiu a cota em 04/12/2026",
-        line: "A v4.0.0 está em operação desde 08/11/2026, com migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free passa a versão anterior.",
+        line: "A v4.1.0 está publicada desde 19/12/2026, com corte Windows x64 (.msi e ZIP) e Linux x64 (.tar.gz) e migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free passa a versão anterior.",
       },
       hub: {
         display: "CaraCore Hub",
@@ -133,7 +133,7 @@ window.CARACORE_PLANNING = {
       seed: "Candidata 0.1.5 sem homologação independente.",
       eco: "v1.0.6 publicada em 09/12/2026; o canal de atualização está publicado e ativo servindo esta versão, e o aviso dentro do app depende do envelope assinado.",
       gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
-      "pdv-java": "v4.0.0 em operação desde 08/11/2026; a 3.2.12-free vira versão anterior.",
+      "pdv-java": "v4.1.0 publicada em 19/12/2026; a 3.2.12-free vira versão anterior.",
     },
 
     roadmap: [
@@ -156,10 +156,10 @@ window.CARACORE_PLANNING = {
       {
         tag: "Meta 2027",
         when: "24/03/2027",
-        title: "PDV · v4.1.0",
+        title: "PDV · v4.2.0",
         ship: "PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, com os controles de transição tributária (CBS/IBS) e cada módulo ativado pela credencial do próprio provedor.",
-        impact: "O caixa passa a receber PIX e emitir NFC-e pelo sistema, sem servidor no meio do caminho. A v4.0.0 em operação não tem PIX integrado nem emissão fiscal, e NF-e e NFS-e não estão no escopo planejado.",
-        depends: "Corte e empacotamento oficiais da v4.1.0 na loja e, só na NFC-e, homologação real junto ao fisco. Sandbox é simulação, não homologação.",
+        impact: "O caixa passa a receber PIX e emitir NFC-e pelo sistema, sem servidor no meio do caminho. A v4.1.0 publicada não tem PIX integrado nem emissão fiscal, e NF-e e NFS-e não estão no escopo planejado.",
+        depends: "Corte e empacotamento oficiais da v4.2.0 e, só na NFC-e, homologação real junto ao fisco. Sandbox é simulação, não homologação.",
       },
       {
         tag: "Próxima entrega",
@@ -250,7 +250,7 @@ window.CARACORE_PLANNING = {
       },
       {
         term: "O que significa GA",
-        text: "GA é lançamento estável (general availability): versão com aceite formal de qualidade e suporte assumido. O PDV v4.0.0 é o único núcleo em GA novo, lançado em 08/11/2026; o Hub segue em pré-release e o Transportes do CSO tem o pacote 1.0.0 publicado desde 06/12/2026, apresentado como pacote e não como GA. O Frotas está em produção desde 06/10/2026.",
+        text: "GA é lançamento estável (general availability): versão com aceite formal de qualidade e suporte assumido. O PDV v4.0.0 foi o núcleo em GA novo lançado em 08/11/2026; a linha v4 segue com a v4.1.0, publicada em 19/12/2026 como release de infraestrutura. O Hub segue em pré-release e o Transportes do CSO tem o pacote 1.0.0 publicado desde 06/12/2026, apresentado como pacote e não como GA. O Frotas está em produção desde 06/10/2026.",
       },
       {
         term: "O que significa pré-release",
@@ -323,7 +323,7 @@ window.CARACORE_PLANNING = {
       label: "2026",
       subtitle: "PDV v4 · freeze CSO M1 · Eco na vitrine",
       pct: 80,
-      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 responde com a versão 4.0.0 desde 06/12/2026. O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; o Eco chegou à v1.0.6 em 09/12/2026, e os dois entram no quadro neste mês. O freeze M1 do CSO está fechado em 04/12/2026 com as duas pernas medidas — a verificação completa com 515 testes em 97 classes e o serviço no ar com a checagem de saúde respondendo na mesma data. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
+      note: "A PDV v4.0.0 foi lançada em 08/11/2026, com a release publicada em 06/11/2026 e o pacote assinado por duas chaves Ed25519; a 3.2.12-free passa a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis. As v4.0.0-rc6 e v4.0.0-rc5 ficam no histórico, e o canal da v4 responde com a versão 4.1.0 desde 19/12/2026. O Hub publicou a pré-release v2.1.0-rc1.10 em 07/11, com aceite de QA pendente; por isso permanece em 70%. Novembro fechou com o CaraCore Eco na v1.0.1 (30/11), dentro da previsão pública de até 01/12, e o Gaspar na v1.7.4; o Eco chegou à v1.0.6 em 09/12/2026, e os dois entram no quadro neste mês. O freeze M1 do CSO está fechado em 04/12/2026 com as duas pernas medidas — a verificação completa com 515 testes em 97 classes e o serviço no ar com a checagem de saúde respondendo na mesma data. O ano sai de 77% para 80% pela entrega do Eco, não por lançamento que ainda não saiu.",
     },
     {
       id: "y2027",
@@ -509,7 +509,7 @@ window.CARACORE_PLANNING = {
       tone: "gaspar",
       shop: "https://gaspar.caracore.com.br/",
       hundred: "Mensageria local do caixa sem mensalidade por mensagem. Windows, Linux e Android no ar, com o Gasparzinho levando o mesmo recado pelo celular da loja; a chamada automática pelo PDV não tem versão nem data.",
-      now: "v1.7.4 no ar: instalador Windows (com BlackBox), .deb e AppImage Linux e APK Android, gratuito e de código aberto, sem assinatura digital. Tetos de 20 envios por minuto e 300 por dia, atualização feita à mão com SHA256SUMS.txt por versão. O PDV v4.0.0 publicado ainda não chama o Gaspar, e o app Android 2.0 segue rascunho. As linhas 2.0 — o Gaspar do computador e o Gasparzinho, o app do celular — estão em banho-maria: evolução gradual e contínua, sem data marcada de lançamento.",
+      now: "v1.7.4 no ar: instalador Windows (com BlackBox), .deb e AppImage Linux e APK Android, gratuito e de código aberto, sem assinatura digital. Tetos de 20 envios por minuto e 300 por dia, atualização feita à mão com SHA256SUMS.txt por versão. O PDV v4.1.0 publicado ainda não chama o Gaspar, e o app Android 2.0 segue rascunho. As linhas 2.0 — o Gaspar do computador e o Gasparzinho, o app do celular — estão em banho-maria: evolução gradual e contínua, sem data marcada de lançamento.",
       history: [
         { m: "2026-11", p: 70 },
         { m: "2026-12", p: 70 },

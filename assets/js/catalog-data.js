@@ -64,8 +64,8 @@
         nome: 'CaraCore PDV Java',
         categoria: 'nucleo',
         estagio: 'disponivel',
-        versao: 'v4.0.0 (linha atual, lançada em 08/11/2026) · v3.2.12-free (versão anterior)',
-        detalhe: 'A v4.0.0 teve a release publicada em 06/11/2026, com pacote assinado por duas chaves Ed25519, e foi lançada em 08/11/2026; a 3.2.12-free é a versão anterior, com a manutenção encerrada na mesma data e os pacotes ainda disponíveis.',
+        versao: 'v4.1.0 (publicada em 19/12/2026, canal pdv-v4) · v3.2.12-free (versão anterior)',
+        detalhe: 'A v4.1.0 foi publicada em 19/12/2026 como release de infraestrutura da linha v4: corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519 no canal pdv-v4; a v4.0.0 foi lançada em 08/11/2026 e segue publicada; a 3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis.',
         free: 'Até 100 vendas/mês, 100 produtos, 1 operador, 4 vendedores e 1 loja.',
         pago: 'Pro: sem os tetos do Free em vendas, produtos, operadores, vendedores e lojas.',
         preco: 'R$ 79,90/mês',
@@ -169,7 +169,7 @@
         loja: 'gaspar.caracore.com.br',
         url: 'https://gaspar.caracore.com.br/',
         portfolio: '—',
-        nota: 'Sem mensalidade por mensagem. O PDV v4.0.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. A linha 2.0 — o Gaspar do computador e o Gasparzinho do celular — está em evolução gradual e contínua, sem data de lançamento marcada; o que se baixa hoje é o Desktop 1.7.4 e o app Android 1.7.'
+        nota: 'Sem mensalidade por mensagem. O PDV v4.1.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. A linha 2.0 — o Gaspar do computador e o Gasparzinho do celular — está em evolução gradual e contínua, sem data de lançamento marcada; o que se baixa hoje é o Desktop 1.7.4 e o app Android 1.7.'
       },
       {
         id: 'caracol-lab',

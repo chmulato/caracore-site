@@ -22,6 +22,27 @@
     return document.getElementById(BANNER_ID);
   }
 
+  var CLEARANCE_GAP_PX = 12;
+  var clearanceAppliedPx = 0;
+  var clearanceListening = false;
+
+  /* A faixa e `position: fixed`, entao nao empurra nada: sem folga no corpo,
+     o pe da pagina fica sob ela na rolagem maxima e nenhum dedo alcanca. */
+  function setClearance(px) {
+    if (px === clearanceAppliedPx) {
+      return;
+    }
+    document.body.style.paddingBottom = px > 0 ? px + 'px' : '';
+    clearanceAppliedPx = px;
+  }
+
+  function syncClearance() {
+    var element = banner();
+    setClearance(element && getComputedStyle(element).display !== 'none'
+      ? Math.ceil(element.getBoundingClientRect().height) + CLEARANCE_GAP_PX
+      : 0);
+  }
+
   function showBanner() {
     var element = banner();
     if (!element) {
@@ -29,6 +50,11 @@
     }
     element.style.display = 'block';
     element.style.animation = 'slideUp 0.5s ease-out';
+    syncClearance();
+    if (!clearanceListening) {
+      window.addEventListener('resize', syncClearance);
+      clearanceListening = true;
+    }
   }
 
   function hideBanner() {
@@ -39,6 +65,11 @@
     element.style.animation = 'slideDown 0.3s ease-in';
     setTimeout(function () {
       element.style.display = 'none';
+      syncClearance();
+      if (clearanceListening) {
+        window.removeEventListener('resize', syncClearance);
+        clearanceListening = false;
+      }
     }, 300);
   }
 

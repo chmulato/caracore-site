@@ -957,7 +957,10 @@ section, header {
   display: none;
   position: fixed;
   right: max(0.65rem, env(safe-area-inset-right));
-  bottom: max(0.65rem, env(safe-area-inset-bottom));
+  /* Elemento fixo nao desce com a folga que a faixa de consentimento abre no
+     corpo: sem somar essa altura, o convite ficava inteiro sob a banda e
+     nenhum toque alcançava o link. A variavel vem de assets/js/lgpd.js. */
+  bottom: calc(max(0.65rem, env(safe-area-inset-bottom)) + var(--cc-clearance, 0px));
   z-index: 1030;
   width: auto;
   max-width: calc(100vw - 1.3rem);

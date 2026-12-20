@@ -27,12 +27,15 @@
   var clearanceListening = false;
 
   /* A faixa e `position: fixed`, entao nao empurra nada: sem folga no corpo,
-     o pe da pagina fica sob ela na rolagem maxima e nenhum dedo alcanca. */
+     o pe da pagina fica sob ela na rolagem maxima e nenhum dedo alcanca. O
+     numero sai tambem como variavel porque elemento fixo nao desce com a
+     folga do corpo -- quem esta colado no rodape precisa ler a altura so. */
   function setClearance(px) {
     if (px === clearanceAppliedPx) {
       return;
     }
     document.body.style.paddingBottom = px > 0 ? px + 'px' : '';
+    document.body.style.setProperty('--cc-clearance', px > 0 ? px + 'px' : '0px');
     clearanceAppliedPx = px;
   }
 

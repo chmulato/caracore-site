@@ -144,8 +144,7 @@ body.cc-site #home,
 body.cc-site #engenharia-b2b,
 body.cc-site #servicos,
 body.cc-site #sobre,
-body.cc-site #contato,
-body.cc-site #rebeldia-mecatronica {
+body.cc-site #contato {
   scroll-margin-top: calc(var(--cc-nav-h) + 1rem);
 }
 

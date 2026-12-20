@@ -176,32 +176,16 @@
         nome: 'Caracol Lab Escola e Aprendizado',
         categoria: 'educacao',
         estagio: 'disponivel',
-        versao: 'Vitrine no ar',
-        detalhe: 'O guarda-chuva educacional da casa: ferramentas e materiais da escola, com acesso 100% gratuito para educação.',
-        free: 'Acesso 100% gratuito para educação.',
+        versao: 'Vitrine no ar · livro publicado',
+        detalhe: 'O guarda-chuva educacional da casa: ferramentas e materiais da escola, com acesso 100% gratuito para educação. Reúne o livro A Rebeldia da Mecatrônica (13 capítulos e 3 apêndices) e o app de estudo, ainda em piloto.',
+        free: 'Acesso 100% gratuito para educação; leitura online e PDF do livro abertos.',
         pago: 'Sem edição paga publicada.',
         preco: 'R$ 0',
         pagamento: 'Sem checkout; a vitrine apresenta as frentes da escola.',
         loja: 'caracol.caracore.com.br',
         url: 'https://caracol.caracore.com.br/',
         portfolio: '—',
-        nota: 'Códigos-fonte privados; a vitrine cresce por busca orgânica. As ferramentas da escola vivem na vitrine do Caracol Lab, fora deste catálogo.'
-      },
-      {
-        id: 'rebeldia-mecatronica',
-        nome: 'A Rebeldia da Mecatrônica',
-        categoria: 'educacao',
-        estagio: 'disponivel',
-        versao: 'Livro publicado · app Universo Rebeldia em piloto',
-        detalhe: 'Romance instrutivo de tecnologia e sociedade: 13 capítulos e 3 apêndices em PDF; app de estudo em piloto.',
-        free: 'Leitura online e PDF abertos; app Universo Rebeldia em piloto.',
-        pago: 'Sem edição paga publicada.',
-        preco: 'a definir',
-        pagamento: 'Sem checkout',
-        loja: 'eng.caracore.com.br',
-        url: 'https://eng.caracore.com.br/',
-        portfolio: 'portfolio.html#rebeldia-mecatronica',
-        nota: 'Livro e app de estudo do mesmo produto. É material didático, não núcleo: não consome a cota de Agent.'
+        nota: 'Códigos-fonte privados; a vitrine cresce por busca orgânica. As ferramentas da escola vivem na vitrine do Caracol Lab, fora deste catálogo; o livro tem casa própria em eng.caracore.com.br.'
       },
       {
         id: 'seed',
@@ -260,7 +244,7 @@
       'Marca: "Cara Core Informática" nomeia a empresa; "CaraCore" é prefixo de produto (CaraCore PDV, CaraCore Hub, CaraCore CSO, CaraCore Seed), como nos instaladores e nas lojas.',
       'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local, versão anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
       'A frente educacional da casa é o guarda-chuva "Caracol Lab Escola e Aprendizado" (caracol.caracore.com.br).',
-      '"A Rebeldia da Mecatrônica" é o livro; "Universo Rebeldia" é o app de estudo do mesmo produto, não um segundo produto do catálogo.',
+      'O catálogo da matriz tem uma entrada só para a frente educacional: o guarda-chuva "Caracol Lab". O livro "A Rebeldia da Mecatrônica" e o app "Universo Rebeldia" são materiais dele, não produtos próprios deste catálogo.',
       'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta (RC)" são estágios; "Gratuito" é preço.',
       'Planos de desenvolvimento de sites são serviço de engenharia, fora deste catálogo: consulte a página Sites da matriz.'
     ]

@@ -122,9 +122,11 @@ LinkedIn concluíram sem novas postagens.
 #### Matriz institucional — alinhamento publicado de metadados e entidades
 
 As 10 URLs do sitemap foram normalizadas para canonical único e metadados Open Graph/Twitter
-com título, descrição e imagem consistentes. A home declara `Organization`, `WebSite`,
-`WebPage` e `Book`; `ecosistema.html` usa um único grafo e referencia o livro definido na home,
-sem redefinir a entidade.
+com título, descrição e imagem consistentes. A home declara `Organization`, `WebSite` e
+`WebPage`; `ecosistema.html` usa um único grafo. Desde 20/12/2026 a Rebeldia da Mecatrônica não é
+destaque da matriz — vive dentro do guarda-chuva Caracol Lab —, então o nó `Book` saiu da home, do
+`ecosistema.html` e das cópias alinhadas (`aligned/en/`, `aligned/it/`), e o teste passou a vedar o
+retorno dessa entidade.
 
 O teste `scripts/tests/seo-structured-data.test.cjs` verifica as 10 URLs, os metadados,
 canonicals, nós `WebPage` e referências; seus dois casos passaram. O workflow
@@ -176,7 +178,7 @@ sitemaps têm bloco**, somando 116 páginas e 117 blocos.
 
 | Superfície | Com JSON-LD | Tipos declarados |
 |---|---|---|
-| Matriz | 12 de 101 (10 do sitemap + `aligned/en/`, `aligned/it/`) | `Organization`, `WebPage`, `CollectionPage`, `ContactPage`, `Book` |
+| Matriz | 10 de 101 (as 10 do sitemap; `aligned/` ficou sem JSON-LD na dobra de 20/12) | `Organization`, `WebPage`, `CollectionPage`, `ContactPage` |
 | Central | 4 de 4 | `Organization` (com `@id` e `taxID`), `ItemList` de 14 produtos, `WebPage`, `CollectionPage` |
 | Wiki | 51 de 63 (as outras 12 são redirect ou `noindex`) | `WebSite`, `WebPage`, `CollectionPage` |
 | PDV | 24 de 56 | `SoftwareApplication`, `WebPage`, `CollectionPage`, `ContactPage` |
@@ -392,8 +394,8 @@ um dia.
 - Os 40 stubs de `/delivery/` respondem 200 e redirecionam no cliente, em vez de 301 no servidor.
 - Os livros (`publications/livros/*.html`) seguem com `noindex` deliberado; só a listagem é
   indexável.
-- A home da matriz declara o `Book` da Rebeldia da Mecatrônica e não uma entidade da empresa: o
-  `@id` canônico `https://caracore.com.br/#organization`, com CNPJ e endereço, só está definido
+- A home da matriz declara a `Organization` pelo `@id` canônico
+  `https://caracore.com.br/#organization`, mas só com nome e URL: CNPJ e endereço estão definidos
   na central. As quatro lojas repetem a `Organization` inline (nome + URL) em vez de apontar
   para esse `@id`, o que impede o buscador de somar as declarações em uma entidade só.
 - As lojas fora do núcleo (OIDC, Circuito, Seed, RU/BioReator, Helianto, ETE, MKT,

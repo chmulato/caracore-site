@@ -145,7 +145,9 @@ test('all sitemap pages expose one canonical page node and resolve shared entiti
   const home = nodesByUrl.get('https://caracore.com.br/');
   assert.ok(home.some(node => node['@id'] === organizationId && nodeTypes(node).has('Organization')));
   assert.ok(home.some(node => node['@id'] === websiteId && nodeTypes(node).has('WebSite')));
-  assert.ok(home.some(node => node['@id'] === bookId && nodeTypes(node).has('Book')));
+  // A frente educacional sai da matriz como produto proprio: o node Book nao volta.
+  assert.ok(!home.some(node => nodeTypes(node).has('Book')), 'home declares a Book node');
+  assert.ok(!declaredIds.has(bookId), 'retired Book entity is declared');
   assert.deepEqual(
     home.find(node => node['@type'] === 'WebSite').publisher,
     { '@id': organizationId },

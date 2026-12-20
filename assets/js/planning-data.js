@@ -110,15 +110,9 @@ window.CARACORE_PLANNING = {
         items: ["pdv-rust", "seed"],
       },
       {
-        label: "Educação",
-        icon: "mortarboard",
-        hint: "Conteúdo e trilhas de estudo, mantidos sem Agent; a frente educacional da casa vive no guarda-chuva Caracol Lab Escola e Aprendizado.",
-        items: ["rebeldia-mecatronica"],
-      },
-      {
         label: "Ferramentas complementares",
         icon: "tools",
-        hint: "Apoio à operação e a projetos de nicho.",
+        hint: "Apoio à operação e a projetos de nicho. A frente educacional não aparece aqui: vive no guarda-chuva Caracol Lab Escola e Aprendizado.",
         items: ["eco", "gaspar"],
       },
     ],
@@ -126,7 +120,6 @@ window.CARACORE_PLANNING = {
     /** Uma linha por projeto: por que ele está naquela cor do semáforo. */
     semaforo: {
       ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
-      "rebeldia-mecatronica": "Livro e PDF publicados; app em estudo.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
       cso: "Freeze M1 fechado em 04/12/2026; sem jornada, app offline nem GPS.",
@@ -470,24 +463,8 @@ window.CARACORE_PLANNING = {
       ],
     },
     {
-      id: "rebeldia-mecatronica",
-      n: 7,
-      name: "A Rebeldia da Mecatrônica",
-      core: false,
-      state: "ok",
-      tone: "circuito",
-      shop: "https://eng.caracore.com.br/",
-      hundred: "Livro publicado (13 capítulos + 3 apêndices, PDF aberto) e app Universo Rebeldia em piloto.",
-      now: "Livro publicado, leitura online e PDF abertos; app de estudo em piloto. Preço a definir, sem checkout. Não consome a cota de Agent.",
-      history: [
-        { m: "2026-10", p: 92 },
-        { m: "2026-11", p: 92 },
-        { m: "2026-12", p: 92 },
-      ],
-    },
-    {
       id: "eco",
-      n: 8,
+      n: 7,
       name: "CaraCore Eco",
       core: false,
       state: "watch",
@@ -502,7 +479,7 @@ window.CARACORE_PLANNING = {
     },
     {
       id: "gaspar",
-      n: 9,
+      n: 8,
       name: "Gaspar",
       core: false,
       state: "watch",

@@ -251,7 +251,7 @@ COMO LER ESTE ARQUIVO
   | caracore-mascote             | Gaspar Builder        | NEM |
   | caracore-gasparzinho         | Gasparzinho Builder   | NEM |
   | caracore-eco                 | Eco Builder           | NEM |
-  | caracore-book                | sem agente            | PROP — fora do núcleo; app do livro "Rebeldia da Mecatrônica" |
+  | caracore-book                | sem agente            | PROP — sob o guarda-chuva Caracol Lab; app do livro "Rebeldia da Mecatrônica" |
   | caracore-ete / ete-releases  | sem agente            | PROP — Minerador fora do núcleo |
   | caracore-circuito / -releases | sem agente           | PROP — vitrine educacional · FRENTE CONGELADA 06/12 |
   | caracore-oidc / -releases    | sem agente            | PROP — Reino OIDC · vitrine educacional · FRENTE CONGELADA |

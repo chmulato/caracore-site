@@ -128,6 +128,17 @@ destaque da matriz — vive dentro do guarda-chuva Caracol Lab —, então o nó
 `ecosistema.html` e das cópias alinhadas (`aligned/en/`, `aligned/it/`), e o teste passou a vedar o
 retorno dessa entidade.
 
+**Regra de 20/12/2026 (corte de casa):** o produto passou a ser da frente educacional, e a matriz
+deixa de citar o título dele. Em `index.html`, `ecosistema.html`, `portfolio.html`, `planning.html`,
+`assets/js/catalog-data.js`, `assets/css/natal-2026.css` e nas cópias alinhadas, onde havia o nome,
+entra **«o livro da escola»** (em inglês *the school's book*, em italiano *il libro della scuola*) e,
+onde havia o nome do app, entra **«o app de estudo»** (*study app* / *app di studio*). O guarda-chuva
+passa a se escrever **Caracol Lab Ensino e Aprendizagem** em todo o texto aberto. Os `href` para
+`eng.caracore.com.br` continuam — a matriz aponta, não anuncia — e o `title` desses botões perdeu o
+nome do produto. Ficam como registro datado, sem reescrita: esta seção, a linha do changelog em
+`docs/ECOSYSTEM_MEMORIA.md` e a entrada do catálogo `docs/agentes_cc.txt:254`, que descreve o
+repositório do livro e não a oferta da matriz.
+
 O teste `scripts/tests/seo-structured-data.test.cjs` verifica as 10 URLs, os metadados,
 canonicals, nós `WebPage` e referências; seus dois casos passaram. O workflow
 `site-validation.yml` também executa `scripts/tests/cdn-assets.test.cjs`; os 10 casos combinados

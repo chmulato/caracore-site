@@ -112,7 +112,7 @@ window.CARACORE_PLANNING = {
       {
         label: "Ferramentas complementares",
         icon: "tools",
-        hint: "Apoio à operação e a projetos de nicho. A frente educacional não aparece aqui: vive no guarda-chuva Caracol Lab Escola e Aprendizado.",
+        hint: "Apoio à operação e a projetos de nicho. A frente educacional não aparece aqui: vive no guarda-chuva Caracol Lab Ensino e Aprendizagem.",
         items: ["eco", "gaspar"],
       },
     ],

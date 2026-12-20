@@ -2,9 +2,9 @@
 
 Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 3–5 minutos antes de abrir código.
 
-**Índice mestre:** [ECOSYSTEM_MEMORIA.md](ECOSYSTEM_MEMORIA.md) · [Cota Cursor](CALENDARIO_COTA_CURSOR.md) · [Riscos / decisão](RISCOS_ECOSSISTEMA.md)  
-**Fonte IAs:** `caracore-site/AGENTS.md` (não existe mais `D:\onedrive\dev\AGENTS.md`) · Cursor: `.cursor/rules/ecosystem-cara-core.mdc` · Java: `D:\onedrive\dev\APPS_JAVA_VERSION.md`  
-**Atualizado:** 2026-11-04 (estado por produto no § Snapshot de [ECOSYSTEM_MEMORIA.md](ECOSYSTEM_MEMORIA.md); os blocos datados abaixo são histórico)  
+**Índice mestre:** [ECOSYSTEM_MEMORIA.md](ECOSYSTEM_MEMORIA.md) · [Cota de agentes](CALENDARIO_COTA_CURSOR.md) · [Riscos / decisão](RISCOS_ECOSSISTEMA.md)  
+**Fonte IAs (qualquer ferramenta):** `caracore-site/AGENTS.md` (não existe mais `D:\onedrive\dev\AGENTS.md`) · ponte do editor na raiz do workspace: `.cursor/rules/ecosystem-cara-core.mdc` — só aponta, não é fonte (§ 0 do `AGENTS.md`) · Java: `D:\onedrive\dev\APPS_JAVA_VERSION.md`  
+**Atualizado:** 2026-12-20 (vocabulário de instrução neutralizado: regra aberta no § 0 do `AGENTS.md`; estado por produto no § Snapshot de [ECOSYSTEM_MEMORIA.md](ECOSYSTEM_MEMORIA.md); os blocos datados abaixo são histórico)  
 **Workspace típico:** `D:\dev\` ou `D:\onedrive\dev` (repos irmãos)
 
 ---
@@ -13,13 +13,13 @@ Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 
 
 | Passo | Ação |
 |-------|------|
-| 0 | Ler `caracore-site/AGENTS.md` (**principais** PDV · CSO · Hub · Ink Agenda; o resto fica **fora do núcleo**, bloco **Marcos de transição PDV/CSO** e **Cota Cursor**). O `AGENTS.md` da raiz do workspace **não existe mais** |
+| 0 | Ler `caracore-site/AGENTS.md` (**principais** PDV · CSO · Hub · Ink Agenda; o resto fica **fora do núcleo**, bloco **Marcos de transição PDV/CSO** e **Cota de agentes**). O `AGENTS.md` da raiz do workspace **não existe mais** |
 | 0b | Confirmar o **dono do ciclo** em `docs/CALENDARIO_COTA_CURSOR.md`. Não abrir Agent pesado noutro produto. |
 | 0c | Se a tarefa muda um **GA público**, o **dono do ciclo** ou abre Agent noutro produto → ler `docs/RISCOS_ECOSSISTEMA.md` e aplicar a coluna «Decisão». |
 | 0d | Antes de compilar Java, ler `D:\onedrive\dev\APPS_JAVA_VERSION.md` e usar o JDK daquela aplicação |
 | 1 | Abrir `caracore-site/docs/ECOSYSTEM_MEMORIA.md` (visão actual) |
 | 1b | Posicionamento B2B: `docs/DILEMA.md` · frase-guia em hero e `#engenharia-b2b` |
-| 2 | Abrir `.cursor/rules/project-memory.mdc` **do repo onde vai trabalhar** |
+| 2 | Abrir o `AGENTS.md` **do repo onde vai trabalhar**. Se o repo só tem ponte de editor (`.cursor/rules/*.mdc`), a ponte é leitura complementar e a ausência de fonte aberta é dívida a registrar |
 | 3 | Confirmar **qual camada** edita: matriz · loja · oficina · wiki · retrô · releases GitHub |
 | 4 | **Não** usar `/delivery/` nem `wiki.caracore.com.br/portfolio.html` em CTAs novos |
 | 4b | **Nenhum CDN externo** (Cloudflare ou similar) em página publicada: o asset é servido pelo próprio domínio e a superfície abre por servidor local, com layout e desempenho equivalentes em mobile, tablet e desktop |
@@ -65,7 +65,7 @@ Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 
 |-----|----------|
 | Retomada (GA 2027) | `docs/contexto-rapido.md` |
 | Status web 2.1 | `project_hub/docs/STATUS-ATUAL.md` |
-| Cursor | `.cursor/rules/project-memory.mdc` · `ga-windows-2027.mdc` |
+| Ponte do editor | `.cursor/rules/project-memory.mdc` · `ga-windows-2027.mdc` |
 | SQLite | `project_hub/docs/INDEX_SQLITE.md` |
 | Desktop | `electron/README.md` |
 | Ecossistema | `../caracore-site/docs/ECOSYSTEM_MEMORIA.md` |
@@ -110,7 +110,7 @@ Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 
 | Plano de GA 08/11 | `docs/arquitetura/PLANO_LANCAMENTO_V4.md` |
 | Plano Qute | `docs/arquitetura/PLANO_PARIDADE_NEGOCIO_QUTE.md` |
 | Status vigente | `docs/arquitetura/STATUS_ATUAL_APLICACAO.md` |
-| Cursor | `.cursor/rules/project-memory.mdc` · `qute-migracao.mdc` |
+| Ponte do editor | `.cursor/rules/project-memory.mdc` · `qute-migracao.mdc` |
 | Feature nova | `AGENTS.md` § **"Como desenvolver uma feature nova na v4"** (JDK 25, `mvn -B -ntp verify`, piso 50% dentro do `verify`, evidência do dia, pacote = medição nova) |
 
 **Estado (2026-10-31):** **Gate E recusou o GA** (`docs/arquitetura/GATE_E_MATRIZ_20261029.md:143`); rota = **`rc7` curta** e GA em data escrita (`D-GE-7`). Último commit de **código** verde no CI = `c343890` (run `41244424886`, 1.039 testes / 3 ignorados, LINE 52,82% contra piso de 50%). Superfícies públicas (loja, wiki, matriz, Central e Rust) no **estado B**, **publicadas em 01/11/2026** com a candidata (loja `e54476d`, wiki `fb040bf`, Central `45835e5`, matriz `fd4b150`, todas com Pages `built`): v4 em pré-lançamento e 3.2.12-free como versão anterior. Fila de próximas tarefas e evidência exigida: `ECOSYSTEM_MEMORIA.md` § "Checkpoint 01/11/2026". Free `v3.2.12-free` é a última da linha 3.2.x e **não recebe recurso novo**; manutenção de transição somente até 08/11/2026 e sem feature branch. Correções nessa linha apenas se críticas, impeditivas à operação ou necessárias à migração; verificar aplicação à v4 quando pertinente. Download público da prévia = `v4.0.0-candidato-20261031` (ZIP unsigned Windows x64, 178.317.680 bytes, SHA-256 `0c2003b0f99a75328f7ebe632fc20b07cb5834a3f75b6f0e97ccfb7aef83434d`), build 31/10/2026 da fonte `master` `c343890`; `v4.0.0-rc6` (11/10/2026) e `v4.0.0-rc5` ficam no histórico; a RC7 é a rota aprovada, ainda sem tag. O pacote medido de T032 (16/16) e da matriz M01–M11 é o `ff400efd8737…` (M11 bloqueado por `PERF-001–007`), **não esta candidata** — pacote novo exige medição nova. O ciclo completo de homologação segue pendente: falta **SCA medido** (`D-SCA-1`), o **cenário "banco 3.2.12 migrado"** (bloqueado) e o aceite formal. 08/11 encerra a manutenção 3.2.12, não é GA da v4. `PERF-001–007` congeladas. Copy Free sem PIX integrado nem NF-e/NFC-e; recibo digital por link e PDF, sempre sem valor fiscal. Não substitui o PDV Rust. Feature nova: `caracore-pdv/AGENTS.md` § "Como desenvolver uma feature nova na v4". Handoff: `CONTINUIDADE_DESENVOLVIMENTO.md`.
@@ -140,7 +140,7 @@ Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 
 |-----|----------|
 | Retomada rápida | `docs/contexto-rapido.md` |
 | Estado técnico | `docs/status.md` · `docs/aplicativo.md` |
-| Cursor | `.cursor/rules/caracore-pdv-continuacao.mdc` |
+| Ponte do editor | `.cursor/rules/caracore-pdv-continuacao.mdc` |
 | Ecossistema | `../caracore-site/docs/ECOSYSTEM_MEMORIA.md` |
 
 **Comandos frequentes:**
@@ -242,7 +242,7 @@ Redirect legado: `docs/portfolio.html` → matriz.
 - [ ] `VALIDACAO_LOJAS_MATRIZ.md` (se mudou links matriz/loja)
 - [ ] Oficina Rust: `python tools/sync_docs_status.py --full` se mudança relevante
 - [ ] Atualizar `ECOSYSTEM_MEMORIA.md` se mudou **regra de ecossistema** (repo, URL, release)
-- [ ] Atualizar `caracore-site/AGENTS.md` e o `project-memory.mdc` do repo trabalhado (não existe mais `AGENTS.md` na raiz do workspace)
+- [ ] Atualizar `caracore-site/AGENTS.md` e o `AGENTS.md`/`docs/` do repo trabalhado; ponte de editor só muda depois de migrar o texto exclusivo com prova de não-perda (não existe mais `AGENTS.md` na raiz do workspace)
 - [ ] **Prompt da próxima tarefa em `.txt`** (ASCII, sem markdown, em `docs/` da oficina, nome `prompt-proxima-tarefa-<tema>-<AAAAMMDD>.txt`); o `.md` é só espelho — regra fixa, não perguntar o formato
 - [ ] Uma camada por vez (matriz · loja · oficina · wiki); não misturar Java e Rust no mesmo patch
 - [ ] Smoke manual: home → portfólio → loja ou releases → voltar
@@ -271,7 +271,7 @@ Redirect legado: `docs/portfolio.html` → matriz.
 | Necessidade | Documento |
 |-------------|-----------|
 | Visão 30 s | `ECOSYSTEM_MEMORIA.md` |
-| IAs (Cursor e outras) | `caracore-site/AGENTS.md` (fonte única; o antigo `D:\onedrive\dev\AGENTS.md` não existe mais) |
+| IAs (qualquer ferramenta) | `caracore-site/AGENTS.md` (fonte única; o antigo `D:\onedrive\dev\AGENTS.md` não existe mais) |
 | Esta página (fluxos) | `INICIAR_NOVA_TAREFA.md` |
 | Mapa repos | `ECOSYSTEM_CARA_CORE.md` |
 | URLs lojas | `ECOSYSTEM_LOJAS.md` |

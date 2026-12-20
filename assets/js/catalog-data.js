@@ -173,7 +173,7 @@
       },
       {
         id: 'caracol-lab',
-        nome: 'Caracol Lab Ensino e Aprendizagem',
+        nome: 'Caracol Lab - Ensino e Aprendizagem',
         categoria: 'educacao',
         estagio: 'disponivel',
         versao: 'Vitrine no ar · livro publicado',
@@ -243,7 +243,7 @@
     notas: [
       'Marca: "Cara Core Informática" nomeia a empresa; "CaraCore" é prefixo de produto (CaraCore PDV, CaraCore Hub, CaraCore CSO, CaraCore Seed), como nos instaladores e nas lojas.',
       'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local, versão anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
-      'A frente educacional da casa é o guarda-chuva "Caracol Lab Ensino e Aprendizagem" (caracol.caracore.com.br).',
+      'A frente educacional da casa é o guarda-chuva "Caracol Lab - Ensino e Aprendizagem" (caracol.caracore.com.br).',
       'O catálogo da matriz tem uma entrada só para a frente educacional: o guarda-chuva "Caracol Lab". O livro da escola e o app de estudo são materiais dele, não produtos próprios deste catálogo.',
       'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta (RC)" são estágios; "Gratuito" é preço.',
       'Planos de desenvolvimento de sites são serviço de engenharia, fora deste catálogo: consulte a página Sites da matriz.'

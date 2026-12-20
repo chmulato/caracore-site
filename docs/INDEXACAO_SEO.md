@@ -133,7 +133,7 @@ deixa de citar o título dele. Em `index.html`, `ecosistema.html`, `portfolio.ht
 `assets/js/catalog-data.js`, `assets/css/natal-2026.css` e nas cópias alinhadas, onde havia o nome,
 entra **«o livro da escola»** (em inglês *the school's book*, em italiano *il libro della scuola*) e,
 onde havia o nome do app, entra **«o app de estudo»** (*study app* / *app di studio*). O guarda-chuva
-passa a se escrever **Caracol Lab Ensino e Aprendizagem** em todo o texto aberto. Os `href` para
+passa a se escrever **Caracol Lab - Ensino e Aprendizagem** em todo o texto aberto. Os `href` para
 `eng.caracore.com.br` continuam — a matriz aponta, não anuncia — e o `title` desses botões perdeu o
 nome do produto. Ficam como registro datado, sem reescrita: esta seção, a linha do changelog em
 `docs/ECOSYSTEM_MEMORIA.md` e a entrada do catálogo `docs/agentes_cc.txt:254`, que descreve o

@@ -23,7 +23,7 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 ```text
               [ PDV 4 ]  [ CaraCore Hub ]  [ CSO Frotas ]  [ Ink Agenda ]
                   ─── Produtos Principais · caixa, encomendas, frota e agenda ───
-     PDV Rust · CSO Transportes · Caracol Lab Ensino e Aprendizagem  (complementos)
+     PDV Rust · CSO Transportes · Caracol Lab - Ensino e Aprendizagem  (complementos)
                     MKT gratuito · Seed piloto público
                     Helianto · Dez/2029  (Garagem — data futura)
 ```
@@ -32,13 +32,13 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 |--------|------------|----------|
 | Núcleo | `.eco-map-node--nucleo` | PDV 4, CaraCore Hub, CSO Frotas, Ink Agenda |
 | Bunker | `.eco-map-core` | Faixa central: produtos principais |
-| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Transportes, Caracol Lab Ensino e Aprendizagem |
+| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Transportes, Caracol Lab - Ensino e Aprendizagem |
 | Gratuitos | `.eco-map-node--gratuito` | MKT, Seed |
 | Garagem | `.eco-map-node--garagem` | Helianto (Dez/2029) |
 
 Legenda: `.eco-map-legend` — Produtos principais (núcleo) · Complementos e frente educacional (Caracol Lab) · Gratuito / ferramentas base · Garagem / roadmap.
 
-A frente educacional da casa é o guarda-chuva **Caracol Lab Ensino e Aprendizagem** (caracol.caracore.com.br); os antigos projetos educacionais avulsos não têm mais nó próprio na matriz.
+A frente educacional da casa é o guarda-chuva **Caracol Lab - Ensino e Aprendizagem** (caracol.caracore.com.br); os antigos projetos educacionais avulsos não têm mais nó próprio na matriz.
 
 Nós clicáveis apontam para `portfolio.html#{âncora}` ou URL da loja quando aplicável.
 

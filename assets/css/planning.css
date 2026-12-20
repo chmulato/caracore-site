@@ -1081,27 +1081,31 @@ body.pl-lgpd-open .pl-page {
     align-items: flex-start;
   }
 
+  /* A faixa compacta de uma linha cortava o texto em duas e deixava o link da
+     Politica de Privacidade fora da area pintada: geometricamente ele existia,
+     mas nenhum toque alcançava. No celular a faixa empilha (texto inteiro em
+     cima, botoes embaixo com alvo de 44px). A altura nova nao esconde o pe da
+     pagina porque assets/js/lgpd.js mede a faixa e abre a folga sozinha. */
   #lgpd-banner .lgpd-content {
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-items: center;
+    flex-direction: column;
+    align-items: stretch;
     text-align: left;
+    gap: 0.5rem;
   }
 
   #lgpd-banner .lgpd-text {
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    display: block;
+    overflow: visible;
   }
 
   #lgpd-banner .lgpd-buttons {
-    width: auto;
+    width: 100%;
   }
 
   #lgpd-banner .lgpd-btn {
-    flex: none;
+    flex: 1;
     max-width: none;
+    min-height: 44px;
   }
 }
 

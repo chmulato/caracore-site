@@ -107,3 +107,12 @@ _tmp_*.*
 # incluem dados de autorizacao e runbooks de nuvem. Medido em 27/11/2026.
 /infra/
 /docs/archive/
+
+# Arte bruta de geracao de imagens: os PNGs de 1024 px dos retratos da cerca
+# (9.841.865 B em 6 arquivos, sem copia em outro caminho do workspace) saem da
+# pasta para scratch na mesma decisao. A matriz publica a raiz da master em
+# build legacy, entao versionar aqui equivale a abrir URL direta no dominio.
+# Excecao conhecida e registrada, nao revogada: vibe_images/folha-ref-9-canones-
+# grupo-v3.png (2.990.025 B) segue rastreado desde 9fe143c por decisao do dono
+# de 20/12/2026. Ignorar pasta nao desponta arquivo ja indexado.
+/vibe_images/

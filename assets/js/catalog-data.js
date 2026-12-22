@@ -169,7 +169,7 @@
         loja: 'gaspar.caracore.com.br',
         url: 'https://gaspar.caracore.com.br/',
         portfolio: '—',
-        nota: 'Sem mensalidade por mensagem. O PDV v4.1.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. A linha 2.0 — o Gaspar do computador e o Gasparzinho do celular — está em evolução gradual e contínua, sem data de lançamento marcada; o que se baixa hoje é o Desktop 1.7.4 e o app Android 1.7.'
+        nota: 'Sem mensalidade por mensagem. O PDV v4.1.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. No celular, o par já provado em aparelho é o Gasparzinho 1.7 com o Gaspar 1.7.4; o Gasparzinho 2.0 tem instalador publicado (android-v2.0), entra por cima de quem vem do 1.5 ao 1.7, e quem está com build de depuração precisa desinstalar e refazer o pareamento. O pacote do celular não anuncia sozinho que há versão nova: o canal de atualização no ar cobre só os instaladores do computador. O pacote conjunto Mascotes 2.0 — Gaspar do computador e Gasparzinho — tem marco em 18/06/2027.'
       },
       {
         id: 'caracol-lab',

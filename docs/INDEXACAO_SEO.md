@@ -411,3 +411,89 @@ um dia.
   para esse `@id`, o que impede o buscador de somar as declarações em uma entidade só.
 - As lojas fora do núcleo (OIDC, Circuito, Seed, RU/BioReator, Helianto, ETE, MKT,
   Rust) continuam sem `robots.txt` e sem `sitemap.xml` próprios.
+
+## Convenção de canonical, `og:url` e `lang` — unificada em 22/12/2026
+
+Medida byte a byte nas sete superfícies publicadas (`caracore.com.br`, `circuito`,
+`oidc`, `ru`, `ete`, `eng` e `download`). Nada daqui é presunção: cada número desta
+seção sai de censo nos arquivos rastreados.
+
+### Canonical e `og:url`
+
+A URL canônica de uma página é a URL pública dela própria, absoluta e no mesmo host:
+
+| Caso | Forma | Exemplo medido |
+|---|---|---|
+| raiz | `https://host/` | `https://caracore.com.br/` |
+| diretório | `https://host/dir/` com barra no fim | `https://caracore.com.br/area51/wiki/` |
+| arquivo | `https://host/caminho.html` | `https://caracore.com.br/ecosistema.html` |
+
+Três regras que decorrem da tabela:
+
+1. **a raiz nunca é `/index.html`**. Antes do lote, **5** das **7** superfícies já
+   grafavam `/` no canonical da home; as **2** que grafavam `/index.html` foram
+   unificadas nesta passada;
+2. **`og:url` igual ao canonical** — os dois declaram o mesmo fato e não podem divergir;
+3. **canonical só declara a si mesmo** — apontar para outro host é caso de stub, abaixo.
+
+O que o lote trocou, com a contagem de ocorrências por arquivo:
+
+| Arquivo | Ocorrências | O que mudou |
+|---|---|---|
+| `circuito/docs/index.html` | 2 | canonical e `og:url` |
+| `circuito/docs/curso/index.html` | 3 | canonical, `og:url` e `url` do JSON-LD |
+| `oidc/docs/index.html` | 1 | canonical |
+
+Depois do lote as **7** homes canonicam `/`.
+
+**Exceção declarada: stub de redirecionamento.** As **11** páginas `wiki/` das quatro
+frentes (circuito 5, oidc 2, ru 2, ete 2) canonicam para o host da wiki de propósito —
+o canonical aponta para o destino, não para o stub. Os **7** destinos distintos
+respondem **404** com corpo de **9.379 B**, medidos em 22/12: `circuito/entregas.html`,
+`circuito/faq.html`, `circuito/roteiro-pedagogico.html`, `projeto-minerador.html`,
+`projeto-python.html`, `projeto-reino.html` e `projeto-ru.html`. Estão listadas em
+«Decisões abertas» e não foram remanejadas aqui, porque trocar o destino é decisão de
+política entre repositórios.
+
+### `lang`
+
+Forma da casa: `lang="pt-BR"`, com o BCP-47 respeitado (idioma minúsculo, país
+maiúsculo). Censo da matriz rastreada (**101** HTML) depois do lote: **84** `pt-BR`,
+**9** `en` e **8** `it`.
+
+O que **não** é defeito e não foi tocado:
+
+- `aligned/en/` (**7**) e `aligned/it/` (**7**) são traduções legítimas; o índice
+  `aligned/index.html` também está em `en`;
+- `cv/public/curriculo-en.html` e `cv/public/curriculo-it.html` são as traduções do
+  currículo, e as outras **3** páginas de `cv/public/` estão em `pt-BR`;
+- as **12** páginas `app/pages/*.html` do `caracore-book` (`eng`) **não têm tag
+  `<html>`** — são fragmentos montados pelo app, não documentos. A árvore publicada é
+  `docs/app/pages/`, com as mesmas **12**;
+- `htmlcov/` (**150** páginas, todas `en`) é relatório de cobertura: `git ls-files
+  htmlcov` devolve **0**, logo nunca é publicado;
+- `node_modules/` não é rastreado (`.gitignore:64`) e nunca é publicado.
+
+Corrigido nesta passada na matriz: **26** páginas com `lang="pt-br"` em minúsculo e
+**2** do `handbook/` (`HANDBOOK.html` e `SERVICEGUIDE.html`) com `lang=""` e
+`xml:lang=""`, ambas com conteúdo medido em português.
+
+### `twitter:card`
+
+O padrão já publicado pela casa é **uma tag só**, depois do bloco OG, com o valor
+escolhido pela presença de imagem:
+
+```html
+<meta name="twitter:card" content="summary_large_image">
+```
+
+Medido em 22/12 nas sete superfícies: a tag existe **exatamente onde existe bloco OG**,
+uma a uma — `download` **5**/5, `eng` **2** (das 15 páginas, 12 são os fragmentos
+`app/pages/` sem `<html>` e `pwa-mecatronica/index.html` é `noindex` sem OG),
+`circuito` **14**, `oidc` **1**, `ru` **20** e `ete` **25**.
+
+O valor segue a imagem. `circuito` **14/14** páginas com OG têm `og:image` e recebem
+`summary_large_image`; `oidc` **1/1** idem; `ru` **0/20** e `ete` **0/25** não têm
+imagem nenhuma nas duas frentes e recebem `summary`, que sem imagem não renderiza.
+`download` (5 páginas) e a vitrine do `eng` já publicavam o padrão antes do lote e
+serviram de modelo.

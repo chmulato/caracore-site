@@ -64,8 +64,8 @@
         nome: 'CaraCore PDV Java',
         categoria: 'nucleo',
         estagio: 'disponivel',
-        versao: 'v4.1.0 (publicada em 19/12/2026, canal pdv-v4) · v3.2.12-free (versão anterior)',
-        detalhe: 'A v4.1.0 foi publicada em 19/12/2026 como release de infraestrutura da linha v4: corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519 no canal pdv-v4; a v4.0.0 foi lançada em 08/11/2026 e segue publicada; a 3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis.',
+        versao: 'v4.1.1 (pré-release publicada em 22/12/2026) · v3.2.12-free (versão anterior)',
+        detalhe: 'A v4.1.1 foi publicada em 22/12/2026 como pré-release de propósito: corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519. O aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free. A 3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis.',
         free: 'Até 100 vendas/mês, 100 produtos, 1 operador, 4 vendedores e 1 loja.',
         pago: 'Pro: sem os tetos do Free em vendas, produtos, operadores, vendedores e lojas.',
         preco: 'R$ 79,90/mês',
@@ -73,15 +73,15 @@
         loja: 'pdv.caracore.com.br',
         url: 'https://pdv.caracore.com.br/',
         portfolio: 'portfolio.html#caracore-pdv',
-        nota: 'Frente de caixa Local-First: aplicação local no Windows, aberta pelo launcher no Edge, com banco em ./data. Sem PIX integrado nem NF-e/NFC-e na v4.1.0 publicada — no Free e no Pro. PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027.'
+        nota: 'Frente de caixa Local-First: aplicação local no Windows, aberta pelo launcher no Edge, com banco em ./data. Sem PIX integrado nem NF-e/NFC-e na v4.1.1 publicada — no Free e no Pro. PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027.'
       },
       {
         id: 'cso',
         nome: 'CaraCore CSO',
         categoria: 'nucleo',
         estagio: 'disponivel',
-        versao: 'Frotas em produção · Transportes v1.0.0',
-        detalhe: 'Auditoria operacional da frota; Frotas no ar desde 06/10/2026. Transportes com pacote 1.0.0 publicado em 06/12/2026; Virtual Tracker integrado em desenvolvimento (alvo 08/11/2028).',
+        versao: 'Frotas em produção · Transportes v1.0.1',
+        detalhe: 'Auditoria operacional da frota; Frotas no ar desde 06/10/2026. Transportes com pacote 1.0.1 publicado em 20/12/2026, assinado e com hashes conferidos na lista da release; Virtual Tracker integrado em desenvolvimento (alvo 08/11/2028).',
         free: 'Frotas: grátis até 3 veículos, sem cartão no cadastro.',
         pago: 'Frotas: até 5, até 10 e até 50 veículos, com os mesmos recursos — muda só o limite. No Transportes, preço e condições ainda não estão definidos.',
         preco: 'R$ 5,00 · R$ 10,00 · R$ 49,00/mês',
@@ -169,7 +169,7 @@
         loja: 'gaspar.caracore.com.br',
         url: 'https://gaspar.caracore.com.br/',
         portfolio: '—',
-        nota: 'Sem mensalidade por mensagem. O PDV v4.1.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. No celular, o par já provado em aparelho é o Gasparzinho 1.7 com o Gaspar 1.7.4; o Gasparzinho 2.0 tem instalador publicado (android-v2.0), entra por cima de quem vem do 1.5 ao 1.7, e quem está com build de depuração precisa desinstalar e refazer o pareamento. O pacote do celular não anuncia sozinho que há versão nova: o canal de atualização no ar cobre só os instaladores do computador. O pacote conjunto Mascotes 2.0 — Gaspar do computador e Gasparzinho — tem marco em 18/06/2027.'
+        nota: 'Sem mensalidade por mensagem. O PDV v4.1.1 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. No celular, o par já provado em aparelho é o Gasparzinho 1.7 com o Gaspar 1.7.4; o Gasparzinho 2.0 tem instalador publicado (android-v2.0), entra por cima de quem vem do 1.5 ao 1.7, e quem está com build de depuração precisa desinstalar e refazer o pareamento. O pacote do celular não anuncia sozinho que há versão nova: o canal de atualização no ar cobre só os instaladores do computador. O pacote conjunto Mascotes 2.0 — Gaspar do computador e Gasparzinho — tem marco em 18/06/2027.'
       },
       {
         id: 'caracol-lab',

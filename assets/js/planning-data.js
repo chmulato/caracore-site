@@ -11,13 +11,26 @@
  *
  * 100% = o compromisso público desse produto até Dez/2029, não “produto eterno”.
  * Fonte de datas: AGENTS.md · CALENDARIO_COTA_CURSOR.md · ecosistema.html#roadmap
+ *
+ * Régua do percentual — a mesma para os oito produtos, escrita em 23/12/2026: o número é a
+ * soma dos pesos dos marcos do compromisso já verificados no ar (pacote publicado com mídia
+ * conferida, serviço em produção com a checagem de saúde respondendo, ou bateria de testes
+ * fechada com placar medido no corte). Data planejada, pré-release sem aceite e trabalho em
+ * curso pesam zero, para «corte entregue» não se misturar com «meta de 2029».
+ * CSO = 48: Frotas em produção com o freeze M1 medido vale 20, a jornada no ar como PWA vale
+ * 12, o pacote do computador 1.0.2 publicado vale 16; a Release Candidate de 30/12/2026 (10) e
+ * o acompanhamento da viagem pelo celular ainda sem pacote homologado (42) valem zero hoje.
+ * Os outros sete não se mexem nesta régua: PDV Java 84 e Hub 70 estão travados em pré-release
+ * sem aceite, Ink 75 espera a homologação de release, PDV Rust 38 e Seed 100 têm como
+ * compromisso o próprio piloto no ar, Eco 24 e Gaspar 70 têm pacote publicado sem o envelope que
+ * alimenta o aviso de versão nova.
  */
 window.CARACORE_PLANNING = {
   AS_OF: "2026-12",
-  AS_OF_LABEL: "11/12/2026",
+  AS_OF_LABEL: "23/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e o Virtual Tracker integrado tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e o Virtual Tracker integrado tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -39,7 +52,7 @@ window.CARACORE_PLANNING = {
         kind: "desvio",
         title: "CSO · freeze M1: bateria fechada em 04/12/2026",
         lead: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 fechou a bateria em 04/12/2026: a verificação completa passou com 515 testes em 97 classes, o mesmo placar do servidor de integração, e o serviço está no ar com a checagem de saúde respondendo, medidos na mesma data.",
-        detail: "CSO Courier: pacote do computador 1.0.2 publicado em 23/12/2026, só Windows · jornada no ar como PWA · Virtual Tracker integrado: alvo conjunto 08/11/2028",
+        detail: "CSO Courier: pacote do computador 1.0.2 publicado em 23/12/2026, só Windows · jornada no ar como PWA com a Amarelinha por QR · próximo passo: Release Candidate inicial em 30/12/2026",
         tip: "Frotas sem GPS hoje. Integração futura exige prova móvel, capacidade e homologação; histórico somente no desktop.",
         text: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada, sem produto novo. A bateria fecha em 04/12/2026 com as duas pernas medidas: a verificação completa com saída 0 e 515 testes em 97 classes, o mesmo placar do servidor de integração, e o serviço no ar com a publicação de 03/12 concluída e a checagem de saúde respondendo, além da página inicial, do login e do cadastro respondendo em 04/12. Nada de recurso novo na janela: nenhuma migração de banco nova, esquema na versão 34 e o monitoramento reservado da versão 35 em diante. Ressalva medida: a suíte roda numa base de teste em memória, não no banco de produção, então o portão não aplica migrações no banco real. A jornada do CSO Courier está no ar, somente online; sem app offline nem GPS.",
       },
@@ -84,11 +97,11 @@ window.CARACORE_PLANNING = {
         display: "CaraCore CSO",
         icon: "truck",
         kicker: "Produto 03 · Frotas e Courier",
-        status: "Frotas em operação · CSO Courier no ar · pacote do computador 1.0.2",
-        milestone: "30/12/2026 · RC do Courier; Virtual Tracker integrado com alvo em 08/11/2028",
+        status: "Frotas em operação · CSO Courier no ar com a Amarelinha por QR · pacote do computador 1.0.2",
+        milestone: "30/12/2026 · Release Candidate inicial do componente do computador, sobre o instalador 1.0.2 já publicado",
         priority: "Alta",
         priorityNote: "execução paralela, sem cota de Agent hoje",
-        line: "Frotas roda desde 06/10/2026, sem GPS, de 3 a 50 veículos conforme o plano. O CSO Courier tem a jornada do motorista no ar como PWA, somente online, e o pacote do computador na 1.0.2 desde 23/12/2026, com instalador só para Windows. Localizar o veículo pelo celular, integrado ao Virtual Tracker, tem alvo conjunto em 08/11/2028.",
+        line: "Frotas roda desde 06/10/2026, sem GPS, de 3 a 50 veículos conforme o plano. O CSO Courier tem a jornada do motorista no ar como PWA, somente online, e o pacote do computador na 1.0.2 desde 23/12/2026, com instalador só para Windows. O registro no celular é a Amarelinha, feita para o Brasil e sem GPS contínuo: em /jornada/, cada célula do tabuleiro é uma posse confirmada — a bipagem do veículo, o turno, o hodômetro — e o traço entre duas células é o trecho sem sinal, onde nada é medido nem fica em fila até a parada seguinte.",
       },
       ink: {
         display: "CaraCore Ink Agenda",
@@ -122,7 +135,7 @@ window.CARACORE_PLANNING = {
       ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
-      cso: "Freeze M1 fechado em 04/12/2026; jornada do Courier no ar, sem app offline nem GPS.",
+      cso: "Publicado e medido: freeze M1 fechado em 04/12/2026, jornada no ar com a Amarelinha por QR e pacote 1.0.2 desde 23/12/2026; em atenção porque o preço do Courier está por definir e o acompanhamento da viagem pelo celular ainda não tem pacote.",
       seed: "Candidata 0.1.5 sem homologação independente.",
       eco: "v1.0.6 publicada em 09/12/2026; o canal de atualização está publicado e ativo servindo esta versão, e o aviso dentro do app depende do envelope assinado.",
       gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
@@ -191,7 +204,7 @@ window.CARACORE_PLANNING = {
       {
         kind: "Capacidade",
         title: "O CSO executa sem cota de Agent",
-        lead: "É produto núcleo, está em 40% e o freeze M1 foi fechado em 04/12/2026 com medição das duas pernas. O que resta é de fila: a execução segue paralela, sem dono de ciclo.",
+        lead: "É produto núcleo, está em 48% depois do corte de 23/12/2026 e o freeze M1 foi fechado em 04/12/2026 com medição das duas pernas. O que resta é de fila: a execução segue paralela, sem dono de ciclo.",
         effect: "O alvo do Virtual Tracker integrado em 08/11/2028 depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
         mitigation: "Dar um ciclo ao CSO em 2027 ou revisar o alvo de 2028 antes de comprometer prazo.",
       },
@@ -235,7 +248,7 @@ window.CARACORE_PLANNING = {
     governance: [
       {
         term: "Como o percentual é calculado",
-        text: "Cada produto vai de 0 a 100% do compromisso público declarado para dezembro de 2029. É uma estimativa interna revista na primeira leitura de cada mês: sobe quando existe entrega verificável e não sobe por lançamento que ainda não saiu. O percentual do ano segue a mesma lógica editorial e não é a soma automática dos produtos. Não mede qualidade de código nem homologação técnica.",
+        text: "Cada produto vai de 0 a 100% do compromisso público declarado para dezembro de 2029. É uma estimativa interna revista na primeira leitura de cada mês: sobe quando existe entrega verificável e não sobe por lançamento que ainda não saiu. O percentual do ano segue a mesma lógica editorial e não é a soma automática dos produtos. Não mede qualidade de código nem homologação técnica. A régua é uma só para os oito produtos e conta apenas o que está verificado no ar: pacote publicado com a mídia conferida, serviço em produção com a checagem de saúde respondendo, ou bateria de testes fechada com placar medido no corte. Data planejada, pré-release sem aceite e trabalho em curso valem zero — assim corte entregue não se soma com meta de 2029 na mesma barra. Exemplo medido em 23/12/2026: o CSO sai de 40% para 48% porque a jornada do Courier está no ar como PWA e o pacote do computador 1.0.2 foi publicado, e não porque a integração prevista para 2028 tenha avançado. Fonte das verificações: o AGENTS.md desta matriz, o docs/CALENDARIO_COTA_CURSOR.md e o AGENTS.md da loja de cada produto.",
       },
       {
         term: "Como os marcos são definidos",
@@ -450,8 +463,8 @@ window.CARACORE_PLANNING = {
       state: "watch",
       tone: "cso",
       shop: "https://courier.caracore.com.br/",
-      hundred: "Frotas em produção desde 06/10/2026 e CSO Courier no ar desde 23/12/2026, com a jornada do motorista por QR e o pacote do computador 1.0.2 (só Windows). Meta em 08/11/2028: o Virtual Tracker integrado ao CSO Courier homologado — condicionado aos gates INT, sem disponibilidade automática.",
-      now: "Frotas em produção desde 06/10, sem GPS hoje; o freeze M1 de 08/11/2026 está fechado em 04/12/2026, com a verificação completa em 515 testes e o serviço no ar com a checagem de saúde respondendo. O CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, com instalador só para Windows, e preço e condições ainda não definidos. A integração com o Virtual Tracker está em desenvolvimento: 0 de 21 tarefas de integração, com o total de etapas e a capacidade ainda a fechar na terceira etapa de integração. Sem contratação antecipada.",
+      hundred: "Frotas em produção e CSO Courier no ar, com a jornada do motorista por QR na Amarelinha e o pacote do computador 1.0.2 (só Windows). 30/12/2026 · Release Candidate inicial do componente do computador, sobre o instalador 1.0.2 já publicado. Falta o acompanhamento da viagem pelo celular integrado à gestão de entregas: ainda sem pacote homologado, sujeito aos gates INT e com alvo em 2028, sem disponibilidade automática.",
+      now: "Frotas em produção desde 06/10, sem GPS hoje; o freeze M1 de 08/11/2026 está fechado em 04/12/2026, com a verificação completa em 515 testes e o serviço no ar com a checagem de saúde respondendo — relida em 23/12/2026, com as três verificações em UP. O CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, com instalador só para Windows, e preço e condições ainda não definidos. No celular, a posse do veículo entra pela Amarelinha: bipagem, turno e hodômetro registrados em /jornada/, no ar como PWA somente online, sem app offline nem GPS, e o traço entre duas células não é medido nem fica em fila. O acompanhamento da viagem pelo celular, integrado à gestão de entregas, está em desenvolvimento: 0 de 21 tarefas de integração, com o total de etapas e a capacidade ainda a fechar na terceira etapa de integração. Sem contratação antecipada.",
       history: [
         { m: "2026-06", p: 30 },
         { m: "2026-07", p: 34 },
@@ -459,7 +472,7 @@ window.CARACORE_PLANNING = {
         { m: "2026-09", p: 38 },
         { m: "2026-10", p: 40 },
         { m: "2026-11", p: 40 },
-        { m: "2026-12", p: 40 },
+        { m: "2026-12", p: 48 },
       ],
     },
     {

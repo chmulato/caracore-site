@@ -56,6 +56,7 @@
     ["PWA", "Aplicativo web instalável. No Ink, não antes de 2028."],
     ["GA", "Lançamento estável (general availability)."],
     ["M1", "Freeze de estabilização do CSO Frotas. Não é um lançamento novo."],
+    ["Amarelinha", "Nome do fluxo de posse do veículo no celular, no CSO Courier: cada célula do tabuleiro é um registro confirmado onde há sinal — a bipagem do veículo, o turno, o hodômetro — e o traço entre duas células é o trecho sem sinal, onde nada é medido nem fica em fila até a parada seguinte. Não é GPS contínuo."],
   ];
 
   function lastPct(product) {

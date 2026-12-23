@@ -26,11 +26,11 @@ COMO LER ESTE ARQUIVO
   Título anterior: "Matriz de Responsabilidades dos Agentes (Operários)" — o
                   bloco de domínio 1 a 5 era a espinha do arquivo; os cinco
                   escopos voltaram literais em §3 nesta reorganização.
-  Cópia do antes: scratch/agentes_cc_antes_2026-12-06.txt (30.886 B · 387 linhas ·
-                          0 CR · sem BOM), reconstruída do registro da sessão
-                          porque o arquivo NÃO estava no git. Fidelidade de
-                          conteúdo, não de bytes: a cópia perdeu BOM e CR na
-                          reconstrução.
+  Cópia do antes (retirada em 23/12/2026): houve uma em
+                          scratch/agentes_cc_antes_2026-12-06.txt — 30.886 B, 387
+                          linhas, 0 CR, sem BOM — reconstruída do registro da
+                          sessão porque o arquivo NÃO estava no git. Fidelidade de
+                          conteúdo, não de bytes: perdeu BOM e CR na reconstrução.
   Versionamento: medido em 06/12/2026 antes deste lote — NUNCA tinha sido
                  commitado ("git status --porcelain" devolvia
                  "?? docs/agentes_cc.txt") e a URL pública respondia 404. O lote
@@ -462,8 +462,8 @@ COMO LER ESTE ARQUIVO
   - [FECHADA em 06/12/2026] «Este arquivo não está no git nem no ar; AGENTS.md §7
     não aponta para cá» — o lote de publicação do mesmo dia commitou este caminho,
     empurrou para o remoto e abriu os dois ponteiros (AGENTS.md §7 e a linha de
-    2026-12-06 do changelog em docs/ECOSYSTEM_MEMORIA.md). A cópia do antes segue
-    em scratch/, fora do commit.
+    2026-12-06 do changelog em docs/ECOSYSTEM_MEMORIA.md). A cópia do antes ficou
+    em scratch/, fora do commit, e saiu do repositório em 23/12/2026.
   - Os três ponteiros do adendo de 06/12 no AGENTS.md mudaram com a edição da
     diretriz (:83→:106, :87→:110, :96→:119) e os valores "120 linhas",
     "10.523 B" e o digest a4fac797… ficaram vencidos.
@@ -543,15 +543,15 @@ COMO LER ESTE ARQUIVO
   lados), os 5 domínios, a cadeia assinada, o mapa de produtos e o orçamento
   cognitivo com a Lei de Brooks.
 
-  Cópia do antes: scratch/agentes_cc_antes_2026-12-06.txt — 30.886 B · 387 linhas.
+  Cópia do antes: scratch/agentes_cc_antes_2026-12-06.txt — 30.886 B, 387 linhas, retirada em 23/12/2026.
   O arquivo não estava no git, então a única via de recuperação do texto original
   era o registro da sessão. Conteúdo fiel; bytes não: a reconstrução saiu sem BOM
   e sem CR, e a conta 30.886 + 386 CR + 3 BOM fecha em 31.275 contra os 31.274 B
   medidos no disco (1 byte de diferença, não localizado).
-  A cópia NÃO está protegida por .gitignore — as linhas 86 e 109 do ignore falam de
-  docs_old/ e /docs/archive/, e "git status --porcelain" mostra "?? scratch/" como
-  não rastreado. Commitar este arquivo não arrasta a cópia; ela só entra se for
-  nomeada no pedido.
+  A cópia NÃO estava protegida por .gitignore — as linhas 86 e 109 do ignore falam
+  de docs_old/ e /docs/archive/, e "git status --porcelain" mostrava "?? scratch/"
+  como não rastreado. Ela entrou nomeada no pedido de 06/12 e saiu do repositório
+  em 23/12/2026, o que devolve aquela URL ao 404 que tinha antes.
 
   Corrigido por medição:
   1. A "Tabela Detalhada de Agentes" estava colapsada — 124 linhas com um campo
@@ -588,7 +588,7 @@ COMO LER ESTE ARQUIVO
       conteúdo dele não saiu do fluxo, saiu o nome. Fragmentos de texto com mais
       de 90 caracteres do original seguem parafraseados nas seções de papel,
       protocolo e regras de ouro — o conteúdo está, a redação não é cópia. Quem
-      precisar da redação de antes lê a cópia em scratch/.
+      precisar da redação de antes lê o registro da sessão de 06/12/2026.
   12. GRAFIA DO PAR DO CSO UNIFICADA (pedido do dono em 06/12/2026): as quatro
       linhas de §3 passaram a papel-primeiro — CSO Builder Transport ·
       CSO Validator Transport · CSO Builder Frota · CSO Validator Frota —, que é
@@ -616,8 +616,8 @@ COMO LER ESTE ARQUIVO
       em fast-forward, sem "--force" e sem etiqueta. O Pages da matriz é
       build_type "legacy" com fonte "master /", então a publicação deste arquivo é
       a esteira: a URL https://caracore.com.br/docs/agentes_cc.txt deixa de
-      responder 404. A cópia do antes fica em scratch/ e continua fora do
-      versionamento. O SHA do commit não se grafa aqui: o resultado do push não
+      responder 404. A cópia do antes ficou em scratch/ e saiu do repo em
+      23/12/2026. O SHA do commit não se grafa aqui: o resultado do push não
       pode ser escrito no commit que ele empurra — fica na linha de 2026-12-06 do
       changelog em docs/ECOSYSTEM_MEMORIA.md, commitada depois da prova.
 
@@ -628,8 +628,8 @@ COMO LER ESTE ARQUIVO
   c) [DECIDIDA E EXECUTADA em 06/12/2026] Versionar este arquivo no git — o dono
      pediu a publicação no mesmo dia. Commit só deste caminho, empurrado em
      fast-forward sem "--force" e sem etiqueta; publicado, o Pages passou a servi-lo
-     em /docs/agentes_cc.txt. A cópia de antes fica em scratch/ e não entrou no
-     commit, como previsto.
+     em /docs/agentes_cc.txt. A cópia de antes ficou em scratch/ só no disco, não
+     entrou no commit, e saiu do repositório em 23/12/2026.
   d) Liberar ou manter congelada a frente do gateway para o canal transporte.
 
   Resumo de Balcão: o catálogo tinha 387 linhas com a tabela desfeita em um campo

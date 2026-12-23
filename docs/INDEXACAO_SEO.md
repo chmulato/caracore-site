@@ -233,8 +233,8 @@ Decisões que valem registro:
   `Offer.url` é o botão que aquela página usa no plano (checkout da CSO, WhatsApp do Hub,
   `canal-feedback.html` do PDV e do Ink). Dado estruturado que diverge do texto visível é
   violação de diretriz.
-- **CSO Courier e Virtual Tracker não entram como oferta.** Estão em desenvolvimento, com alvo
-  08/11/2028 e sem preço definido.
+- **CSO Courier e Virtual Tracker não entram como oferta.** O Courier está no ar desde 23/12/2026
+  (jornada por QR + componente 1.0.2), mas sem preço publicado; o VT integrado segue com alvo 08/11/2028.
 
 ### Páginas secundárias do sitemap
 

@@ -81,9 +81,9 @@ Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 
 | Aplicação Frotas | https://cso.caracore.com.br/ |
 | Loja única | https://courier.caracore.com.br/ · clone `D:\onedrive\dev\caracore-cso-releases` |
 | Frotas | Gestão de frota FRO 24/24 em produção desde 06/10 (`b90d1dc`, Flyway V33). Index `e1e8d63`. 08/11/2026 = freeze do que já estava no ar, sem app offline nem GPS. Oficina `caracore-cso-quarkus` (não editar vitrine lá) |
-| Copy da matriz, wiki e loja | Alinhada no checkout em 06/10 (`ecosistema.html`, `portfolio.html`, `projeto-cso.html`, loja `courier`). Ainda sem commit/push. A aplicação já descreve a frota desta versão |
-| CSO Courier | Garagem **08/11/2028** · oficina `caracore-cso-transportes` (**sem** informação de loja) · **não** é a data do PDV v4 |
-| Discurso | Home da loja = conversão Frotas hoje (CTAs → /cadastro). CSO ≠ GPS. Um produto em 08/11/2028. Loja não substitui a aplicação. Sem depoimento inventado. 08/11/**2026** encerra a manutenção da Free 3.2.12 **e** é o GA da v4.0.0 (decisão escrita do dono em 04/11; `D-GA-1` fechada), condicionado a pacote assinado, T032 no hash novo, Gate E escrito e canal `pdv-v4`. |
+| Copy da matriz, wiki e loja | Alinhada no checkout em 06/10 (`ecosistema.html`, `portfolio.html`, `projeto-cso.html`, loja `courier`). **Publicada na matriz** em `c74d154` e `65c435b` (23/12/2026). A aplicação já descreve a frota desta versão |
+| CSO Courier | **No ar**: jornada do motorista por QR (PWA somente online) + componente do computador `1.0.2` publicado em 23/12/2026, só Windows · oficina `caracore-cso-transportes` · **Virtual Tracker** integrado com alvo **08/11/2028**, que **não** é a data do PDV v4 |
+| Discurso | Home da loja = conversão Frotas hoje (CTAs → /cadastro). CSO ≠ GPS. O CSO Courier está no ar em 2026; o que tem alvo em 08/11/2028 é o Virtual Tracker integrado. Loja não substitui a aplicação. Sem depoimento inventado. 08/11/**2026** encerra a manutenção da Free 3.2.12 **e** é o GA da v4.0.0 (decisão escrita do dono em 04/11; `D-GA-1` fechada), condicionado a pacote assinado, T032 no hash novo, Gate E escrito e canal `pdv-v4`. |
 | Landing app | JSON-LD + cache 5 min + LCP WebP no ar (oficina quarkus) |
 | Wiki alinhamento | wiki.caracore.com.br/projeto-cso.html |
 

@@ -17,7 +17,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "11/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e o lançamento comercial tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 11/12/2026. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e o Virtual Tracker integrado tem alvo conjunto em 08/11/2028, condicionado à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -85,7 +85,7 @@ window.CARACORE_PLANNING = {
         icon: "truck",
         kicker: "Produto 03 · Frotas e Courier",
         status: "Frotas em operação · CSO Courier no ar · pacote do computador 1.0.2",
-        milestone: "30/12/2026 · RC do Courier; alvo comercial 08/11/2028",
+        milestone: "30/12/2026 · RC do Courier; Virtual Tracker integrado com alvo em 08/11/2028",
         priority: "Alta",
         priorityNote: "execução paralela, sem cota de Agent hoje",
         line: "Frotas roda desde 06/10/2026, sem GPS, de 3 a 50 veículos conforme o plano. O CSO Courier tem a jornada do motorista no ar como PWA, somente online, e o pacote do computador na 1.0.2 desde 23/12/2026, com instalador só para Windows. Localizar o veículo pelo celular, integrado ao Virtual Tracker, tem alvo conjunto em 08/11/2028.",
@@ -135,7 +135,7 @@ window.CARACORE_PLANNING = {
         when: "30/12/2026",
         title: "CSO Courier · Release Candidate inicial do componente no computador",
         ship: "Primeiro marco técnico da operação local-first de entregas para equipes locais, preparado sobre o componente do computador do CSO Courier, hoje na 1.0.2 publicada em 23/12/2026.",
-        impact: "O CSO Courier sai do pacote de lançamento e entra no ciclo de RC, antes do lançamento comercial.",
+        impact: "O CSO Courier passa do pacote publicado para o ciclo de RC, sem tirar o instalador 1.0.2 do ar.",
         depends: "O próximo pacote e o número da versão saem na loja quando forem publicados; a RC não substitui o instalador 1.0.2 já disponível.",
       },
       {
@@ -173,9 +173,9 @@ window.CARACORE_PLANNING = {
       {
         tag: "Alvo 2028",
         when: "08/11/2028",
-        title: "CSO Courier · lançamento comercial",
-        ship: "Consolidação comercial do módulo de transporte e da gestão de entregas locais, com a parte do celular do motorista integrada ao Virtual Tracker.",
-        impact: "Fecha a frente de entregas como produto comercial, além da 1.0.2 do computador e da RC.",
+        title: "Virtual Tracker integrado ao CSO Courier",
+        ship: "Entrega o acompanhamento do veículo pelo celular: a jornada do motorista passa a alimentar o Virtual Tracker, integrado à gestão de entregas. O CSO Courier já está no ar com a jornada por QR e o pacote do computador 1.0.2 publicado em 23/12/2026.",
+        impact: "Falta o acompanhamento da viagem pelo celular para fechar a frente de entregas; o que já está publicado não muda.",
         depends: "Alvo condicionado à prova móvel, capacidade e homologação; não é data de pacote publicado.",
       },
     ],
@@ -450,7 +450,7 @@ window.CARACORE_PLANNING = {
       state: "watch",
       tone: "cso",
       shop: "https://courier.caracore.com.br/",
-      hundred: "Meta em 08/11/2028: Frotas disponível e o Virtual Tracker integrado ao CSO Courier homologado — condicionado aos gates INT, sem disponibilidade automática.",
+      hundred: "Frotas em produção desde 06/10/2026 e CSO Courier no ar desde 23/12/2026, com a jornada do motorista por QR e o pacote do computador 1.0.2 (só Windows). Meta em 08/11/2028: o Virtual Tracker integrado ao CSO Courier homologado — condicionado aos gates INT, sem disponibilidade automática.",
       now: "Frotas em produção desde 06/10, sem GPS hoje; o freeze M1 de 08/11/2026 está fechado em 04/12/2026, com a verificação completa em 515 testes e o serviço no ar com a checagem de saúde respondendo. O CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, com instalador só para Windows, e preço e condições ainda não definidos. A integração com o Virtual Tracker está em desenvolvimento: 0 de 21 tarefas de integração, com o total de etapas e a capacidade ainda a fechar na terceira etapa de integração. Sem contratação antecipada.",
       history: [
         { m: "2026-06", p: 30 },

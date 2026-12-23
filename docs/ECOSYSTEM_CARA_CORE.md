@@ -2,9 +2,9 @@
 
 Documento de referência dos repositórios e pastas que compõem o ecossistema da Cara Core Informática (CSO atualizado em 17/10/2026).
 
-**CSO — decisão vigente:** duas aplicações (Frotas Web + CSO Courier);
-Virtual Tracker é capacidade integrada, não terceiro produto. Alvo conjunto
-em **08/11/2028**, condicionado à prova móvel, estimativa e homologação.
+**CSO — decisão vigente:** duas aplicações no ar — Frotas Web desde 06/10 e CSO Courier com o
+componente `1.0.2` de 23/12/2026 e a jornada por QR; Virtual Tracker é capacidade integrada,
+não terceiro produto, com alvo em **08/11/2028**, condicionado à prova móvel, estimativa e homologação.
 São 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21);
 total integrado de sprints a fechar em INT-03, sem somar o epic MON.
 Frotas somente online: autenticação/presença e relay E2EE em memória limitada,
@@ -51,7 +51,7 @@ VISÃO GERAL
   caracore-helianto-releases    Loja do Helianto Condominium                GitHub Pages: helianto.caracore.com.br (CNAME restaurado 10/10/2026)
   caracore-cso-quarkus          Oficina — CSO Gestão de Frotas (Web)        Produção `b90d1dc`, Flyway V33, FRO 24/24 desde 06/10 · freeze M1 até 08/11/2026 · `e193d6d` é commit anterior de COE · janela 08/abr–dez/2027 não reabre
   caracore-cso-transportes      Oficina — componente do computador do CSO Courier   v1.0.2 publicada 23/12/2026, só Windows (sem ZIP nem mídia Linux neste corte) · Quarkus 3.32 + SPA Vue 3 no navegador + SQLite local; integração VT com alvo em 08/11/2028, condicionado aos gates INT
-  caracore-cso-releases         Loja única CSO                             CSO Courier + VT em desenvolvimento; Frotas disponível como complemento. Pages: courier.caracore.com.br (app: cso.caracore.com.br)
+  caracore-cso-releases         Loja única CSO                             CSO Courier no ar (jornada por QR + componente 1.0.2 de 23/12/2026, só Windows) e VT em desenvolvimento; Frotas disponível como complemento. Pages: courier.caracore.com.br (app: cso.caracore.com.br)
   caracore-mkt                  Oficina do Cara Core MKT                    Ferramenta interna. Sala: tools.caracore.com.br/sala/
   caracore-mkt-releases         Loja do Cara Core MKT                       GitHub Pages: mkt.caracore.com.br (CNAME restaurado 10/10/2026); vitrine gratuita; não vendemos
   caracore-tools                Tools / Sala Cara Core                      tools.caracore.com.br/sala/
@@ -95,7 +95,7 @@ Produtos com entrega ativa (matriz + loja online)
   CaraCore PDV Java (web local): caracore-pdv + caracore-pdv-releases. Loja: pdv.caracore.com.br
   CaraCore PDV: caracore-pdv-rust + caracore-rust-pdv-releases (clone local caracore-pdv-rust-releases). Loja: **pdv-rust.caracore.com.br**. Artefatos: github.com/chmulato/caracore-rust-pdv-releases/releases (mesmo repo). Sem delivery matriz.
   Cara Core Hub: caracore-hub + caracore-hub-releases. Loja: hub.caracore.com.br. Banco: SQLite local (WAL). Download vigente: pré-release Windows v2.1.0-rc1.10 (ZIP portátil, unsigned, de 07/11/2026; tag nova na release seguinte). GA instalador 06/04/2027. Central: download.caracore.com.br. Não é Flask. Retomada: caracore-hub/docs/contexto-rapido.md. Manual: wiki.caracore.com.br/hub/
-  CaraCore CSO: caracore-cso-quarkus (Frotas em produção desde 06/10, Flyway V33; FRO 24/24) + caracore-cso-transporte (Desktop + integração Virtual Tracker, alvo conjunto 08/11/2028). Freeze M1: 08/11/2026. Não reabrir FRO. Loja única: D:\onedrive\dev\caracore-cso-releases → courier.caracore.com.br; apresenta Transportes + VT em desenvolvimento, sem contratação antecipada. App disponível: cso.caracore.com.br, sem GPS. Não inferir SHA atual de produção a partir do checkout.
+  CaraCore CSO: caracore-cso-quarkus (Frotas em produção desde 06/10, Flyway V33; FRO 24/24) + caracore-cso-transportes (componente do computador `1.0.2` publicado em 23/12/2026, só Windows + integração Virtual Tracker, alvo 08/11/2028). Freeze M1: 08/11/2026. Não reabrir FRO. Loja única: D:\onedrive\dev\caracore-cso-releases → courier.caracore.com.br; apresenta o Courier no ar + VT integrado como alvo, sem contratação antecipada. App disponível: cso.caracore.com.br, sem GPS. Não inferir SHA atual de produção a partir do checkout.
   Circuito Ferradura: caracore-circuito + caracore-circuito-releases. Loja: circuito.caracore.com.br
   Reino OIDC: caracore-oidc + caracore-oidc-releases. Loja: oidc.caracore.com.br
   Ink Agenda: caracore-ink + caracore-ink-releases. Loja: ink.caracore.com.br · Desktop v2.2.1 (Latest, 04/11/2026) para Windows (setup/ZIP) e Linux (.deb), unsigned, com os perfis Tatuagem, Odontologia e Beleza, equipe com papéis e mensageria WhatsApp/Telegram · próximo: Desktop 2.3.0 em **29/01/2027** (data decidida em 08/11/2026; era 06/04/2027, o dia do GA do Hub) (P1 **Onda 1 apenas** — o P1.4 foi cortado em 06/11/2026 e adiado para a Onda 2; 5 dias/mês até a release, com fev–abr/2027 devolvidos ao núcleo) — **Onda 1 fechada tecnicamente em 08/11/2026** (P1.1, P1.2.1–P1.2.8, P1.3 e G1; gate `mvn -B verify` 745/0 + 8 LGPD e `mvn -Ptestfx verify` 825/0, demo V30), faltando a homologação dos prints H-A04, H-C04, H-C06 e H-A08 em 10–14/11 · 3.0 em PWA pós-Hub, não antes de 2028, substitui o Desktop após importação dos dados (macOS sem instalador nativo)

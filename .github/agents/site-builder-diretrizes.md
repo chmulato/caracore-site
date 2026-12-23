@@ -20,13 +20,13 @@
 | Ink Agenda | Individual gratuito · Equipe 29/01/2027 a R$ 79,90 com suporte remunerado, equipes de até 10 pessoas | Individual grátis e Equipe 29/01/2027 **R$ 79,90/mês por estabelecimento** conferem. **Teto de 10 pessoas: 0 ocorrências** na loja, e a copy publicada diz o contrário em espírito — «um único valor cobre a equipe», «sem cobrança por profissional ou cadeira» |
 | Hub | Final 06/04/2027 · Hub Condomínio gratuito (local no condomínio) · Hub Clássico (PUDO) pago com ML/Shopee/Temu e suporte remunerado | GA 06/04/2027 e PUDO pago conferem. **«Hub Condomínio»: 0 ocorrências** em `caracore-hub-releases/docs/` — o produto condominial publicado chama-se **Helianto Condominium** (vitrine no ar, GA 30/12/2029, roda na VPS do condomínio, multi-tenant PostgreSQL). A loja do Hub também publica um degrau **Free (Starter)**, não só o pago |
 | CSO Frota | já ativo / em produção online | confere (`cso.caracore.com.br` desde 06/10) |
-| CSO Courier | release preliminar / RC em andamento; lançamento oficial 08/11/2028 | data 08/11/2028 confere; **«RC» não medido**: a oficina `caracore-cso-transportes` tem **0** etiquetas (HEAD `90ca4a1`, 05/12/2026). A loja apresenta «em desenvolvimento» com CTA de conversa |
+| CSO Courier | **no ar em 23/12/2026**: componente do computador `1.0.2` publicado (só Windows) + jornada do motorista por QR; RC planejada para 30/12/2026; **Virtual Tracker** integrado com alvo 08/11/2028 | medido em 05/12/2026: a oficina `caracore-cso-transportes` tinha **0** etiquetas (HEAD `90ca4a1`) e a loja apresentava «em desenvolvimento» com CTA de conversa — superado pela matriz e pela vitrine em 23/12/2026 |
 | Utilitários / vitrines educativas | Gaspar, Gasparzinho, portais educativos = porta de entrada, prova técnica e base de feedback | confere com o posicionamento vigente (fora do núcleo de quatro produtos) |
 
 *A coluna «medido» acima é o registro da auditoria de 05/12/2026. O que pode ou não virar copy
 pública é a seção **«Classificação fechada pelo dono»**, e é ela que vale.*
 
-## Classificação fechada pelo dono — 05/12/2026, item por item
+## Classificação fechada pelo dono — 05/12/2026, item por item (o item 5 foi reaberto pelo dono em 23/12/2026)
 
 | # | Assunto | Classificação vigente | O que a copy pública pode dizer |
 |---|---|---|---|
@@ -34,7 +34,7 @@ pública é a seção **«Classificação fechada pelo dono»**, e é ela que va
 | 2 | PDV **v4.2.0** (performance em máquina fraca) | **Direção interna de roadmap** | Nada. Só entra na vitrine quando abrir branch/tag ou publicar a página oficial **depois** da v4.1.0 (24/03/2027) |
 | 3 | Ink Equipe «até 10 pessoas» | **Referência interna de perfil típico** (estúdios, clínicas e salões pequenos/médios) — **não** é teto técnico de licença | Mantém o texto publicado da loja do Ink: «R$ 79,90/mês **por estabelecimento**… um único valor cobre a equipe», sem cobrança por profissional ou cadeira. O número **10** não entra como limite em página nenhuma |
 | 4 | «Hub Condomínio» gratuito | **Não existe como promessa pública** | Vitrine fiel ao publicado hoje: Hub com **Free (Starter)** + **Pro pago** com webhooks/PUDO, GA **06/04/2027** · **Helianto Condominium** com GA **30/12/2029** e infraestrutura local do condomínio. Uma edição gratuita do Hub para portaria de condomínio em 2027 abre **pedido próprio com escopo fechado**, por decisão dele |
-| 5 | CSO Transportes | **Como está publicado na loja** | **«Em desenvolvimento»**, CTA de conversa, alvo **08/11/2028**. **Nenhuma** menção a RC pública enquanto não existir tag/release oficial |
+| 5 | CSO Courier | **No ar** — reaberto pelo dono em 23/12/2026; a classificação de 05/12/2026 dizia «Em desenvolvimento» com CTA de conversa | **CSO Courier** com a jornada do motorista no ar como PWA, somente online, e o componente do computador na **1.0.2** publicada em 23/12/2026 (só Windows). **Virtual Tracker** integrado é capacidade futura, alvo **08/11/2028**, sem preço definido e sem contratação antecipada. **Nenhuma** menção a RC pública enquanto não existir tag/release oficial |
 
 ## Regras de execução
 

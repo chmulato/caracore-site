@@ -129,10 +129,10 @@ Objetivo: Todas as lojas do ecossistema Cara Core devem ter o mesmo "molde" de c
   CARACORE CSO
     Matriz: portfolio.html#caracore-cso
     Oficinas: caracore-cso-quarkus/ · caracore-cso-transportes/
-    Loja:   caracore-cso-releases/docs/ → cso-transp.caracore.com.br
+    Loja:   caracore-cso-releases/docs/ → courier.caracore.com.br
     index  download  tecnologia  canal-feedback  wiki/  .nojekyll
     Aplicação Frotas: https://cso.caracore.com.br/ (não é a vitrine)
-    Observacao: dual Frotas Web (em produção) + Transportes Desktop (08/11/2028). CSO ≠ GPS.
+    Observacao: dual Frotas Web (em produção) + CSO Courier no computador (08/11/2028). CSO ≠ GPS.
 
   CARA CORE MKT
     Matriz: portfolio.html#caracore-mkt

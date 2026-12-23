@@ -125,9 +125,9 @@ Para cada linha: (M) matriz · (L) loja · OK / rever
 
     (M) portfolio.html#caracore-cso
     Aplicação: https://cso.caracore.com.br/
-    Loja: caracore-cso-releases → cso-transp.caracore.com.br
+    Loja: caracore-cso-releases → courier.caracore.com.br
     Oficinas: caracore-cso-quarkus · caracore-cso-transportes
-    Frotas em produção desde 06/10 (FRO 24/24). Transportes: GA 08/11/2028
+    Frotas em produção desde 06/10 (FRO 24/24). CSO Courier: GA 08/11/2028
     Status: OK — CTAs da matriz apontam para a aplicação; a loja não substitui o SaaS
 
 

@@ -23,7 +23,7 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 ```text
               [ PDV 4 ]  [ CaraCore Hub ]  [ CSO Frotas ]  [ Ink Agenda ]
                   ─── Produtos Principais · caixa, encomendas, frota e agenda ───
-     PDV Rust · CSO Transportes · Caracol Lab - Ensino e Aprendizagem  (complementos)
+     PDV Rust · CSO Courier · Caracol Lab - Ensino e Aprendizagem  (complementos)
                     MKT gratuito · Seed piloto público
                     Helianto · Dez/2029  (Garagem — data futura)
 ```
@@ -32,7 +32,7 @@ Referência do **mapa em camadas** na matriz. **Implementado** em [ecosistema.ht
 |--------|------------|----------|
 | Núcleo | `.eco-map-node--nucleo` | PDV 4, CaraCore Hub, CSO Frotas, Ink Agenda |
 | Bunker | `.eco-map-core` | Faixa central: produtos principais |
-| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Transportes, Caracol Lab - Ensino e Aprendizagem |
+| Complementos | `.eco-map-node--satelite` | PDV Rust, CSO Courier, Caracol Lab - Ensino e Aprendizagem |
 | Gratuitos | `.eco-map-node--gratuito` | MKT, Seed |
 | Garagem | `.eco-map-node--garagem` | Helianto (Dez/2029) |
 

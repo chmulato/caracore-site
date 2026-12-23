@@ -9,7 +9,7 @@ Este ficheiro **não** é P&L nem tracker de oficina. Serve para **dizer não** 
 
 **Decisão CSO de 17/10/2026:** Transportes + Virtual Tracker integrado passam
 a ter alvo conjunto em 08/11/2028, não garantia de GA. VT não é terceiro
-produto. O plano mestre da oficina Transportes contém 21 tarefas INT (0/21)
+produto. O plano mestre da oficina do CSO Courier contém 21 tarefas INT (0/21)
 em 6 etapas, além das 10 sprints locais estimadas; INT-03 fecha o total e
 a capacidade após baseline e prova móvel. Sem liberação imediata de código,
 cota extra ou antecipação de todo MON. PWA de gestão offline cancelada.
@@ -48,11 +48,11 @@ mapa e chave privada somente no desktop, sem fila offline.
 | ID | Risco | Quando dói | O que quebra | Decisão (regra) |
 |----|--------|------------|--------------|-----------------|
 | R1 | T032 do PDV v4 não fecha | out–08/nov/2026 | Headline de 08/11/2026. Hub e freeze CSO M1 deslizam. | Outubro = só PDV. Se A–D não caberem, **reavaliar a data pública** — não abrir Hub H nem Ink S1 em novembro para «compensar». Dezembro, se o PDV escorregar, **não** vai para o Ink. |
-| R2 | Duas frentes Agent no mesmo ciclo | Qualquer mês | Cota estoura. O dono seguinte perde o mês. | **Não.** CSO + PDV, Hub + FRO, Frotas + Transportes no mesmo dia = proibido. |
+| R2 | Duas frentes Agent no mesmo ciclo | Qualquer mês | Cota estoura. O dono seguinte perde o mês. | **Não.** CSO + PDV, Hub + FRO, Frotas + Courier no mesmo dia = proibido. |
 | R3 | Hub EXE não fecha a 06/04 | dez/2026–06/04/2027 | GA Windows do núcleo falha e pressiona o calendário seguinte. | Hub **é** o dono desta janela (não uma semana leve). Tab em set–nov sem competir com o PDV. Não abrir Ink S1–S8 nem reabrir o FRO já publicado. A fatia de 5 dias/mês do Desktop 2.3.0 (R14) não abre sprint da PWA. |
 | R4 | Produto fora do núcleo (ou fatia limitada) a ocupar o ciclo | qualquer mês até folga | Helianto/RU/Seed/PDV Rust tomam Agent de Hub/FRO/Transportes, ou a fatia do Ink 2.3.0 cresce além do escrito. | Ink PWA = **Tab**. Sem GA com Agent **não antes de 2028**. Se PDV, CSO, Hub ou Ink precisarem do mês, o produto fora do ciclo e a fatia de 5 dias/mês **cedem** — a entrada do Ink no núcleo não abre dias novos. Sinal de alerta: Ink acima dos 5 dias/mês em qualquer mês da janela do Hub. |
 | R5 | Freeze M1 da Frotas não fecha | até 08/11/2026 | A versão já publicada fica sem a estabilização prevista. | FRO 24/24 está em produção desde 06/10/2026 (`b90d1dc`, Flyway V33). Fechar o Freeze M1 com smoke `-Full`/gates finais até 08/11. Sem jornada, app offline nem GPS; não reabrir o epic FRO na janela de 2027. |
-| R6 | Transportes + VT não cabem no alvo | INT-02/03 e homologação em 2028 | Oferta conjunta de 08/11/2028 e fila de Helianto ficam em risco. | Provar viabilidade móvel e estimar backlog local + integrado antes de confirmar prazo. Se não couber, aprovar corte explícito ou nova data e espelhar na loja; deslizar Helianto se necessário. Não ocultar a ausência de VT nem presumir duas oficinas simultâneas. |
+| R6 | CSO Courier + VT não cabem no alvo | INT-02/03 e homologação em 2028 | Oferta conjunta de 08/11/2028 e fila de Helianto ficam em risco. | Provar viabilidade móvel e estimar backlog local + integrado antes de confirmar prazo. Se não couber, aprovar corte explícito ou nova data e espelhar na loja; deslizar Helianto se necessário. Não ocultar a ausência de VT nem presumir duas oficinas simultâneas. |
 | R7 | Copy pública à frente da loja | Contínuo | Mac/Linux «em breve», PIX no Free, `/releases/latest` cruzado. | Copy de download/perfis **só na loja da linha**. O Ink Desktop 2.x publica Windows e Linux (`.deb`) e **não** tem macOS; a 3.0 é PWA e **não** sai com `.dmg`/`.deb`/Electron/GluonFX. Sem PIX no Free Java. Java ≠ Rust (pasta, launcher, senha). Publicar a camada que mudou. |
 | R8 | Envelope Cursor ≠ P&L | Qualquer corte de instalador | Certificado Windows, Railway, domínio, Pix travam Hub EXE ou PDV v4. | Antes de um GA com instalador: confirmar custo **fora** dos US$ 20. Funding extra não substitui os GAs calendariados. |
 | R9 | Uma cadeira, uma pessoa | Folga / incidente / mês a 80% no dia 12 | O dono seguinte herda o atraso. | Não planear on-demand. Segunda cota só com patrocínio explícito (`planning.html#patrocinio`). |
@@ -87,7 +87,7 @@ Patrocínio acima do envelope (segunda cota, on-demand pontual, mês extra) pode
 | out–08/nov/2026 | PDV v4: T032 + corte | **Histórico datado em 03/12/2026:** o risco de 11/10 («corte recusado, 08/11 sem data nova») foi superado — a release `v4.0.0` saiu em 06/11/2026 em `caracore-pdv4-releases` (ZIP portátil Windows x64 de 176.613.179 B, SHA-256 `9557e0b1…d81eac`, `SHA256SUMS.txt` com duas assinaturas Ed25519) e foi lançada em 08/11/2026, com T032 17/17, Gate E escrito e a matriz 11 itens conferida (M11, desempenho, não medida). **O risco de entrega passa a ser a linha 4.1.0:** PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, meta 24/03/2027, cada um ativado pela credencial do próprio provedor — nunca anunciados como disponíveis antes de pacote publicado. O canal `pdv-v4/latest.json` segue `404` com `no_release` (medido 03/12/2026), ou seja não é contado entre o que o corte cumpriu. |
 | dez/2026–06/04/2027 | Hub: SQLite + EXE + SHA na loja — e, na fatia de 5 dias/mês, o Ink Desktop 2.3.0 (R14), que sai em **29/01/2027** e devolve fev–abr ao núcleo | GA 06/04 falha e pressiona a sequência dos marcos do núcleo. O 2.3.0 é a primeira coisa a cair: o Hub não desliza por causa da fatia do Ink. |
 | 08/04–dez/2027 | Sem dono de Agent; FRO 24/24 já publicado | Não reabrir o epic FRO; não abrir Helianto, Ink Agent nem PIX Split Agent. |
-| jan–nov/2028 | CSO Transportes + Virtual Tracker integrado, alvo 08/11/2028 sujeito aos gates INT | Aprovar recorte ou nova data; espelhar na loja e deslizar Helianto se necessário. |
+| jan–nov/2028 | CSO Courier + Virtual Tracker integrado, alvo 08/11/2028 sujeito aos gates INT | Aprovar recorte ou nova data; espelhar na loja e deslizar Helianto se necessário. |
 | 2029 | Helianto GA 30/12/2029 | Sem segundo produto pesado neste ano. |
 
 ---

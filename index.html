@@ -65,7 +65,7 @@
         "https://cso.caracore.com.br/",
         "https://hub.caracore.com.br/",
         "https://ink.caracore.com.br/",
-        "https://cso-transp.caracore.com.br/",
+        "https://courier.caracore.com.br/",
         "https://pdv-rust.caracore.com.br/",
         "https://helianto.caracore.com.br/",
         "https://seed.caracore.com.br/",
@@ -367,12 +367,12 @@
 
         <article class="p2-card p2-card--cso">
           <header class="p2-card-head">
-            <span class="p2-chip">Frotas em operação · Transportes 1.0.1</span>
+            <span class="p2-chip">Frotas em operação · CSO Courier 1.0.2</span>
             <div class="p2-card-top">
               <span class="p2-card-icon" aria-hidden="true"><i class="bi bi-truck"></i></span>
               <h4 class="p2-card-name">CaraCore CSO</h4>
             </div>
-            <p class="p2-card-sub">Auditoria operacional e governança de frota, com a rotina de entregas no computador da empresa.</p>
+            <p class="p2-card-sub">Auditoria operacional e governança de frota, com o CSO Courier para a rotina de entregas.</p>
           </header>
 
           <div class="p2-block">
@@ -394,7 +394,7 @@
             <ul class="p2-checklist">
               <li>Placa única por veículo, sem duplicidade</li>
               <li>Histórico de km, abastecimento e manutenção</li>
-              <li>Entregas, clientes, equipe, preços e avisos no Transportes</li>
+              <li>Entregas, clientes, equipe, preços e avisos no CSO Courier</li>
               <li>Lastro operacional para a apuração de CBS/IBS</li>
               <li>Não substitui emissor fiscal nem ERP</li>
             </ul>
@@ -619,27 +619,28 @@
       <details class="p2-details" id="p2-tec-cso">
         <summary>
           <span class="p2-details-title">CaraCore CSO</span>
-          <span class="p2-details-meta">Frotas em produção · Transportes 1.0.1 publicado</span>
+          <span class="p2-details-meta">Frotas em produção · CSO Courier 1.0.2 publicado</span>
         </summary>
         <div class="p2-details-body">
           <dl class="p2-spec">
             <dt>Nome</dt>
-            <dd>CSO identifica a linha de operações (logística e transporte), com duas aplicações: a <strong>Frotas</strong>, no navegador, e o <strong>Transportes</strong>, no computador da empresa. A Frotas é camada de auditoria operacional e governança de ativos: <strong>não emite nota fiscal</strong> e não substitui ERP nem contabilidade.</dd>
+            <dd>CSO identifica a linha de operações (logística e transporte), com duas aplicações: a <strong>Frotas</strong>, no navegador — que também serve o <strong>CSO Courier</strong>, o PWA do motorista no celular — e a <strong>gestão de transportes</strong> no computador da empresa. A Frotas é camada de auditoria operacional e governança de ativos: <strong>não emite nota fiscal</strong> e não substitui ERP nem contabilidade.</dd>
             <dt>Publicado</dt>
-            <dd><strong>Frotas</strong> em produção desde 06/10/2026: placa única por veículo, quilometragem, km/L, combustível, manutenção, pneus, documentos, exame toxicológico, infrações e custo por km. O histórico por veículo dá lastro operacional à apuração de CBS/IBS. Sem GPS nesta versão. <strong>Transportes</strong> com versão 1.0.1 publicada em 20/12/2026 (subiu da 1.0.0 de 06/12/2026), com instaladores para Windows e Linux e pacote ZIP: organiza entregas, clientes, equipe, preços e avisos do dia a dia no computador da empresa. Preço e condições ainda não estão definidos.</dd>
+            <dd><strong>Frotas</strong> em produção desde 06/10/2026: placa única por veículo, quilometragem, km/L, combustível, manutenção, pneus, documentos, exame toxicológico, infrações e custo por km. O histórico por veículo dá lastro operacional à apuração de CBS/IBS. Sem GPS nesta versão. No <strong>CSO Courier</strong>, a jornada do motorista está no ar como PWA instalável, somente online, com entrada e saída por código QR e hodômetro. O componente do computador está na versão <strong>1.0.2</strong>, publicada em 23/12/2026, com instalador só para Windows (<code>.exe</code> e <code>.msi</code>) e ambiente de execução embutido: organiza entregas, clientes, equipe, preços e avisos do dia a dia. Quem opera Linux fica na 1.0.1, a última mídia daquele sistema, e não recebe aviso da 1.0.2. Preço e condições ainda não estão definidos.</dd>
             <dt>Estabilização</dt>
-            <dd>Freeze M1 em 08/11/2026 — consolida o que já está publicado, sem jornada, aplicativo offline ou GPS.</dd>
+            <dd>Freeze M1 em 08/11/2026 — consolidou o que já estava publicado, sem aplicativo offline nem GPS; a jornada do CSO Courier no celular veio depois e é somente online.</dd>
             <dt>Roadmap</dt>
-            <dd><strong>Virtual Tracker</strong>, a localização pelo celular do motorista dentro do Transportes, com alvo em 08/11/2028, sujeito a prova móvel, capacidade e homologação. É capacidade integrada, não um terceiro produto: a data não libera entrega automática e acompanhar o veículo exige conexão dos dois lados.</dd>
+            <dd><strong>Virtual Tracker</strong>, a localização pelo celular do motorista dentro do CSO Courier, com alvo em 08/11/2028, sujeito a prova móvel, capacidade e homologação. É capacidade integrada, não um terceiro produto: a data não libera entrega automática e acompanhar o veículo exige conexão dos dois lados.</dd>
             <dt>Stack</dt>
-            <dd>Frotas: Java 21 · Quarkus · PostgreSQL na nuvem Cara Core. Transportes: Java 25 · Quarkus · Vue 3 no navegador · SQLite local.</dd>
+            <dd>Frotas: Java 21 · Quarkus · PostgreSQL na nuvem Cara Core. Courier: Java 25 · Quarkus · Vue 3 no navegador · SQLite local.</dd>
             <dt>Requisitos</dt>
-            <dd>Frotas no navegador, sem instalação. Gestão web somente online; a PWA de gestão offline foi cancelada. Transportes no computador da empresa, em Windows ou Linux: há instalador (Windows <code>.exe</code>/<code>.msi</code>, Linux <code>.deb</code>/<code>.rpm</code>) e um pacote ZIP portátil.</dd>
+            <dd>Frotas no navegador, sem instalação. Gestão web somente online; a PWA de gestão offline foi cancelada, e o CSO Courier é PWA somente online. O componente do computador está na 1.0.2 e sai só para Windows (<code>.exe</code> e <code>.msi</code>), com o ambiente de execução embutido; este corte não publica pacote ZIP nem mídia Linux ou macOS.</dd>
           </dl>
           <p class="p2-details-links">
             <a href="https://cso.caracore.com.br/">Aplicação Frotas</a>
-            <a href="https://cso-transp.caracore.com.br/">Loja CSO · Frotas e Transportes</a>
-            <a href="https://cso-transp.caracore.com.br/tecnologia.html">Especificações técnicas</a>
+            <a href="https://cso.caracore.com.br/jornada/">CSO Courier no celular</a>
+            <a href="https://courier.caracore.com.br/">Loja CSO · Frotas e Courier</a>
+            <a href="https://courier.caracore.com.br/tecnologia.html">Especificações técnicas</a>
             <a href="https://download.caracore.com.br/download.html#cso-transportes">Central de Downloads</a>
             <a href="portfolio.html#caracore-cso">Portfólio</a>
           </p>

@@ -129,7 +129,7 @@ VALIDAÇÃO POR PRODUTO (resumo)
 ### 2.10 RU / CSO (garagem)
 
   Matriz          OK   portfolio + ecosistema (Garagem)
-  Datas           OK   RU 18/06/2027 · CSO Transportes 08/11/2028
+  Datas           OK   RU 18/06/2027 · CSO Courier 08/11/2028
   CSO             OK   aplicação https://cso.caracore.com.br/
 
 

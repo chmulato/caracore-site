@@ -42,7 +42,7 @@ test('planned relay and cadence preserve desktop-only trajectory ownership', () 
 
 test('planning alignment does not claim implementation progress', () => {
   assert.equal(cso.history.at(-1).p, 40);
-  assert.equal(cso.shop, 'https://cso-transp.caracore.com.br/');
+  assert.equal(cso.shop, 'https://courier.caracore.com.br/');
   assert.match(cso.now, /sem GPS hoje/);
 });
 
@@ -62,5 +62,5 @@ test('freeze M1 carries the closed L3 with its measured evidence and no wider cl
     assert.doesNotMatch(text, /sem registro de fechamento|gate ainda pendente/);
     assert.doesNotMatch(text, /GPS integrado|aplicativo offline disponível|Momento 2 lançado/);
   }
-  assert.match(flag.text, /Sem jornada, app offline nem GPS\./);
+  assert.match(flag.text, /A jornada do CSO Courier está no ar, somente online; sem app offline nem GPS\./);
 });

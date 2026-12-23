@@ -25,7 +25,7 @@
     'hub.caracore.com.br',
     'ink.caracore.com.br',
     'cso.caracore.com.br',
-    'cso-transp.caracore.com.br',
+    'courier.caracore.com.br',
     'retro.caracore.com.br',
     'oidc.caracore.com.br',
     'circuito.caracore.com.br',

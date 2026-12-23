@@ -81,7 +81,7 @@ Referências vivas: [ECOSYSTEM_CARA_CORE.md](ECOSYSTEM_CARA_CORE.md) · [ECOSYST
 | Mkt / Sala | `#caracore-mkt` | mkt.* (Sala: tools/sala) | Ferramenta interna · vitrine gratuita |
 | RU Soberano | `#caracore-ru` | ru.* | Garagem → 18/06/2027 |
 | Helianto | `#caracore-helianto` | helianto.* | Oficina · GA 30/12/2029 · vitrine no ar |
-| CSO | `#caracore-cso` | cso. + cso-transp. | Frotas em produção · Transp. 08/11/2028 |
+| CSO | `#caracore-cso` | cso. + courier. | Frotas em produção · Transp. 08/11/2028 |
 
 Wiki: [wiki.caracore.com.br](https://wiki.caracore.com.br/) (repo `caracore-wiki`)  
 Retrô: [retro.caracore.com.br](https://retro.caracore.com.br/) — **149 artigos** confirmados; editorial B2B art. 115
@@ -114,7 +114,7 @@ Retrô: [retro.caracore.com.br](https://retro.caracore.com.br/) — **149 artigo
 ### 5.3 Garagem
 
 - RU: alinhar datas portfólio ↔ loja ↔ oficina
-- CSO: aplicação em cso.caracore.com.br; alinhar datas Frotas/Transportes portfólio ↔ oficina
+- CSO: aplicação em cso.caracore.com.br; alinhar datas Frotas/Courier portfólio ↔ oficina
 - Ecossistema: subgraph Garagem coerente com portfólio
 
 ### 5.4 Lojas (*-releases)

@@ -167,7 +167,7 @@ não altera o RSS. Nenhum destes comandos publica conteúdo ou dispara redes soc
 | PDV `pdv.caracore.com.br` | `docs/sitemap.xml` | 24 | 32 stubs de wiki/release antiga |
 | Hub `hub.caracore.com.br` | `docs/sitemap.xml` | 5 | 2 espelhos de wiki |
 | Ink `ink.caracore.com.br` | `docs/sitemap.xml` | 15 | 2 espelhos de wiki |
-| CSO `cso-transp.caracore.com.br` | `docs/sitemap.xml` | 5 | 4 redirecionamentos (`download`, `feedback/`, espelhos de wiki) |
+| CSO `courier.caracore.com.br` | `docs/sitemap.xml` | 5 | 4 redirecionamentos (`download`, `feedback/`, espelhos de wiki) |
 
 Total: **114 URLs**. Os `robots.txt` da wiki, da central e das quatro lojas são novos e só
 declaram `Allow: /` mais a linha `Sitemap:`; o da matriz continua bloqueando `secure/`,
@@ -233,7 +233,7 @@ Decisões que valem registro:
   `Offer.url` é o botão que aquela página usa no plano (checkout da CSO, WhatsApp do Hub,
   `canal-feedback.html` do PDV e do Ink). Dado estruturado que diverge do texto visível é
   violação de diretriz.
-- **Transportes e Virtual Tracker não entram como oferta.** Estão em desenvolvimento, com alvo
+- **CSO Courier e Virtual Tracker não entram como oferta.** Estão em desenvolvimento, com alvo
   08/11/2028 e sem preço definido.
 
 ### Páginas secundárias do sitemap
@@ -281,7 +281,7 @@ repositórios. O teste legado `cdn-assets.test.cjs` não substitui esse gate de 
 O Rich Results Test só valida por URL pública, então a prova final vem depois do deploy:
 
 1. <https://search.google.com/test/rich-results> com `https://pdv.caracore.com.br/`,
-   `https://hub.caracore.com.br/download.html` e `https://cso-transp.caracore.com.br/` — os três
+   `https://hub.caracore.com.br/download.html` e `https://courier.caracore.com.br/` — os três
    devem acusar `SoftwareApplication` válido, sem campo obrigatório faltando.
 2. Search Console → Inspeção de URL → **Testar URL ativa** → seção **Dados estruturados**: é o
    que o Google extraiu da página ao vivo, útil quando a dúvida é qual entidade ele escolheu.
@@ -326,7 +326,7 @@ algum dia o envio falhar com "não foi possível buscar", confira antes no naveg
 | PDV | `https://pdv.caracore.com.br/sitemap.xml` | 24 |
 | Hub | `https://hub.caracore.com.br/sitemap.xml` | 5 |
 | Ink | `https://ink.caracore.com.br/sitemap.xml` | 15 |
-| CSO | `https://cso-transp.caracore.com.br/sitemap.xml` | 5 |
+| CSO | `https://courier.caracore.com.br/sitemap.xml` | 5 |
 
 Não é preciso reenviar a cada deploy: o Google relê o mesmo endereço e usa o `lastmod` de cada
 URL para decidir o que buscar de novo.

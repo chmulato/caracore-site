@@ -27,7 +27,7 @@ em `assets/js/analytics.js` da raiz de cada site. Checksum de referência:
 | PDV | `pdv.caracore.com.br` | 56 de 56 |
 | Hub | `hub.caracore.com.br` | 7 de 7 |
 | Ink | `ink.caracore.com.br` | 17 de 17 |
-| CSO | `cso-transp.caracore.com.br` | 9 de 9 |
+| CSO | `courier.caracore.com.br` | 9 de 9 |
 
 Todas as páginas carregam `<script defer src="/assets/js/analytics.js"></script>` antes de
 `</body>` (na matriz, com caminho relativo `assets/js/analytics.js`).

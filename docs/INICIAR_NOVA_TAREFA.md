@@ -79,10 +79,10 @@ Guia de **produtividade** para retomar trabalho dias ou semanas depois. Leia em 
 ### CSO (`caracore-cso-quarkus` + `caracore-cso-transportes`)
 
 | Aplicação Frotas | https://cso.caracore.com.br/ |
-| Loja única | https://cso-transp.caracore.com.br/ · clone `D:\onedrive\dev\caracore-cso-releases` |
-| Frotas | Gestão de frota FRO 24/24 em produção desde 06/10 (`b90d1dc`, Flyway V33). Index `e1e8d63`. 08/11/2026 = freeze do que já está no ar, sem jornada, app offline nem GPS. Oficina `caracore-cso-quarkus` (não editar vitrine lá) |
-| Copy da matriz, wiki e loja | Alinhada no checkout em 06/10 (`ecosistema.html`, `portfolio.html`, `projeto-cso.html`, loja `cso-transp`). Ainda sem commit/push. A aplicação já descreve a frota desta versão |
-| Transportes | Garagem **08/11/2028** · oficina `caracore-cso-transportes` (**sem** informação de loja) · **não** é a data do PDV v4 |
+| Loja única | https://courier.caracore.com.br/ · clone `D:\onedrive\dev\caracore-cso-releases` |
+| Frotas | Gestão de frota FRO 24/24 em produção desde 06/10 (`b90d1dc`, Flyway V33). Index `e1e8d63`. 08/11/2026 = freeze do que já estava no ar, sem app offline nem GPS. Oficina `caracore-cso-quarkus` (não editar vitrine lá) |
+| Copy da matriz, wiki e loja | Alinhada no checkout em 06/10 (`ecosistema.html`, `portfolio.html`, `projeto-cso.html`, loja `courier`). Ainda sem commit/push. A aplicação já descreve a frota desta versão |
+| CSO Courier | Garagem **08/11/2028** · oficina `caracore-cso-transportes` (**sem** informação de loja) · **não** é a data do PDV v4 |
 | Discurso | Home da loja = conversão Frotas hoje (CTAs → /cadastro). CSO ≠ GPS. Um produto em 08/11/2028. Loja não substitui a aplicação. Sem depoimento inventado. 08/11/**2026** encerra a manutenção da Free 3.2.12 **e** é o GA da v4.0.0 (decisão escrita do dono em 04/11; `D-GA-1` fechada), condicionado a pacote assinado, T032 no hash novo, Gate E escrito e canal `pdv-v4`. |
 | Landing app | JSON-LD + cache 5 min + LCP WebP no ar (oficina quarkus) |
 | Wiki alinhamento | wiki.caracore.com.br/projeto-cso.html |
@@ -193,7 +193,7 @@ O subdomínio da loja é https://ru.caracore.com.br/. O lançamento de 18/06/202
 | Portfólio nos links | **www.caracore.com.br** (não wiki) |
 | Eco Mundo wiki | `docs/ecosistema.html` |
 | Hub PDV | `projeto-pdv.html` · `projeto-pdv-rust.html` · manuais Java em `docs/pdv/` |
-| CSO | `projeto-cso.html` (Frotas + Transportes; ≠ GPS) |
+| CSO | `projeto-cso.html` (Frotas + Courier; ≠ GPS) |
 | Hub | `projeto-hub.html` · manual de uso em `docs/hub/` (encomendas; GA 06/04/2027) |
 
 Redirect legado: `docs/portfolio.html` → matriz.

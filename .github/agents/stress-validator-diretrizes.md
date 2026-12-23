@@ -69,7 +69,7 @@ Provar afirmação pública contra o artefato baixável, na ordem: release → a
 - «0 CVE» sem o feed atualizado, ou «homologado» sem aceite formal da build.
 
 **B2. Alinhamento à Opção A (vitrine unificada + canais isolados).**
-`caracore-cso-releases` é a **vitrine comercial unificada** da família CSO: Frotas e Transportes lado a lado, na mesma loja, com a aplicação de cada linha em host próprio. O **isolamento é no gateway**: cada produto tem seu canal `api.caracore.com.br/releases/<canal>/latest.json`, e a loja não resolve canal de outro produto. Não criar segunda loja para a mesma família.
+`caracore-cso-releases` é a **vitrine comercial unificada** da família CSO: Frotas e Courier lado a lado, na mesma loja, com a aplicação de cada linha em host próprio. O **isolamento é no gateway**: cada produto tem seu canal `api.caracore.com.br/releases/<canal>/latest.json`, e a loja não resolve canal de outro produto. Não criar segunda loja para a mesma família.
 
 **B3. Higiene de arquivo (medida, não declarada).**
 UTF-8 **sem BOM**, LF puro (**`CR = 0`**, conferido com `tr -cd '\r' | wc -c` — `grep -c $'\r'` conta linhas, não bytes), **`0`** ocorrências de `U+FFFD`, `git diff --check` limpo e `git status --short` **0 linhas** nas oficinas vizinhas.

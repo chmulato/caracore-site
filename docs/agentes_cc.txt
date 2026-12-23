@@ -75,7 +75,7 @@ COMO LER ESTE ARQUIVO
          ┌───────────────────────────────────────────────────────┐
          │                 VALIDATOR (Validador)                 │
          │  - Auditoria tecnica em modo ESTRITAMENTE READ-ONLY   │
-         │  - Proibido: editar arquivos, acessar E:\CC_KEYS,     │
+         │  - Proibido: editar arquivos, acessar as chaves,      │
          │    tocar em deploy (Railway) ou emuladores            │
          └───────────────────────────┬───────────────────────────┘
                                      │
@@ -89,7 +89,7 @@ COMO LER ESTE ARQUIVO
   Cada Builder atua exclusivamente no seu repositório/produto de origem. As
   validações e homologações são executadas em modo estritamente somente leitura
   pelo respectivo Validator. É vedado a qualquer agente o acesso a chaves
-  privadas (E:\CC_KEYS), a ambientes de produção/deploy ou a repositórios de
+  privadas no cofre local, a ambientes de produção/deploy ou a repositórios de
   outros domínios sem ordem explícita do dono.
 
 
@@ -203,7 +203,7 @@ COMO LER ESTE ARQUIVO
   mesmo agente e fecham num único veredito.
   | Agente            | Papel     | Escopo                        | Responsabilidade |
   |-------------------|-----------|-------------------------------|------------------|
-  | Stress Validator  | Validator | todas as frentes              | Executor dos DOIS portões da mesma diretriz (.github/agents/stress-validator-diretrizes.md). PORTÃO A — Orçamento cognitivo e ponto de retomada (:22-59): READ-ONLY, veredito LIBERADO/BLOQUEADO, balcão de até 3 frases, trava mais de 5-6 frentes simultâneas, dispersão fora dos produtos prioritários e trabalho crítico em cansaço. PORTÃO B — Conformidade de lojas e releases, Zero Furo (:60-82): promessas falsas, jargão para leigo, ZIP vendido como instalador, divergência gateway × releases × chave Ed25519, ausência de README/CHANGELOG/LICENSE limpos e toque não autorizado em E:\CC_KEYS, Railway ou oficinas vizinhas. Também é o backup de memória cognitiva do Christian nas frentes sem Validator próprio e sinaliza o ruído de entregar ZIP de bastidor ao cliente final em vez de instalador profissional. |
+  | Stress Validator  | Validator | todas as frentes              | Executor dos DOIS portões da mesma diretriz (.github/agents/stress-validator-diretrizes.md). PORTÃO A — Orçamento cognitivo e ponto de retomada (:22-59): READ-ONLY, veredito LIBERADO/BLOQUEADO, balcão de até 3 frases, trava mais de 5-6 frentes simultâneas, dispersão fora dos produtos prioritários e trabalho crítico em cansaço. PORTÃO B — Conformidade de lojas e releases, Zero Furo (:60-82): promessas falsas, jargão para leigo, ZIP vendido como instalador, divergência gateway × releases × chave Ed25519, ausência de README/CHANGELOG/LICENSE limpos e toque não autorizado em cofre local, Railway ou oficinas vizinhas. Também é o backup de memória cognitiva do Christian nas frentes sem Validator próprio e sinaliza o ruído de entregar ZIP de bastidor ao cliente final em vez de instalador profissional. |
 
   Nota de aposentação: «Furo Validator» deixa de existir como agente. A linha
   que o nomeava era a ÚNICA ocorrência do nome em todo o workspace (1, medida
@@ -278,24 +278,24 @@ COMO LER ESTE ARQUIVO
   As duas frases medem coisas diferentes e passam a coexistir assim:
     - 4 PRODUTOS na linha de frente: PDV · CSO · Hub · Ink Agenda
       (CSO contado uma vez, como em AGENTS.md, decisão de 09/11/2026)
-    - 5 FRENTES de produto no Portão A: PDV · CSO Frotas · CSO Transportes ·
+    - 5 FRENTES de produto no Portão A: PDV · CSO Frotas · CSO Courier ·
       Ink Agenda · Hub (CSO dividido nas duas aplicações)
   O teto que manda na sessão continua sendo o de FRENTES: máximo 5 a 6.
 
   | Produto | Oficina | Loja / releases | Canal | URL | Chave |
   |---|---|---|---|---|---|
-  | CaraCore PDV | caracore-pdv / caracore-pdv4 | chmulato/caracore-pdv-releases · caracore-pdv4-releases | pdv · pdv-v4 | pdv.caracore.com.br | E:\CC_KEYS\pdv |
-  | CSO Frotas | caracore-cso-quarkus | caracore-cso-releases (vitrine unificada) | cso | cso.caracore.com.br | E:\CC_KEYS\cso |
-  | CSO Transportes | caracore-cso-transportes | chmulato/caracore-transporte-releases | transporte | cso-transp.caracore.com.br | E:\CC_KEYS\transporte |
-  | Ink Agenda | caracore-ink | chmulato/caracore-ink-releases | ink | ink.caracore.com.br | E:\CC_KEYS\ink |
-  | CaraCore Hub | caracore-hub | chmulato/caracore-hub-releases | hub | hub.caracore.com.br | E:\CC_KEYS\hub |
+  | CaraCore PDV | caracore-pdv / caracore-pdv4 | chmulato/caracore-pdv-releases · caracore-pdv4-releases | pdv · pdv-v4 | pdv.caracore.com.br | cofre local (pdv) |
+  | CSO Frotas | caracore-cso-quarkus | caracore-cso-releases (vitrine unificada) | cso | cso.caracore.com.br | cofre local (cso) |
+  | CSO Courier | caracore-cso-transporte | chmulato/caracore-transporte-releases | transporte | courier.caracore.com.br | cofre local (transporte) |
+  | Ink Agenda | caracore-ink | chmulato/caracore-ink-releases | ink | ink.caracore.com.br | cofre local (ink) |
+  | CaraCore Hub | caracore-hub | chmulato/caracore-hub-releases | hub | hub.caracore.com.br | cofre local (hub) |
 
   Ecossistema e utilitários gratuitos (fora do núcleo, sem prioridade de fila):
   | Produto | Oficina | Releases | Canal | Chave |
   |---|---|---|---|---|
-  | Gaspar (mascote desktop) | caracore-mascote | chmulato/caracore-mascote-releases | gaspar | E:\CC_KEYS\gaspar |
-  | Gasparzinho | caracore-gasparzinho | chmulato/caracore-gasparzinho-releases | gasparzinho | E:\CC_KEYS\gasparzinho |
-  | CaraCore Eco | caracore-eco | chmulato/caracore-eco-releases | eco | E:\CC_KEYS\eco |
+  | Gaspar (mascote desktop) | caracore-mascote | chmulato/caracore-mascote-releases | gaspar | cofre local (gaspar) |
+  | Gasparzinho | caracore-gasparzinho | chmulato/caracore-gasparzinho-releases | gasparzinho | cofre local (gasparzinho) |
+  | CaraCore Eco | caracore-eco | chmulato/caracore-eco-releases | eco | cofre local (eco) |
 
   Decisão registrada — VITRINE UNIFICADA CSO (Opção A):
   * Vitrine comercial unificada: caracore-cso-releases apresenta lado a lado
@@ -316,7 +316,7 @@ COMO LER ESTE ARQUIVO
   Vitrine Unificada: caracore-cso-releases (Loja / Apresentacao CSO)
   - Apresenta catalogo conjunto, downloads e orientacoes comerciais
      ├── Produto: CSO Gestao de Frotas      --> cso.caracore.com.br
-     └── Produto: CSO Gestao de Transportes --> cso-transp.caracore.com.br
+     └── Produto: CSO Courier               --> courier.caracore.com.br
 
 [ LADO TECNICO / BASTIDORES (Release Builder / Release Validator) ]
 ===========================================================================
@@ -337,7 +337,7 @@ COMO LER ESTE ARQUIVO
 +-------------------------------------------------------------------------+
   1. [ OFICINA DO BUILDER ]        Código local compilado e empacotado.
   2. [ GERACAO DE HASHES ]         SHA256SUMS.txt canonicamente verificado.
-  3. [ ASSINATURA OFFLINE ]        Ed25519 com chave local protegida (E:\CC_KEYS).
+  3. [ ASSINATURA OFFLINE ]        Ed25519 com chave local protegida em cofre local.
                                    Nunca exposta a builders, validadores ou pipelines.
   4. [ REPOSITORIO DE RELEASES ]   Publicação no *-releases com artefatos, hash e .sig.
   5. [ GATEWAY API ]               api.caracore.com.br serve metadados por canal.
@@ -350,13 +350,13 @@ COMO LER ESTE ARQUIVO
     hub        200 · version 2.1.0-rc1.10
     ink        200 · version 2.2.1
     cso        404 · no_release
-  Nenhuma chave foi lida nem testada: E:\CC_KEYS não foi acessado nesta passada.
+  Nenhuma chave foi lida nem testada: o cofre local não foi acessado nesta passada.
 
 
 §6 — PROTOCOLO PADRÃO DE ORDEM DE SERVIÇO
 
   Toda ordem enviada a um agente especifica explicitamente o repositório/oficina
-  autorizado. São vetados: acesso a chaves privadas em E:\CC_KEYS, execução de
+  autorizado. São vetados: acesso a chaves privadas no cofre local, execução de
   deploy não supervisionada (Railway), toque em emulador e modificação em
   oficina vizinha. Toda entrega termina em Resumo de Balcão de até 3 frases.
 
@@ -395,7 +395,7 @@ COMO LER ESTE ARQUIVO
                                      │ - 0 jargoes tecnicos p/ leigo?  │
                                      │ - Gateway/Hash/Ed25519 integro? │
                                      │ - Instalador x ZIP de bastidor? │
-                                     │ - E:\CC_KEYS & Railway intactos?│
+                                     │ - as chaves & Railway intactos? │
                                      └────────────────┬────────────────┘
                                                Reprovado │ Aprovado
                                         ┌────────────────┴──────┐
@@ -454,7 +454,7 @@ COMO LER ESTE ARQUIVO
   FRENTES CONGELADAS PELO DONO (06/12/2026): camada sazonal de Natal · CaraCore
   Eco · Gaspar e Gasparzinho · Retrô e blog pessoal · gateway/API do CSO ·
   vitrines educacionais (OIDC, Circuito, ETE).
-  FRENTES ATIVAS: 6 — PDV · CSO Frotas · CSO Transportes · Ink Agenda · Hub ·
+  FRENTES ATIVAS: 6 — PDV · CSO Frotas · CSO Courier · Ink Agenda · Hub ·
   copy de ecossistema da matriz. No teto da Regra < 6: ordem nova só fecha,
   congela ou substitui uma das seis.
 

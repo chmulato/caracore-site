@@ -39,7 +39,7 @@ PRODUTOS EM FOCO
 
 Garagem (portfólio + loja no ar):
  10  RU Soberano                       ru.caracore.com.br         lanç. 18/06/2027 · R$ 29,90
- 11  CaraCore CSO                      cso.caracore.com.br        aplicação · Courier no ar · VT 08/11/2028
+ 11  CaraCore CSO                      cso.caracore.com.br        aplicação · Courier no ar · Amarelinha no celular
 
 Vitrines restauradas em 10/10/2026 (CNAME → chmulato.github.io):
   - Cara Core MKT — mkt.caracore.com.br · Sala tools.caracore.com.br/sala/ · oficina caracore-mkt · gratuito, não vendemos
@@ -129,7 +129,7 @@ VALIDAÇÃO POR PRODUTO (resumo)
 ### 2.10 RU / CSO (garagem)
 
   Matriz          OK   portfolio + ecosistema (Garagem)
-  Datas           OK   RU 18/06/2027 · VT integrado ao CSO Courier 08/11/2028
+  Datas           OK   RU 18/06/2027 · Amarelinha integrada ao Courier sem data travada
   CSO             OK   aplicação https://cso.caracore.com.br/
 
 

@@ -2,7 +2,7 @@
 
 **Vigência:** 09/09/2026 → 31/12/2029  
 **Assinatura:** Cursor Pro **US$ 20/mês** · teto operacional **80%** · **sem on-demand**  
-**Porquê:** o roadmap público só cabe se a **empresa** tiver um dono por ciclo. **Principais (09/11/2026):** PDV · CSO · Hub · Ink Agenda. **Fora do núcleo** (PDV Rust piloto, Helianto, RU, etc.): não mandam na fila; em conflito, cedem — e o Ink, agora principal, continua limitado à fatia escrita abaixo, não a um ciclo. O calendário do CSO de 07/set/2026 reservava sozinho US$ 540 até 08/11/2028; não pode coexistir com os outros GAs do núcleo.
+**Porquê:** o roadmap público só cabe se a **empresa** tiver um dono por ciclo. **Principais (09/11/2026):** PDV · CSO · Hub · Ink Agenda. **Fora do núcleo** (PDV Rust piloto, Helianto, RU, etc.): não mandam na fila; em conflito, cedem — e o Ink, agora principal, continua limitado à fatia escrita abaixo, não a um ciclo. O calendário do CSO de 07/set/2026 reservava sozinho US$ 540 até novembro de 2028; não pode coexistir com os outros GAs do núcleo.
 
 Este ficheiro é o **canónico de capacidade da empresa**. Trackers de escopo continuam nas oficinas. Datas públicas continuam em `AGENTS.md`, `ecosistema.html#roadmap` e o skyline mensal em `planning.html`. Envelope visível a patrocinadores: **`planning.html#patrocinio`** (US$ 20 × 40 meses = **US$ 800**, set/2026 → dez/2029).
 
@@ -33,7 +33,7 @@ Sexta: ler Spending, gravar % se o ciclo for de oficina com tracker, cortar o Co
 | PDV Free `v3.2.12-free` | Encerramento da última versão 3.2.x em **08/11/2026** | Manutenção restrita até a data; sem novas features |
 | PDV Java v4 | **GA em 08/11/2026** (decisão escrita do dono em 04/11/2026), condicionado a pacote assinado, T032 no hash novo, Gate E escrito e canal `pdv-v4` | Agent out/2026 em diante, conforme os gates |
 | Hub instalador Windows | **06/04/2027** | Agent **dez/2026–06/04/2027**. Web 2.1 já existe; o EXE é o trabalho. |
-| Virtual Tracker integrado ao CSO Courier | **08/11/2028 — alvo conjunto** | O Courier já está no ar (jornada por QR + `1.0.2` de 23/12/2026); a janela jan–nov/2028 é do VT, cuja capacidade e total de sprints dependem de INT-03 |
+| Amarelinha integrada à gestão de entregas do CSO Courier | **sem data travada** | O Courier já está no ar (jornada por QR + `1.0.2` de 23/12/2026); a janela jan–nov/2028 é da fila, e a capacidade e o total de sprints dependem de INT-03 |
 
 08/11/2026 **é o GA da PDV v4.0.0** por decisão escrita do dono em 04/11/2026 e, no mesmo dia, encerra a manutenção de transição da última Free 3.2.x (`v3.2.12-free`). A publicação continua condicionada a pacote assinado com as duas chaves, T032 17/17 no hash novo, Gate E escrito e canal `pdv-v4` (fila #64–#69); se um gate não fechar, a data desliza e não se anuncia como cumprida. O freeze M1 do CSO nessa data permanece: congela o que já está no ar, inclusive a gestão de frota publicada em 06/10. Sem jornada, app offline nem GPS.
 
@@ -54,9 +54,9 @@ Sexta: ler Spending, gravar % se o ciclo for de oficina com tracker, cortar o Co
 | 09/11 → 04/12/2026 | **PDV v4 pós-GA + copy CSO M1** | Estabilização da v4 publicada e migração dos clientes; Freeze M1 (L) | MON-0; V34; Ink S1; Ink além dos 5 dias/mês do 2.3.0 |
 | dez/2026 → 06/04/2027 | **Hub** | SQLite + EXE + SHA na loja · **GA 06/04** | Ink S1–S8; reabrir FRO; PIX Split Agent; Ink além dos 5 dias/mês do 2.3.0 |
 | 08/04 → dez/2027 | — | FRO 24/24 já publicado em 06/10 | Não reabrir o epic; Ink Agent (cota a decidir); Helianto; PIX Split Agent; PWA frota |
-| jan–nov/2028 | **Virtual Tracker integrado ao CSO Courier** | Alvo **08/11/2028**, condicionado à prova móvel, capacidade e homologação; o Courier está no ar desde 23/12/2026 | PWA frota/offline móvel; Helianto Agent; Ink Agent; todo MON sem recorte aprovado |
-| dez/2028 | buffer | Loja/wiki do Virtual Tracker integrado | Não abrir Helianto nem Ink Agent |
-| 2029 | **Helianto** | SaaS condomínio **GA 30/12/2029** | RU Agent; Momento 2 / PWA frota; VT |
+| jan–nov/2028 | **Amarelinha integrada à gestão de entregas do CSO Courier** | Janela de fila, **sem data travada**, condicionada à prova móvel, capacidade e homologação; o Courier está no ar desde 23/12/2026 | PWA frota/offline móvel; Helianto Agent; Ink Agent; todo MON sem recorte aprovado |
+| dez/2028 | buffer | Loja/wiki da integração pelo celular | Não abrir Helianto nem Ink Agent |
+| 2029 | **Helianto** | SaaS condomínio **GA 30/12/2029** | RU Agent; Momento 2 / PWA frota; integração pelo celular |
 
 Tab no Hub (SQLite, scripts) pode andar em set–nov sem Agent, sem competir com o PDV. Ink PWA: Tab + mãos; Agent só com folga do núcleo (não antes de 2028). A exceção de 05/11/2026 é **outra coisa**: 5 dias/mês para o **Desktop 2.3.0**, dentro da janela do Hub, sem tocar em S1–S8.
 
@@ -69,24 +69,24 @@ Tab no Hub (SQLite, scripts) pode andar em set–nov sem Agent, sem competir com
 | CSO FRO 24/24 | Janela planejada 08/04–dez/2027 | **Publicado em 06/10/2026** (decisão explícita). Não reabrir o epic |
 | Ink PWA Agent | dez/2026–jun/2027 | **Tab**; GA com Agent **não antes de 2028**. Exceção de 05/11/2026: **5 dias/mês** para o Desktop **2.3.0** até ele sair (data revista para 29/01/2027 em 08/11/2026, com fev–abr/2027 devolvidos ao núcleo), sem antecipar S1–S8 |
 | CSO Momento 2 | 2027 | Epic completo sem antecipação automática; reaproveitar somente itens necessários à integração, conforme INT-03. PWA de gestão offline cancelada em 15/10/2026 |
-| Virtual Tracker | Fora do envelope de Transportes em 2028 | Decisão de 17/10/2026: capacidade integrada, não terceiro produto; alvo conjunto **08/11/2028**, condicionado aos gates INT |
+| Amarelinha no celular | Fora do envelope de Transportes na janela de 2028 | Decisão de 17/10/2026, alinhada em 23/12/2026: capacidade integrada, não terceiro produto; **sem data travada**, condicionada aos gates INT |
 | PIX Split PDV | 2027 código | Papel até o Hub no ar; Agent **só com folga do FRO** |
 | Helianto SaaS | 30/12/2027 código | **30/12/2029**; Agent **2029**; cede se o CSO precisar |
 
 ### CSO integrado — decisão de planejamento de 17/10/2026
 
-Esta decisão substitui a exclusão anterior do VT em 2028, mas não libera
+Esta decisão substitui a exclusão anterior da integração pelo celular, mas não libera
 implementação imediata, cota extra ou execução simultânea das duas oficinas.
 PDV, Hub, teto de 80% e um produto pesado por ciclo permanecem.
 
-Fonte operacional: [plano mestre de Transportes, seção 7](../../caracore-cso-transportes/docs/plano_organizado_execucao_cso.md#7-plano-integrado-transportes--virtual-tracker).
+Fonte operacional: [plano mestre de Transportes, seção 7](../../caracore-cso-transportes/docs/plano_organizado_execucao_cso.md).
 São **10 sprints locais estimadas**, mais **21 tarefas integradas (0/21)** em
 **6 etapas**, não seis sprints. INT-01/02 levantam o baseline e provam o celular;
 INT-03 fecha estimativa total, responsáveis, ciclos e folga antes de confirmar
 a viabilidade da data. MON permanece 0/53; não somar seus itens ao INT como
 trabalho independente, nem antecipar todo o epic.
 
-Frotas continua somente online. No VT planejado, autentica e encaminha
+Frotas continua somente online. Na integração planejada, autentica e encaminha
 envelopes cifrados ponta a ponta, sem ler nem persistir posições, rotas,
 trânsito ou envelopes, inclusive em logs/cache/filas. Chave privada,
 mapa e histórico ficam somente no desktop. Relay apenas em memória
@@ -118,7 +118,7 @@ Se um ciclo bater 80% cedo: **desliza o dono seguinte**, não comprime dois GAs 
 | Hub Windows | `caracore-hub/docs/contexto-rapido.md` | Agent **dez/2026–06/04/2027** |
 | CSO Frotas | `caracore-cso-quarkus/docs/plano-calendario-cota-2026.md` | FRO 24/24 publicado em 06/10; freeze M1 em 08/11/2026 |
 | Ink PWA | `caracore-ink/docs/PLANO_PWA.md` · 2.3.0 em `docs/ROADMAP_P1.md` | 5 dias/mês até o 2.3.0 sair (**Desktop 2.3.0** em 29/01/2027 desde 08/11/2026); PWA com Agent **não antes de 2028** |
-| CSO Courier | oficina `caracore-cso-transportes` | `1.0.2` publicada em 23/12/2026 (só Windows) · a cota de **2028** é do Virtual Tracker integrado |
+| CSO Courier | oficina `caracore-cso-transportes` | `1.0.2` publicada em 23/12/2026 (só Windows) · a cota de **2028** é da integração da Amarelinha, sem data travada |
 | Helianto | oficina `caracore-helianto` · vitrine `helianto.caracore.com.br` | **2029** (GA 30/12/2029) |
 
 ## Funding / Patrocínio (página pública)

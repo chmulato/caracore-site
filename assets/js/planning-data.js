@@ -30,7 +30,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "23/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e a integração do registro do celular à gestão de entregas não tem data travada, condicionada à prova móvel, capacidade e homologação. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -53,7 +53,7 @@ window.CARACORE_PLANNING = {
         title: "CSO · freeze M1: bateria fechada em 04/12/2026",
         lead: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 fechou a bateria em 04/12/2026: a verificação completa passou com 515 testes em 97 classes, o mesmo placar do servidor de integração, e o serviço está no ar com a checagem de saúde respondendo, medidos na mesma data.",
         detail: "CSO Courier: pacote do computador 1.0.2 publicado em 23/12/2026, só Windows · jornada no ar como PWA com a Amarelinha por QR · próximo passo: Release Candidate inicial em 30/12/2026",
-        tip: "Frotas sem GPS hoje. Integração futura exige prova móvel, capacidade e homologação; histórico somente no desktop.",
+        tip: "Frotas sem GPS hoje. A integração pelo celular tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais; histórico somente no desktop.",
         text: "Frotas em produção desde 06/10. O freeze M1 de 08/11/2026 é marco de estabilização da versão já publicada, sem produto novo. A bateria fecha em 04/12/2026 com as duas pernas medidas: a verificação completa com saída 0 e 515 testes em 97 classes, o mesmo placar do servidor de integração, e o serviço no ar com a publicação de 03/12 concluída e a checagem de saúde respondendo, além da página inicial, do login e do cadastro respondendo em 04/12. Nada de recurso novo na janela: nenhuma migração de banco nova, esquema na versão 34 e o monitoramento reservado da versão 35 em diante. Ressalva medida: a suíte roda numa base de teste em memória, não no banco de produção, então o portão não aplica migrações no banco real. A jornada do CSO Courier está no ar, somente online; sem app offline nem GPS.",
       },
       {
@@ -101,7 +101,7 @@ window.CARACORE_PLANNING = {
         milestone: "30/12/2026 · Release Candidate inicial do componente do computador, sobre o instalador 1.0.2 já publicado",
         priority: "Alta",
         priorityNote: "execução paralela, sem cota de Agent hoje",
-        line: "Frotas roda desde 06/10/2026, sem GPS, de 3 a 50 veículos conforme o plano. O CSO Courier tem a jornada do motorista no ar como PWA, somente online, e o pacote do computador na 1.0.2 desde 23/12/2026, com instalador só para Windows. O registro no celular é a Amarelinha, feita para o Brasil e sem GPS contínuo: em /jornada/, cada célula do tabuleiro é uma posse confirmada — a bipagem do veículo, o turno, o hodômetro — e o traço entre duas células é o trecho sem sinal, onde nada é medido nem fica em fila até a parada seguinte.",
+        line: "Frotas roda desde 06/10/2026, sem GPS, de 3 a 50 veículos conforme o plano. O CSO Courier tem a jornada do motorista no ar como PWA, somente online, e o pacote do computador na 1.0.2 desde 23/12/2026, com instalador só para Windows. O registro no celular é a Amarelinha, feita para o Brasil e sem GPS contínuo: em /jornada/, cada célula do tabuleiro é uma posse confirmada — a bipagem do veículo, o turno, o hodômetro — e o traço entre duas células é o trecho sem sinal, onde nada é medido nem fica em fila até a parada seguinte — vale para rua sem cobertura, estrada e área de serra. A ligação desse registro à gestão de entregas tem meta planejada em 08/11/2027, que é meta de planejamento, não pacote publicado.",
       },
       ink: {
         display: "CaraCore Ink Agenda",
@@ -135,7 +135,7 @@ window.CARACORE_PLANNING = {
       ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
-      cso: "Publicado e medido: freeze M1 fechado em 04/12/2026, jornada no ar com a Amarelinha por QR e pacote 1.0.2 desde 23/12/2026; em atenção porque o preço do Courier está por definir e o acompanhamento da viagem pelo celular ainda não tem pacote.",
+      cso: "Publicado e medido: freeze M1 fechado em 04/12/2026, jornada no ar com a Amarelinha por QR e pacote 1.0.2 desde 23/12/2026; em atenção porque o preço do Courier está por definir e o acompanhamento da viagem pelo celular ainda não tem pacote, com meta planejada em 08/11/2027.",
       seed: "Candidata 0.1.5 sem homologação independente.",
       eco: "v1.0.6 publicada em 09/12/2026; o canal de atualização está publicado e ativo servindo esta versão, e o aviso dentro do app depende do envelope assinado.",
       gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
@@ -184,12 +184,12 @@ window.CARACORE_PLANNING = {
         depends: "Planejada para depois do GA de 06/04/2027. A linha 2.2.0 ainda não tem pacote publicado, e a data é previsão pública.",
       },
       {
-        tag: "Sem data travada",
-        when: "Depois dos gates INT",
+        tag: "Meta planejada",
+        when: "08/11/2027",
         title: "Amarelinha integrada à gestão de entregas do CSO Courier",
-        ship: "Entrega o acompanhamento do veículo pelo celular pela Amarelinha: a jornada do motorista, registrada por etapas na parada com sinal e sem GPS contínuo, passa a alimentar a gestão de entregas. O CSO Courier já está no ar com a jornada por QR e o pacote do computador 1.0.2 publicado em 23/12/2026.",
-        impact: "Falta o acompanhamento da viagem pelo celular para fechar a frente de entregas; o que já está publicado não muda.",
-        depends: "Alvo condicionado à prova móvel, capacidade e homologação; não é data de pacote publicado.",
+        ship: "A Amarelinha é o registro da viagem no celular que não precisa de sinal o tempo todo. O percurso vira um tabuleiro de amarelinha: 1 → [2, 3] → 4 → [5, 6] → 7 → [8, 9] → Céu, onde cada célula é uma posse confirmada (a bipagem do veículo, o turno, o hodômetro) e o traço entre duas células é o trecho sem sinal. Passar por um ponto cego — rua ou estrada sem cobertura, área de serra, comum nas estradas e bairros do Brasil e também em região montanhosa na Europa — não trava a operação e não exige GPS contínuo: nada é medido nem fica em fila no trecho sem sinal, e a confirmação sai na próxima parada onde há cobertura. Nesta meta entra a ligação desse registro à baixa e à gestão de entregas no computador. Já está no ar hoje: o pacote do computador 1.0.2, publicado em 23/12/2026, e a jornada do motorista em /jornada/, instalável como PWA e somente online.",
+        impact: "Fechada a meta, o despacho vê no computador a posse que o celular confirmou na parada com sinal, sem rastreamento contínuo do veículo; o que já está publicado não muda.",
+        depends: "Meta planejada, não é pacote já publicado: condicionada à conclusão do protocolo T2-M2 (o acordo entre o servidor do CSO e o componente do computador, hoje em espera), à migração V22 reservada no componente, às etapas de integração INT com o total a fechar no INT-03, e à prova móvel em aparelhos reais. A fila do calendário de cota ainda aponta jan–nov/2028, então a meta só se sustenta com um ciclo de Agent em 2027.",
       },
     ],
 
@@ -205,8 +205,8 @@ window.CARACORE_PLANNING = {
         kind: "Capacidade",
         title: "O CSO executa sem cota de Agent",
         lead: "É produto núcleo, está em 48% depois do corte de 23/12/2026 e o freeze M1 foi fechado em 04/12/2026 com medição das duas pernas. O que resta é de fila: a execução segue paralela, sem dono de ciclo.",
-        effect: "A integração da Amarelinha à gestão de entregas depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
-        mitigation: "Dar um ciclo ao CSO em 2027 antes de comprometer qualquer prazo público.",
+        effect: "A integração da Amarelinha à gestão de entregas tem meta planejada em 08/11/2027 e depende de capacidade que hoje não está alocada; o atraso do CSO não tem para onde escorrer.",
+        mitigation: "Dar um ciclo ao CSO em 2027 — é o que sustenta a meta planejada de 08/11/2027, que segue escrita como planejada e não como pacote publicado.",
       },
       {
         kind: "Dependência externa",
@@ -233,7 +233,7 @@ window.CARACORE_PLANNING = {
         kind: "Cronograma",
         title: "Datas que dependem de capacidade não medida",
         lead: "A integração da Amarelinha ao CSO Courier depende do INT-03, que ainda não fechou o total de sprints.",
-        effect: "Sem a capacidade fechada, a frente do celular segue sem data travada.",
+        effect: "Sem a capacidade fechada, a meta planejada de 08/11/2027 do celular perde sustentação: continua meta, não é pacote publicado.",
         mitigation: "Fechar INT-03 antes de comprometer prazo público.",
       },
       {
@@ -248,11 +248,11 @@ window.CARACORE_PLANNING = {
     governance: [
       {
         term: "Como o percentual é calculado",
-        text: "Cada produto vai de 0 a 100% do compromisso público declarado para dezembro de 2029. É uma estimativa interna revista na primeira leitura de cada mês: sobe quando existe entrega verificável e não sobe por lançamento que ainda não saiu. O percentual do ano segue a mesma lógica editorial e não é a soma automática dos produtos. Não mede qualidade de código nem homologação técnica. A régua é uma só para os oito produtos e conta apenas o que está verificado no ar: pacote publicado com a mídia conferida, serviço em produção com a checagem de saúde respondendo, ou bateria de testes fechada com placar medido no corte. Data planejada, pré-release sem aceite e trabalho em curso valem zero — assim corte entregue não se soma com meta de 2029 na mesma barra. Exemplo medido em 23/12/2026: o CSO sai de 40% para 48% porque a jornada do Courier está no ar como PWA e o pacote do computador 1.0.2 foi publicado, e não porque a integração prevista para 2028 tenha avançado. Fonte das verificações: o AGENTS.md desta matriz, o docs/CALENDARIO_COTA_CURSOR.md e o AGENTS.md da loja de cada produto.",
+        text: "Cada produto vai de 0 a 100% do compromisso público declarado para dezembro de 2029. É uma estimativa interna revista na primeira leitura de cada mês: sobe quando existe entrega verificável e não sobe por lançamento que ainda não saiu. O percentual do ano segue a mesma lógica editorial e não é a soma automática dos produtos. Não mede qualidade de código nem homologação técnica. A régua é uma só para os oito produtos e conta apenas o que está verificado no ar: pacote publicado com a mídia conferida, serviço em produção com a checagem de saúde respondendo, ou bateria de testes fechada com placar medido no corte. Data planejada, pré-release sem aceite e trabalho em curso valem zero — assim corte entregue não se soma com meta de 2029 na mesma barra. Exemplo medido em 23/12/2026: o CSO sai de 40% para 48% porque a jornada do Courier está no ar como PWA e o pacote do computador 1.0.2 foi publicado, e não porque a integração pelo celular planejada para 08/11/2027 tenha avançado. Fonte das verificações: o AGENTS.md desta matriz, o docs/CALENDARIO_COTA_CURSOR.md e o AGENTS.md da loja de cada produto.",
       },
       {
         term: "Como os marcos são definidos",
-        text: "Marco é uma data pública com três coisas presas a ela: entrega nomeada, impacto esperado e dependências. Nenhuma data desta página é garantia de lançamento: 06/04/2027 é a data do Hub; a integração do registro do celular do CSO Courier não tem data travada e depende dos gates INT.",
+        text: "Marco é uma data pública com três coisas presas a ela: entrega nomeada, impacto esperado e dependências. Nenhuma data desta página é garantia de lançamento: 06/04/2027 é a data do Hub; 08/11/2027 é a meta planejada para o registro do celular do CSO Courier chegar à gestão de entregas, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — não é pacote publicado.",
       },
       {
         term: "O que significa GA",
@@ -289,7 +289,7 @@ window.CARACORE_PLANNING = {
     sessionsPerWeek: 2,
     onDemand: false,
     verdict:
-      "Envelope de US$ 20/mês até dezembro de 2029, com um produto pesado por ciclo e sem on-demand. A viabilidade da integração da Amarelinha à gestão de entregas depende da prova móvel e da estimativa INT-03; não é prazo garantido.",
+      "Envelope de US$ 20/mês até dezembro de 2029, com um produto pesado por ciclo e sem on-demand. A integração da Amarelinha à gestão de entregas tem meta planejada em 08/11/2027 e depende do protocolo T2-M2, da migração V22, da estimativa INT-03, da prova móvel em aparelhos reais e de um ciclo de Agent em 2027; não é prazo garantido.",
     paidNote:
       "A cota não acumula. Mês ocioso ainda é cobrado. Mês cheio não empresta crédito ao seguinte. Tab e autocomplete não entram nesta conta; o que queima o envelope é Agent (Flyway, auth, extract, HTTP).",
     covers: [
@@ -297,7 +297,7 @@ window.CARACORE_PLANNING = {
       { when: "06/04/2027", item: "Hub instalador Windows", spend: "Agent dez/2026–06/04/2027" },
       { when: "29/01/2027", item: "Ink Desktop 2.3.0 (atualização do produto atual)", spend: "5 dias/mês nov/2026–jan/2027; fev–abr voltam ao núcleo; cede ao Hub e ao PDV" },
       { when: "08/04–dez/2027", item: "Sem dono de Agent", spend: "FRO 24/24 já publicado em 06/10" },
-      { when: "Sem data travada", item: "Amarelinha integrada à gestão de entregas do CSO Courier", spend: "janela jan–nov/2028 na fila; capacidade a validar em INT-03" },
+      { when: "Meta 08/11/2027", item: "Amarelinha integrada à gestão de entregas do CSO Courier", spend: "planejada, a validar em INT-03; a fila do calendário de cota ainda aponta jan–nov/2028" },
       { when: "30/12/2029", item: "Helianto Condominium (GA)", spend: "Agent 2029" },
     ],
     queue: [
@@ -336,14 +336,14 @@ window.CARACORE_PLANNING = {
       label: "2027",
       subtitle: "Hub",
       pct: 14,
-      note: "Hub: pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026; aceite de QA pendente. A frente pesada da cota passa do PDV para o Hub em 04/12/2026, com as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12) caindo neste mês. Ink Desktop 2.3.0 planejado para 29/01/2027; a fatia de 5 dias/mês devolve fev–abr ao núcleo. GA do instalador do Hub em 06/04. A janela 08/04–dez não reabre o FRO. Ink PWA = Tab, não antes de 2028.",
+      note: "Hub: pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026; aceite de QA pendente. A frente pesada da cota passa do PDV para o Hub em 04/12/2026, com as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12) caindo neste mês. Ink Desktop 2.3.0 planejado para 29/01/2027; a fatia de 5 dias/mês devolve fev–abr ao núcleo. GA do instalador do Hub em 06/04. A janela 08/04–dez não reabre o FRO, e é nela que a meta planejada de 08/11/2027 da Amarelinha se apoia: sem ciclo de Agent em 2027, a data não se sustenta. Ink PWA = Tab, não antes de 2028.",
     },
     {
       id: "y2028",
       label: "2028",
-      subtitle: "Amarelinha integrada à gestão de entregas do CSO Courier",
+      subtitle: "Amarelinha · janela de cota e homologação",
       pct: 6,
-      note: "Sem data travada, não GA garantido. Duas aplicações, a posse pelo celular como capacidade integrada. 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); INT-03 fecha o total após baseline e prova móvel. Frotas somente relay E2EE sem ler ou persistir trajetos/envelopes; chave privada, mapa e histórico somente no desktop. Conexão obrigatória, sem fila offline. Perfil a medir: presença 120 s quando necessária e posição 60 s em viagem, não instantânea.",
+      note: "Meta planejada 08/11/2027, não GA garantido; a fila do calendário de cota declara a janela jan–nov/2028. Duas aplicações, a posse pelo celular como capacidade integrada. 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); INT-03 fecha o total após baseline e prova móvel. Frotas somente relay E2EE sem ler ou persistir trajetos/envelopes; chave privada, mapa e histórico somente no desktop. Conexão obrigatória, sem fila offline. Perfil a medir: presença 120 s quando necessária e posição 60 s em viagem, não instantânea.",
     },
     {
       id: "y2029",
@@ -463,8 +463,8 @@ window.CARACORE_PLANNING = {
       state: "watch",
       tone: "cso",
       shop: "https://courier.caracore.com.br/",
-      hundred: "Frotas em produção e CSO Courier no ar, com a jornada do motorista por QR na Amarelinha e o pacote do computador 1.0.2 (só Windows). 30/12/2026 · Release Candidate inicial do componente do computador, sobre o instalador 1.0.2 já publicado. Falta o acompanhamento da viagem pelo celular integrado à gestão de entregas: ainda sem pacote homologado, sujeito aos gates INT, sem data travada e sem disponibilidade automática.",
-      now: "Frotas em produção desde 06/10, sem GPS hoje; o freeze M1 de 08/11/2026 está fechado em 04/12/2026, com a verificação completa em 515 testes e o serviço no ar com a checagem de saúde respondendo — relida em 23/12/2026, com as três verificações em UP. O CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, com instalador só para Windows, e preço e condições ainda não definidos. No celular, a posse do veículo entra pela Amarelinha: bipagem, turno e hodômetro registrados em /jornada/, no ar como PWA somente online, sem app offline nem GPS, e o traço entre duas células não é medido nem fica em fila. O acompanhamento da viagem pelo celular, integrado à gestão de entregas, está em desenvolvimento: 0 de 21 tarefas de integração, com o total de etapas e a capacidade ainda a fechar na terceira etapa de integração. Sem contratação antecipada.",
+      hundred: "Frotas em produção e CSO Courier no ar, com a jornada do motorista por QR na Amarelinha e o pacote do computador 1.0.2 (só Windows). 30/12/2026 · Release Candidate inicial do componente do computador, sobre o instalador 1.0.2 já publicado. Falta o acompanhamento da viagem pelo celular integrado à gestão de entregas: ainda sem pacote homologado, sujeito aos gates INT, com meta planejada em 08/11/2027 e sem disponibilidade automática.",
+      now: "Frotas em produção desde 06/10, sem GPS hoje; o freeze M1 de 08/11/2026 está fechado em 04/12/2026, com a verificação completa em 515 testes e o serviço no ar com a checagem de saúde respondendo — relida em 23/12/2026, com as três verificações em UP. O CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, com instalador só para Windows, e preço e condições ainda não definidos. No celular, a posse do veículo entra pela Amarelinha: bipagem, turno e hodômetro registrados em /jornada/, no ar como PWA somente online, sem app offline nem GPS, e o traço entre duas células não é medido nem fica em fila. O acompanhamento da viagem pelo celular, integrado à gestão de entregas, está em desenvolvimento, com meta planejada em 08/11/2027: 0 de 21 tarefas de integração, com o total de etapas e a capacidade ainda a fechar na terceira etapa de integração. Sem contratação antecipada.",
       history: [
         { m: "2026-06", p: 30 },
         { m: "2026-07", p: 34 },

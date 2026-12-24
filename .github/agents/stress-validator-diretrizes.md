@@ -40,7 +40,7 @@ De 6 para 7 frentes entram **6** canais novos — foi assim que o rastreio quebr
 | 1 | **CaraCore PDV** | núcleo de caixa, `v4.0.0` no ar, `v4.1.0` com data escrita |
 | 2 | **CSO Gestão de Frotas** | em produção, receita recorrente, freeze M1 fechado |
 | 3 | **CSO Courier** (componente do computador) | pacote `v1.0.2` publicado em 23/12/2026, só Windows (Linux fica na `1.0.1`); jornada do motorista por QR no ar |
-| 4 | **Ink Agenda** | `v2.2.1` no ar, Equipe `v2.3.0` em 29/01/2027 |
+| 4 | **Ink Agenda** | `v2.3.0` no ar desde 24/12/2026, `v2.2.1` como versão anterior |
 | 5 | **CaraCore Hub** | pré-release `rc1.10`, GA Windows 06/04/2027 |
 
 As demais frentes (Eco, Gaspar, Gasparzinho, Retrô, blog pessoal, vitrines educacionais, camada sazonal, gateway/API) **cedem** em conflito de cota ou de data.

@@ -21,7 +21,7 @@
  * 12, o pacote do computador 1.0.2 publicado vale 16; a Release Candidate de 30/12/2026 (10) e
  * o acompanhamento da viagem pelo celular ainda sem pacote homologado (42) valem zero hoje.
  * Os outros sete não se mexem nesta régua: PDV Java 84 e Hub 70 estão travados em pré-release
- * sem aceite, Ink 75 espera a homologação de release, PDV Rust 38 e Seed 100 têm como
+ * sem aceite, Ink 75 espera a homologação visual das telas da 2.3.0, PDV Rust 38 e Seed 100 têm como
  * compromisso o próprio piloto no ar, Eco 24 e Gaspar 70 têm pacote publicado sem o envelope que
  * alimenta o aviso de versão nova.
  */
@@ -30,7 +30,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "23/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.2.1 desde 04/11/2026, com a Onda 1 do 2.3.0 fechada tecnicamente em 08/11/2026 e entrega planejada para 29/01/2027; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink até o 2.3.0 sair cobrem só a atualização 2.3.0 do Desktop, não a PWA, e não tiram dias do Hub nem do PDV. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -41,10 +41,10 @@ window.CARACORE_PLANNING = {
     owner: { period: "dez/2026–06/04/2027", who: "Hub · GA do instalador Windows" },
     ownerNext: { period: "08/04–dez/2027", who: "Sem dono · FRO já publicado" },
     next: {
-      when: "29/01/2027",
-      what: "Ink Desktop 2.3.0",
-      gate: "Onda 1 fechada em 08/11/2026",
-      action: "Publicar na loja do Ink depois do ensaio de release; a cota passa do PDV para o Hub em 04/12/2026",
+      when: "24/12/2026",
+      what: "Ink Desktop 2.3.0 publicado · homologação visual em aberto",
+      gate: "Publicada em 24/12/2026; R-C03, R-C04 e a perna Linux do CI na fila",
+      action: "Homologar as telas novas da 2.3.0 e fechar a fila da release; a cota segue com o Hub até 06/04/2027",
     },
     flags: [
       {
@@ -107,11 +107,11 @@ window.CARACORE_PLANNING = {
         display: "CaraCore Ink Agenda",
         icon: "calendar2-check",
         kicker: "Produto 04 · Agenda",
-        status: "Desktop v2.2.1 em operação",
-        milestone: "29/01/2027 · Desktop 2.3.0 (Onda 1)",
+        status: "Desktop v2.3.0 em operação desde 24/12/2026",
+        milestone: "24/12/2026 · Desktop 2.3.0 publicada (Onda 1)",
         priority: "Média",
-        priorityNote: "5 dias/mês até o 2.3.0, sem tirar dias do Hub nem do PDV",
-        line: "O Desktop v2.2.1 está publicado desde 04/11/2026 para Windows e Linux. A 2.3.0 tem data planejada para 29/01/2027 e conteúdo ainda não publicado; a PWA não sai antes de 2028.",
+        priorityNote: "fatia de 5 dias/mês encerrada com a 2.3.0 publicada; os dias voltam ao núcleo",
+        line: "O Desktop 2.3.0 está publicado desde 24/12/2026 para Windows e Linux, com agendamento por profissional e dossiê .inkbak com senha; a 2.2.1 fica como versão anterior; falta a homologação visual das telas novas; a PWA não sai antes de 2028.",
       },
     },
 
@@ -132,7 +132,7 @@ window.CARACORE_PLANNING = {
 
     /** Uma linha por projeto: por que ele está naquela cor do semáforo. */
     semaforo: {
-      ink: "Desktop 2.2.1 publicado em 04/11/2026; PWA só depois de 2028.",
+      ink: "Desktop 2.3.0 publicada em 24/12/2026; homologação visual das telas novas pendente; PWA só depois de 2028.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
       hub: "Pré-release rc1.10 sem aceite de QA.",
       cso: "Publicado e medido: freeze M1 fechado em 04/12/2026, jornada no ar com a Amarelinha por QR e pacote 1.0.2 desde 23/12/2026; em atenção porque o preço do Courier está por definir e o acompanhamento da viagem pelo celular ainda não tem pacote, com meta planejada em 08/11/2027.",
@@ -152,12 +152,12 @@ window.CARACORE_PLANNING = {
         depends: "O próximo pacote e o número da versão saem na loja quando forem publicados; a RC não substitui o instalador 1.0.2 já disponível.",
       },
       {
-        tag: "Próximo marco",
-        when: "29/01/2027",
+        tag: "Marco publicado",
+        when: "24/12/2026",
         title: "Ink Agenda · Desktop 2.3.0",
-        ship: "Onda 1 da P1 na linha 2.x: profissional em cada agendamento e presença separando atendido, falta e cancelado, com a edição Equipe a R$ 79,90/mês por estabelecimento.",
-        impact: "O Ink recebe a atualização planejada sem tirar dias do Hub nem do PDV.",
-        depends: "Onda 1 fechada tecnicamente em 08/11/2026; faltam os prints e a homologação de release. A PWA segue fora, não antes de 2028.",
+        ship: "Onda 1 da P1 na linha 2.x, publicada em 24/12/2026: profissional em cada agendamento e presença separando atendido, falta e cancelado, com a edição Equipe a R$ 79,90/mês por estabelecimento.",
+        impact: "A atualização saiu antes do GA do Hub, dentro da fatia de 5 dias/mês, sem tirar dias do PDV.",
+        depends: "Publicada em 24/12/2026; falta a homologação visual das telas novas, os achados R-C03/R-C04 e a perna Linux do CI. A PWA segue fora, não antes de 2028.",
       },
       {
         tag: "Meta 2027",
@@ -295,7 +295,7 @@ window.CARACORE_PLANNING = {
     covers: [
       { when: "08/11/2026", item: "PDV v4.0.0 lançada; manutenção da 3.2.12 encerrada", spend: "Agent out–nov/2026" },
       { when: "06/04/2027", item: "Hub instalador Windows", spend: "Agent dez/2026–06/04/2027" },
-      { when: "29/01/2027", item: "Ink Desktop 2.3.0 (atualização do produto atual)", spend: "5 dias/mês nov/2026–jan/2027; fev–abr voltam ao núcleo; cede ao Hub e ao PDV" },
+      { when: "24/12/2026", item: "Ink Desktop 2.3.0 publicada (atualização do produto atual)", spend: "5 dias/mês nov/2026–jan/2027; fev–abr voltam ao núcleo; cede ao Hub e ao PDV" },
       { when: "08/04–dez/2027", item: "Sem dono de Agent", spend: "FRO 24/24 já publicado em 06/10" },
       { when: "Meta 08/11/2027", item: "Amarelinha integrada à gestão de entregas do CSO Courier", spend: "planejada, a validar em INT-03; a fila do calendário de cota ainda aponta jan–nov/2028" },
       { when: "30/12/2029", item: "Helianto Condominium (GA)", spend: "Agent 2029" },
@@ -304,7 +304,7 @@ window.CARACORE_PLANNING = {
       { period: "set/2026", owner: "CSO COE (concluído)" },
       { period: "out–08/nov/2026", owner: "PDV v4.0.0 · GA em 08/11/2026" },
       { period: "09/nov–04/dez/2026", owner: "PDV v4 pós-GA + copy CSO M1" },
-      { period: "dez/2026–06/04/2027", owner: "Hub · atualização Ink 2.3.0 até 29/01/2027 (5 dias/mês)" },
+      { period: "dez/2026–06/04/2027", owner: "Hub · atualização Ink 2.3.0 publicada em 24/12/2026 (fatia de 5 dias/mês encerrada)" },
       { period: "08/04–dez/2027", owner: "Sem dono · FRO já publicado" },
       { period: "2028", owner: "Amarelinha integrada à gestão de entregas, sujeita aos gates INT" },
       { period: "dez/2028", owner: "Buffer da integração pelo celular" },
@@ -336,7 +336,7 @@ window.CARACORE_PLANNING = {
       label: "2027",
       subtitle: "Hub",
       pct: 14,
-      note: "Hub: pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026; aceite de QA pendente. A frente pesada da cota passa do PDV para o Hub em 04/12/2026, com as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12) caindo neste mês. Ink Desktop 2.3.0 planejado para 29/01/2027; a fatia de 5 dias/mês devolve fev–abr ao núcleo. GA do instalador do Hub em 06/04. A janela 08/04–dez não reabre o FRO, e é nela que a meta planejada de 08/11/2027 da Amarelinha se apoia: sem ciclo de Agent em 2027, a data não se sustenta. Ink PWA = Tab, não antes de 2028.",
+      note: "Hub: pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026; aceite de QA pendente. A frente pesada da cota passa do PDV para o Hub em 04/12/2026, com as decisões C6 (meta de subida, até 04/12) e T1 (Defender, até 18/12) caindo neste mês. Ink Desktop 2.3.0 publicado em 24/12/2026, antes do 29/01/2027 planejado; a fatia de 5 dias/mês se encerrou com a publicação e devolve fev–abr ao núcleo. GA do instalador do Hub em 06/04. A janela 08/04–dez não reabre o FRO, e é nela que a meta planejada de 08/11/2027 da Amarelinha se apoia: sem ciclo de Agent em 2027, a data não se sustenta. Ink PWA = Tab, não antes de 2028.",
     },
     {
       id: "y2028",
@@ -423,8 +423,8 @@ window.CARACORE_PLANNING = {
       state: "ok",
       tone: "ink",
       shop: "https://ink.caracore.com.br/",
-      hundred: "Desktop 2.3.0 planejado para 29/01/2027. PWA em roadmap, não antes de 2028.",
-      now: "Desktop v2.2.1 publicado em 04/11/2026 para Windows e Linux, com três perfis, equipe com papéis e mensagem por WhatsApp ou Telegram. A Onda 1 do 2.3.0 fechou tecnicamente em 08/11/2026; faltam os prints e a homologação de release. PWA em roadmap, não antes de 2028, sem Agent até folga do núcleo.",
+      hundred: "Desktop 2.3.0 publicado em 24/12/2026. PWA em roadmap, não antes de 2028.",
+      now: "Desktop v2.3.0 publicado em 24/12/2026 para Windows e Linux, com três perfis, equipe com papéis, agendamento por profissional e mensagem por WhatsApp ou Telegram; a v2.2.1 fica como versão anterior. A Onda 1 fechou tecnicamente em 08/11/2026 e falta a homologação visual das telas novas. PWA em roadmap, não antes de 2028, sem Agent até folga do núcleo.",
       history: [
         { m: "2026-06", p: 68 },
         { m: "2026-07", p: 70 },

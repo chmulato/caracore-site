@@ -1,5 +1,5 @@
 ---
-description: Memória do site Cara Core — matriz B2B, lojas, releases GitHub, ecossistema; PDV Java v4.0.0 lançada em 08/11/2026 (release de 06/11 em caracore-pdv4-releases, duas chaves Ed25519) e v3.2.12-free como versão anterior · PDV Rust v0.1.4 · Hub v2.1.0-rc1.10 publicada em 07/11 (ZIP portátil, base de atualização assinada Ed25519, rótulo editorial Beta (RC)/pré-release), aceite de QA pendente · Ink Desktop 2.3.0 planejado para 29/01/2027
+description: Memória do site Cara Core — matriz B2B, Ink Agenda v2.3.0 publicada em 24/12/2026 (v2.2.1 anterior), lojas, releases GitHub, ecossistema; PDV Java v4.0.0 lançada em 08/11/2026 (release de 06/11 em caracore-pdv4-releases, duas chaves Ed25519) e v3.2.12-free como versão anterior · PDV Rust v0.1.4 · Hub v2.1.0-rc1.10 publicada em 07/11 (ZIP portátil, base de atualização assinada Ed25519, rótulo editorial Beta (RC)/pré-release), aceite de QA pendente · Ink Desktop 2.3.0 planejado para 29/01/2027
 alwaysApply: true
 ---
 
@@ -83,7 +83,7 @@ alwaysApply: true
 | **PDV Rust — loja + artefatos** | `caracore-rust-pdv-releases` (clone local `caracore-pdv-rust-releases`) | Pages + Releases no **mesmo** repo | https://pdv-rust.caracore.com.br/ · https://github.com/chmulato/caracore-rust-pdv-releases/releases |
 | **Hub** | caracore-hub + *-releases | Gestão logística interna para PUDOs (ponto de retirada); GA Windows 06/04/2027 | https://hub.caracore.com.br/ |
 | **ETE** | caracore-ete + *-releases | Minerador 4.0 | https://ete.caracore.com.br/ |
-| **Ink** | caracore-ink + *-releases | Agenda desktop v2.2.1; 2.3.0 planejado para 29/01/2027 | https://ink.caracore.com.br/ |
+| **Ink** | caracore-ink + *-releases | Agenda desktop v2.3.0 publicada em 24/12/2026; a v2.2.1 é a versão anterior | https://ink.caracore.com.br/ |
 | **RU** | caracore-ru + *-releases | Simulador RETRO | https://ru.caracore.com.br/ |
 | **Circuito** | caracore-circuito + *-releases | Curso e demo de console · `v2.0.24` (08/10/2026) · EXE Windows sem assinatura | https://circuito.caracore.com.br/ |
 | **OIDC** | caracore-oidc + *-releases | Reino OIDC Edição Free `v2.0.2-free`; três Eras gratuitas para estudo pessoal, sem certificado digital. A edição paga está em desenvolvimento; a loja não combina PIX nesta etapa. A página de download oferece só essa tag | https://oidc.caracore.com.br/ · https://github.com/chmulato/caracore-oidc-releases/releases/tag/v2.0.2-free |

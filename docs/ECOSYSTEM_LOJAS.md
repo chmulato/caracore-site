@@ -23,7 +23,7 @@ O site de cada produto **é** o produto na web (oferta, download, docs, feedback
   Caracol Lab Escola           https://caracol.caracore.com.br/                      Escola e aprendizado; vitrine da frente educacional (não é produto à venda).
   RU Soberano                  https://ru.caracore.com.br/
   CaraCore CSO                 https://courier.caracore.com.br/                      Loja única: CSO Courier no ar — jornada do motorista por QR e componente do computador 1.0.2 publicado em 23/12/2026 (só Windows) — e a integração da Amarelinha à gestão de entregas em desenvolvimento, com meta planejada em 08/11/2027 e condicionada aos gates INT; sem contratação antecipada. Frotas disponível em cso.caracore.com.br, sem GPS. Clone: D:\onedrive\dev\caracore-cso-releases.
-  Ink Agenda                   https://ink.caracore.com.br/                 Desktop v2.2.1 (Latest, 04/11/2026) para Windows e Linux, unsigned, 3 perfis, equipe com papéis e mensageria WhatsApp/Telegram · próximo: Desktop 2.3.0 em 06/04/2027 (5 dias/mês de nov/2026 a abril) · PWA pós-Hub, não antes de 2028 (/pwa.html); macOS sem instalador
+  Ink Agenda                   https://ink.caracore.com.br/                 Desktop v2.3.0 (Latest, 24/12/2026) para Windows e Linux, unsigned, 3 perfis, equipe com papéis, agendamento por profissional e mensageria WhatsApp/Telegram · a v2.2.1 (04/11/2026) é a versão anterior · plano antigo: Desktop 2.3.0 em 06/04/2027 (5 dias/mês de nov/2026 a abril) · PWA pós-Hub, não antes de 2028 (/pwa.html); macOS sem instalador
   Cara Core MKT                https://mkt.caracore.com.br/                            Vitrine gratuita. Não vendemos. Sala: https://tools.caracore.com.br/sala/. CNAME → chmulato.github.io (restaurado 10/10/2026)
   Helianto Condominium         https://helianto.caracore.com.br/                       Oficina caracore-helianto. GA 30/12/2029. CNAME → chmulato.github.io (restaurado 10/10/2026)
   Wiki institucional           https://wiki.caracore.com.br/                           caracore-wiki (não é loja de produto)
@@ -46,4 +46,4 @@ Retomada de contexto (ler nesta ordem):
 
 Portfólio institucional: https://www.caracore.com.br/portfolio.html (nunca wiki.caracore.com.br/portfolio).
 
-Atualizado em 09/11/2026 (Ink `v2.2.1`, Hub `v2.1.0-rc1.10`, PDV `v4.0.0` com `v3.2.12-free` como versão anterior). Política de fontes canónicas: docs/FONTES_CANONICAS_MATRIZ_LOJAS.md. DNS: MEMORIA_INFRAESTRUTURA_CARACORE.txt.
+Atualizado em 24/12/2026 (Ink `v2.3.0` publicada em 24/12/2026, com a `v2.2.1` como anterior; Hub `v2.1.0-rc1.10`, PDV `v4.0.0` com `v3.2.12-free` como versão anterior). Política de fontes canónicas: docs/FONTES_CANONICAS_MATRIZ_LOJAS.md. DNS: MEMORIA_INFRAESTRUTURA_CARACORE.txt.

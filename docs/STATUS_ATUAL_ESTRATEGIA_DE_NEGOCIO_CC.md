@@ -72,7 +72,7 @@ Referências vivas: [ECOSYSTEM_CARA_CORE.md](ECOSYSTEM_CARA_CORE.md) · [ECOSYST
 |---------|-----------|------|--------|
 | PDV Java | `#caracore-pdv` | pdv.* | Entrega activa · v3.2.12-free |
 | CaraCore PDV | `#caracore-pdv-rust` | pdv-rust + GitHub | Piloto v0.1.4 |
-| Ink Agenda | `#caracore-ink-agenda` | ink.* | v2.2.1 Windows e Linux · 3 perfis (Tatuagem, Odontologia e Beleza) e equipe com papéis · mensageria WhatsApp/Telegram · PWA não antes de 2028 (roadmap) |
+| Ink Agenda | `#caracore-ink-agenda` | ink.* | v2.3.0 publicada em 24/12/2026, Windows e Linux · 3 perfis (Tatuagem, Odontologia e Beleza), equipe com papéis e agenda por profissional · mensageria WhatsApp/Telegram · PWA não antes de 2028 (roadmap) |
 | Minerador 4.0 | `#minerador-ete` | ete.* | Entrega activa |
 | Reino OIDC | `#reino-oidc` | oidc.* | Entrega activa |
 | Circuito Ferradura | `#circuito-python` | circuito.* | Entrega activa |
@@ -120,7 +120,7 @@ Retrô: [retro.caracore.com.br](https://retro.caracore.com.br/) — **149 artigo
 ### 5.4 Lojas (*-releases)
 
 - CTAs “matriz” → `portfolio.html` ou `ecosistema.html`
-- Ink: Desktop em **v2.2.1** (Latest, 04/11/2026; Windows e Linux) — o lançamento oficial do Desktop foi 26/Jun/2026 e a 3.0 em PWA está em roadmap (não antes de 2028, sem data dura); copy pública só na loja `ink.caracore.com.br`
+- Ink: Desktop em **v2.3.0** (Latest, publicada em 24/12/2026; Windows e Linux), com a **v2.2.1** como versão anterior — o lançamento oficial do Desktop foi 26/Jun/2026 e a 3.0 em PWA está em roadmap (não antes de 2028, sem data dura); copy pública só na loja `ink.caracore.com.br`
 
 ### 5.5 Processo
 

@@ -210,7 +210,7 @@ Aplicado em 09/11/2026 nas oito páginas do núcleo:
 |---|---|---|---|---|
 | PDV | `index.html`, `download.html` | 4.0.0 | 2026-11-08 | Free 0 · Pro 79.90/mês |
 | Hub | `index.html`, `download.html` | 2.1.0-rc1.10 | 2026-11-07 | Free (Starter) 0 · Pro 79.90/mês |
-| Ink | `index.html`, `download.html` | 2.2.1 | 2026-11-04 | Assinatura 79.90/mês |
+| Ink | `index.html`, `download.html` | 2.3.0 | 2026-12-24 | Assinatura 79.90/mês |
 | CSO | `index.html`, `disponibilidade.html` | não declarada | não declarada | Grátis 0 · 5.00 · 10.00 · 49.00 por mês |
 
 Cada bloco também declara `name`, `url` (a própria página), `description`,

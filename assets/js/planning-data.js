@@ -146,7 +146,7 @@ window.CARACORE_PLANNING = {
       {
         tag: "Agora",
         when: "30/12/2026",
-        title: "CSO Courier · Release Candidate inicial do componente no computador",
+        title: "CSO Gestão de Transportes (CSO Courier) · Release Candidate inicial do componente no computador",
         ship: "Primeiro marco técnico da operação local-first de entregas para equipes locais, preparado sobre o componente do computador do CSO Courier, hoje na 1.0.2 publicada em 23/12/2026.",
         impact: "O CSO Courier passa do pacote publicado para o ciclo de RC, sem tirar o instalador 1.0.2 do ar.",
         depends: "O próximo pacote e o número da versão saem na loja quando forem publicados; a RC não substitui o instalador 1.0.2 já disponível.",

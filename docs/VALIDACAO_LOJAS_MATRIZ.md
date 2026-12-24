@@ -127,7 +127,7 @@ Para cada linha: (M) matriz · (L) loja · OK / rever
     Aplicação: https://cso.caracore.com.br/
     Loja: caracore-cso-releases → courier.caracore.com.br
     Oficinas: caracore-cso-quarkus · caracore-cso-transportes
-    Frotas em produção desde 06/10 (FRO 24/24). CSO Courier: no ar (jornada por QR + 1.0.2 de 23/12/2026). Amarelinha no celular (posse por etapas, sem GPS contínuo); integração às entregas sem data travada
+    Frotas em produção desde 06/10 (FRO 24/24). CSO Courier: no ar (jornada por QR + 1.0.2 de 23/12/2026). Amarelinha no celular (posse por etapas, sem GPS contínuo); integração às entregas com meta planejada em 08/11/2027
     Status: OK — CTAs da matriz apontam para a aplicação; a loja não substitui o SaaS
 
 

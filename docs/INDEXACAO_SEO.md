@@ -234,7 +234,7 @@ Decisões que valem registro:
   `canal-feedback.html` do PDV e do Ink). Dado estruturado que diverge do texto visível é
   violação de diretriz.
 - **CSO Courier e a integração pelo celular não entram como oferta.** O Courier está no ar desde 23/12/2026
-  (jornada por QR + componente 1.0.2), mas sem preço publicado; a Amarelinha integrada segue na fila, sem data travada.
+  (jornada por QR + componente 1.0.2), mas sem preço publicado; a Amarelinha integrada segue na fila, com meta planejada em 08/11/2027.
 
 ### Páginas secundárias do sitemap
 

@@ -129,7 +129,7 @@ VALIDAÇÃO POR PRODUTO (resumo)
 ### 2.10 RU / CSO (garagem)
 
   Matriz          OK   portfolio + ecosistema (Garagem)
-  Datas           OK   RU 18/06/2027 · Amarelinha integrada ao Courier sem data travada
+  Datas           OK   RU 18/06/2027 · Amarelinha integrada ao Courier com meta planejada em 08/11/2027
   CSO             OK   aplicação https://cso.caracore.com.br/
 
 

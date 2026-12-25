@@ -30,7 +30,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "23/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro têm meta na v4.2.0 em 24/03/2027. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; na v4.1.1 o PIX entra no caixa por QR Code gerado no próprio computador, sem servidor e mesmo sem internet, no plano Pro — a edição Free não traz PIX. Integração com adquirente externa e NF-e/NFC-e são evolução futura opcional, em estudo, sem data garantida. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; o Release Candidate inicial está planejado para 30/12/2026 e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -78,7 +78,7 @@ window.CARACORE_PLANNING = {
         icon: "cash-stack",
         kicker: "Produto 01 · Varejo",
         status: "Em operação · v4.1.1 (pré-release) publicada em 22/12/2026",
-        milestone: "24/03/2027 · meta da v4.2.0 (PIX e NFC-e do Plano Pro)",
+        milestone: "v4.2.0 planejada como próxima versão de estabilidade e segurança da linha v4, sem data garantida",
         priority: "Alta",
         priorityNote: "em pós-GA; o Hub assumiu a cota em 04/12/2026",
         line: "A v4.1.1 está publicada desde 22/12/2026 como pré-release, com corte Windows x64 (.msi e ZIP) e Linux x64 (.tar.gz) e migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free passa a versão anterior.",
@@ -161,11 +161,11 @@ window.CARACORE_PLANNING = {
       },
       {
         tag: "Meta 2027",
-        when: "24/03/2027",
-        title: "PDV · v4.2.0",
-        ship: "PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) como módulos do Plano Pro, com os controles de transição tributária (CBS/IBS) e cada módulo ativado pela credencial do próprio provedor.",
-        impact: "O caixa passa a receber PIX e emitir NFC-e pelo sistema, sem servidor no meio do caminho. A v4.1.1 publicada não tem PIX integrado nem emissão fiscal, e NF-e e NFS-e não estão no escopo planejado.",
-        depends: "Corte e empacotamento oficiais da v4.2.0 e, só na NFC-e, homologação real junto ao fisco. Sandbox é simulação, não homologação.",
+        when: "sem data garantida",
+        title: "PDV · v4.2.0 (próxima versão planejada)",
+        ship: "Próxima versão planejada da linha v4: estabilidade, melhorias e ajustes de segurança sobre o que já está publicado, com corte e gate próprios antes de qualquer anúncio.",
+        impact: "A v4.1.1 publicada já recebe PIX no caixa por QR Code gerado no próprio computador, no plano Pro, e emite recibo digital sem valor fiscal. NF-e/NFC-e continuam fora dos dois planos.",
+        depends: "A v4.2.0 ainda não tem versão publicada nem pacote oficial; cada frente nasce com plano próprio e gate completo antes de virar anúncio. Sandbox é simulação, não homologação.",
       },
       {
         tag: "Próxima entrega",
@@ -364,7 +364,7 @@ window.CARACORE_PLANNING = {
       tone: "pdv",
       shop: "https://pdv.caracore.com.br/",
       hundred: "Migração do banco da 3.2.x e suporte à linha v4 até dez/2029. A v4.1.1 está publicada desde 22/12/2026 como pré-release.",
-      now: "v4.1.1 (pré-release) publicada em 22/12/2026, com corte Windows x64 (instalador .msi e ZIP portátil) e corte Linux x64 (.tar.gz), migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free é a versão anterior, com os pacotes ainda disponíveis. Sem PIX integrado nem NF-e/NFC-e na v4.1.1 publicada — no Free e no Pro; PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, ativados pela credencial do próprio provedor, com meta em 24/03/2027.",
+      now: "v4.1.1 (pré-release) publicada em 22/12/2026, com corte Windows x64 (instalador .msi e ZIP portátil) e corte Linux x64 (.tar.gz), migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free é a versão anterior, com os pacotes ainda disponíveis. Na v4.1.1 publicada, o PIX entra na tela do caixa por QR Code gerado no próprio computador, a partir da chave gravada no cadastro — sem site, sem servidor e mesmo sem internet; o recibo é digital e não tem valor fiscal. A edição Free não traz PIX, e NF-e/NFC-e não são emitidos em nenhum dos dois planos. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida.",
       history: [
         { m: "2026-06", p: 62 },
         { m: "2026-07", p: 68 },

@@ -183,7 +183,7 @@
             <h4 class="pf-core-label">Principais recursos</h4>
             <ul class="pf-core-list">
               <li>Cadastro de produtos, busca e finalização de venda</li>
-              <li>Dinheiro, débito, crédito e outros (sem PIX integrado)</li>
+              <li>Dinheiro, débito, crédito e outros; PIX por QR Code local no plano Pro</li>
               <li>Recibo digital por link e PDF, sem valor fiscal</li>
               <li>Windows 10/11 x64 na v4; Linux x64 a partir da v4.1.0; macOS na versão anterior 3.2.12-free</li>
             </ul>
@@ -193,12 +193,12 @@
           <summary>Escopo e limites do plano Free</summary>
           <ul class="pf-core-list">
             <li>Até 100 vendas finalizadas por mês civil, 100 produtos e 1 operador</li>
-            <li>&ldquo;Outros&rdquo; meios de pagamento não são PIX integrado</li>
+            <li>&ldquo;Outros&rdquo; é registro manual à parte, e o PIX por QR Code não faz parte desta edição</li>
             <li>Sem emissão de NF-e/NFC-e na v4.1.1 publicada — no Free e no Pro; o recibo não tem valor fiscal</li>
             <li>Licenciamento: ativo proprietário — implantação, migração e suporte para continuidade operacional</li>
           </ul>
         </details>
-        <p class="pf-core-footnote">A versão <strong>3.2.12-free</strong> é a anterior, com os pacotes ainda disponíveis e manutenção de transição encerrada em 08/11/2026. A <strong>v4.1.1</strong> foi publicada em 22/12/2026 como pré-release e é a versão atual; a <strong>v4.1.0</strong> (19/12/2026) e a <strong>v4.0.0</strong> (lançada em 08/11/2026) não têm pacote público no ar — o repositório onde foram anunciados não existe, medido em 22/12/2026. PIX no caixa (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do <strong>Plano Pro na v4.2.0</strong>, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027, sujeita a testes e homologação — não estão na v4.1.1 que se baixa hoje. NF-e e NFS-e não estão no escopo planejado.</p>
+        <p class="pf-core-footnote">A versão <strong>3.2.12-free</strong> é a anterior, com os pacotes ainda disponíveis e manutenção de transição encerrada em 08/11/2026. A <strong>v4.1.1</strong> foi publicada em 22/12/2026 como pré-release e é a versão atual; a <strong>v4.1.0</strong> (19/12/2026) e a <strong>v4.0.0</strong> (lançada em 08/11/2026) não têm pacote público no ar — o repositório onde foram anunciados não existe, medido em 22/12/2026. Na v4.1.1 que se baixa hoje, o <strong>PIX sai na tela do caixa por QR Code gerado no próprio computador</strong>, no plano Pro — a edição Free não traz PIX. Integração com adquirente externa e emissão de NF-e/NFC-e são evolução futura opcional, em estudo, sujeita a testes e homologação, sem data garantida.</p>
         <div class="pf-core-actions">
           <a class="pf-btn pf-btn--primary" href="https://pdv.caracore.com.br/" target="_blank" rel="noopener">Conhecer o CaraCore PDV</a>
           <a class="pf-btn" href="https://pdv.caracore.com.br/download.html">Baixar Free v4.1.1</a>
@@ -971,7 +971,7 @@
   <p><a href="https://github.com/chmulato/caracore-pdv-releases/releases/download/v3.2.12-free/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a> · <a href="https://github.com/chmulato/caracore-pdv-releases/releases/download/v3.2.12-free/RELEASE_MANIFEST.json" target="_blank" rel="noopener">RELEASE_MANIFEST.json</a></p>
 </details>
 <h3 class="keep-h4">v4.0.0 lançada em 08/11/2026</h3>
-<p>O pacote final da <strong>v4.0.0</strong> foi montado em 06/11/2026 e medido no computador da casa: ZIP portátil Windows x64 de 176.613.179 bytes, SHA-256 <code class="text-break">9557e0b16d77a85e0bb68971eb0e8710356977261337a8c1c05593e893d81eac</code>, com duas assinaturas Ed25519. Esse pacote não tem download público: o repositório de releases onde foi anunciado não existe — <code>404</code> medido em 22/12/2026 —, então os números a seguir são registro da medição da época, não o que está no ar. No próprio ZIP: T032 17/17, matriz com 11 itens medidos e 11 aprovados (a medição de desempenho, M11, não foi feita), banco 3.2.12 migrado 9/9 e sonda de promessas 20/0/1/0; SCA por OSV de 06/11/2026, com NVD não medido. A <a href="https://github.com/chmulato/caracore-pdv-releases/releases/tag/v4.0.0-candidato-20261031" target="_blank" rel="noopener">v4.0.0-candidato-20261031</a> (build de 31/10/2026) fica no histórico como prévia de avaliação, junto da RC6. O lançamento foi em 08/11/2026. Sem PIX integrado nem emissão de NF-e/NFC-e na v4.0.0 — no Free e no Pro.</p>
+<p>O pacote final da <strong>v4.0.0</strong> foi montado em 06/11/2026 e medido no computador da casa: ZIP portátil Windows x64 de 176.613.179 bytes, SHA-256 <code class="text-break">9557e0b16d77a85e0bb68971eb0e8710356977261337a8c1c05593e893d81eac</code>, com duas assinaturas Ed25519. Esse pacote não tem download público: o repositório de releases onde foi anunciado não existe — <code>404</code> medido em 22/12/2026 —, então os números a seguir são registro da medição da época, não o que está no ar. No próprio ZIP: T032 17/17, matriz com 11 itens medidos e 11 aprovados (a medição de desempenho, M11, não foi feita), banco 3.2.12 migrado 9/9 e sonda de promessas 20/0/1/0; SCA por OSV de 06/11/2026, com NVD não medido. A <a href="https://github.com/chmulato/caracore-pdv-releases/releases/tag/v4.0.0-candidato-20261031" target="_blank" rel="noopener">v4.0.0-candidato-20261031</a> (build de 31/10/2026) fica no histórico como prévia de avaliação, junto da RC6. O lançamento foi em 08/11/2026. A v4.0.0 ainda não trazia PIX nem emissão de NF-e/NFC-e; na v4.1.1 publicada em 22/12/2026, o PIX entra no caixa por QR Code local, no plano Pro.</p>
 <p class="eng-meta">Stack: Java 25 · Quarkus · SQLite · Bootstrap 5 · HTMX · ApexCharts · Docker · Windows, Linux e macOS (Free 3.2.x).</p>
 <div class="eng-links">
   <a href="https://pdv.caracore.com.br/roadmap-2026.html" target="_blank" rel="noopener">Roadmap</a>
@@ -1043,7 +1043,7 @@
         <p><a href="https://github.com/chmulato/caracore-pdv-releases/releases/download/v3.2.12-free/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="https://github.com/chmulato/caracore-pdv-releases/releases/download/v3.2.12-free/RELEASE_MANIFEST.json">RELEASE_MANIFEST.json</a></p>
       </details>
       <div class="alert alert-info mb-3 py-2 px-3" role="note">
-        <i class="bi bi-calendar-event"></i> <strong>PDV v4.0.0 lançada em 08/11/2026:</strong> <strong>release v4.0.0</strong> montada em 06/11/2026 e depois retirada do ar (o repositório onde foi anunciada não existe: <code>404</code> medido em 22/12/2026), com ZIP portátil Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code> e duas assinaturas Ed25519; T032 17/17, matriz com 11 itens medidos e 11 aprovados (M11 não medido), banco 3.2.12 migrado 9/9 e sonda 20/0/1/0 no próprio ZIP. A <a href="https://github.com/chmulato/caracore-pdv-releases/releases/tag/v4.0.0-candidato-20261031" class="alert-link">v4.0.0-candidato-20261031</a> (build de 31/10/2026) fica no histórico como prévia de avaliação. A versão anterior continua <strong>v3.2.12-free</strong>, última da linha 3.2.x, com manutenção de transição encerrada em 08/11/2026 e os pacotes ainda disponíveis. Sem PIX integrado nem emissão de NF-e/NFC-e na v4.0.0 — no Free e no Pro; o PIX (Mercado Pago) e a NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027. <a href="https://pdv.caracore.com.br/roadmap-2026.html" class="alert-link">Ver roadmap</a>.
+        <i class="bi bi-calendar-event"></i> <strong>PDV v4.0.0 lançada em 08/11/2026:</strong> <strong>release v4.0.0</strong> montada em 06/11/2026 e depois retirada do ar (o repositório onde foi anunciada não existe: <code>404</code> medido em 22/12/2026), com ZIP portátil Windows x64 de 176.613.179 bytes, SHA-256 <code>9557e0b1…d81eac</code> e duas assinaturas Ed25519; T032 17/17, matriz com 11 itens medidos e 11 aprovados (M11 não medido), banco 3.2.12 migrado 9/9 e sonda 20/0/1/0 no próprio ZIP. A <a href="https://github.com/chmulato/caracore-pdv-releases/releases/tag/v4.0.0-candidato-20261031" class="alert-link">v4.0.0-candidato-20261031</a> (build de 31/10/2026) fica no histórico como prévia de avaliação. A versão anterior continua <strong>v3.2.12-free</strong>, última da linha 3.2.x, com manutenção de transição encerrada em 08/11/2026 e os pacotes ainda disponíveis. A v4.0.0 ainda não trazia PIX nem emissão de NF-e/NFC-e; na v4.1.1 publicada em 22/12/2026, o PIX entra no caixa por QR Code local, no plano Pro. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida. <a href="https://pdv.caracore.com.br/roadmap-2026.html" class="alert-link">Ver roadmap</a>.
       </div>
       <div>
         <span class="tech-badge">Java 25</span>
@@ -1090,7 +1090,7 @@
               <ul class="feature-list mb-0">
                 <li>Cadastro de produtos, busca, abertura e finalização de vendas</li>
                 <li>Até 100 vendas finalizadas por mês civil, 100 produtos e 1 operador</li>
-                <li>Pagamentos em dinheiro, débito, crédito e outros — sem PIX integrado</li>
+                <li>Pagamentos em dinheiro, débito, crédito e outros — o PIX por QR Code entrou na v4.1.1, não nesta edição</li>
                 <li>Recibo digital por link e PDF, sem valor fiscal</li>
                 <li>Sem emissão de NF-e/NFC-e</li>
               </ul>

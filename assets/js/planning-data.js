@@ -27,10 +27,10 @@
  */
 window.CARACORE_PLANNING = {
   AS_OF: "2026-12",
-  AS_OF_LABEL: "23/12/2026",
+  AS_OF_LABEL: "27/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.1.0 foi cortada em 19/12/2026 sem etiqueta nem pacote no ar, com GA planejado para 24/03/2027 e a v4.2.0 depois, sem data garantida; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; na v4.1.1 o PIX entra no caixa por QR Code gerado no próprio computador, sem servidor e mesmo sem internet, no plano Pro — a edição Free não traz PIX. Integração com adquirente externa e NF-e/NFC-e são evolução futura opcional, em estudo, sem data garantida. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; nenhum pacote novo do componente do computador está publicado além da 1.0.2 — sem corte, sem etiqueta e sem data anunciada — e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027, com corte técnico do código em 04/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de 27/12/2026, que atualiza a data, o marco e a fila sem medir os percentuais de novo: a régua em vigor continua sendo a aplicada em 23/12/2026, revisada naquele dia pelo corte do CSO Courier. O marco que a página apontava como próximo (24/12/2026, Ink Desktop 2.3.0) foi cumprido e passa a constar como publicado; o próximo marco com data escrita no calendário da casa é o CaraCore PDV v4.1.0, em 24/03/2027, seguido do GA do Hub em 06/04/2027. Fica declarado o que não foi auditado nesta passada: os percentuais não foram medidos de novo desde 23/12/2026 — incluindo o do Ink, que segue em 75% com a 2.3.0 publicada em 24/12/2026 e a homologação visual das telas em aberto —, o canal pdv-v4 não foi medido de novo hoje (respondia 404 na medição de 24/12/2026, frente delegada ao gateway) e o pacote seguinte do componente do computador do CSO Courier continua sem corte publicado, sem etiqueta e sem data anunciada. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.1.0 foi cortada em 19/12/2026 sem etiqueta nem pacote no ar, com GA planejado para 24/03/2027 e a v4.2.0 depois, sem data garantida; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; na v4.1.1 o PIX entra no caixa por QR Code gerado no próprio computador, sem servidor e mesmo sem internet, no plano Pro — a edição Free não traz PIX. Integração com adquirente externa e NF-e/NFC-e são evolução futura opcional, em estudo, sem data garantida. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; nenhum pacote novo do componente do computador está publicado além da 1.0.2 — sem corte, sem etiqueta e sem data anunciada — e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027, com corte técnico do código em 04/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -41,10 +41,10 @@ window.CARACORE_PLANNING = {
     owner: { period: "dez/2026–06/04/2027", who: "Hub · GA do instalador Windows" },
     ownerNext: { period: "08/04–dez/2027", who: "Sem dono · FRO já publicado" },
     next: {
-      when: "24/12/2026",
-      what: "Ink Desktop 2.3.0 publicado · homologação visual em aberto",
-      gate: "Publicada em 24/12/2026; R-C03, R-C04 e a perna Linux do CI na fila",
-      action: "Homologar as telas novas da 2.3.0 e fechar a fila da release; a cota segue com o Hub até 06/04/2027",
+      when: "24/03/2027",
+      what: "PDV · v4.1.0 (GA planejada) · linha v4 com Java 25 embutido e lista de hashes assinada",
+      gate: "Meta de planejamento, não pacote publicado: o corte de 19/12/2026 saiu sem etiqueta nem pacote no ar e o canal pdv-v4 respondia 404 na medição de 24/12/2026",
+      action: "Montar o canal da linha v4 no gateway e cortar a v4.1.0 com etiqueta, pacote e hashes; a cota do ciclo segue com o Hub até 06/04/2027, e o Ink fica na fila pela homologação visual das telas",
     },
     flags: [
       {
@@ -108,7 +108,7 @@ window.CARACORE_PLANNING = {
         icon: "calendar2-check",
         kicker: "Produto 04 · Agenda",
         status: "Desktop v2.3.0 em operação desde 24/12/2026",
-        milestone: "24/12/2026 · Desktop 2.3.0 publicada (Onda 1)",
+        milestone: "Desktop 2.3.0 publicada em 24/12/2026 · a PWA vem depois do Hub, não antes de 2028, e a fila tem a homologação visual das telas",
         priority: "Média",
         priorityNote: "fatia de 5 dias/mês encerrada com a 2.3.0 publicada; os dias voltam ao núcleo",
         line: "O Desktop 2.3.0 está publicado desde 24/12/2026 para Windows e Linux, com agendamento por profissional e dossiê .inkbak com senha; a 2.2.1 fica como versão anterior; falta a homologação visual das telas novas; a PWA não sai antes de 2028.",
@@ -176,7 +176,7 @@ window.CARACORE_PLANNING = {
         depends: "A v4.2.0 ainda não tem versão publicada, nem pacote oficial, nem data: vem depois do GA da v4.1.0, planejado para 24/03/2027; cada frente nasce com plano próprio e gate completo antes de virar anúncio. Sandbox é simulação, não homologação.",
       },
       {
-        tag: "Próxima entrega",
+        tag: "Dono da cota · GA planejado",
         when: "06/04/2027",
         title: "Hub · lançamento GA",
         ship: "Instalador Windows com Tomcat embutido e SQLite local: o orquestrador local-first de encomendas sai do beta com a edição gratuita e o plano comercial para pontos de coleta PUDO — ponto de retirada e entrega de encomendas.",

@@ -30,7 +30,7 @@ window.CARACORE_PLANNING = {
   AS_OF_LABEL: "23/12/2026",
   HORIZON: "2026 → 2029",
   NOTE:
-    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; na v4.1.1 o PIX entra no caixa por QR Code gerado no próprio computador, sem servidor e mesmo sem internet, no plano Pro — a edição Free não traz PIX. Integração com adquirente externa e NF-e/NFC-e são evolução futura opcional, em estudo, sem data garantida. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; nenhum pacote novo do componente do computador está publicado além da 1.0.2 — sem corte, sem etiqueta e sem data anunciada — e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
+    "Leitura de percentuais em 23/12/2026, revisada no mesmo dia pelo corte do CSO Courier. Os quatro produtos que sustentam a operação são PDV, CSO, Hub e Ink Agenda; o resto é complementar e não manda na cota. No PDV, a v4.1.1 (pré-release) publicada em 22/12/2026 é a versão indicada para operar — release de infraestrutura da linha v4, com corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519; o aviso automático ainda não entrega a linha v4 — medido em 22/12/2026, o canal pdv-v4 responde 404 e o canal legado serve a 3.2.12-free —; a v4.1.0 foi cortada em 19/12/2026 sem etiqueta nem pacote no ar, com GA planejado para 24/03/2027 e a v4.2.0 depois, sem data garantida; a v4.0.0 foi lançada em 08/11/2026 e ficou sem pacote público no ar, a v3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis; na v4.1.1 o PIX entra no caixa por QR Code gerado no próprio computador, sem servidor e mesmo sem internet, no plano Pro — a edição Free não traz PIX. Integração com adquirente externa e NF-e/NFC-e são evolução futura opcional, em estudo, sem data garantida. O CSO mantém a Frotas em produção desde 06/10/2026, sem GPS, e o CSO Courier com o pacote do computador na 1.0.2 publicado em 23/12/2026, com instalador só para Windows, e a jornada do motorista no ar como PWA, somente online; nenhum pacote novo do componente do computador está publicado além da 1.0.2 — sem corte, sem etiqueta e sem data anunciada — e a integração do registro do celular à gestão de entregas tem meta planejada em 08/11/2027, condicionada ao protocolo T2-M2, à migração V22, às etapas INT e à prova móvel em aparelhos reais — meta de planejamento, não pacote publicado. O Hub segue em pré-release Windows v2.1.0-rc1.10, em ZIP portátil, com aceite de QA pendente e GA do instalador previsto para 06/04/2027, com corte técnico do código em 04/04/2027; a v2.2.0, com PUDO Clássico e Condomínio (PUDO é ponto de retirada e entrega de encomendas), está planejada para 18/06/2027, depois do GA. O Ink Agenda está na v2.3.0, publicada em 24/12/2026, que embarca a Onda 1 fechada tecnicamente em 08/11/2026; a v2.2.1 fica como versão anterior; a PWA segue depois do Hub, não antes de 2028. O que muda nesta leitura é a fila e o calendário — a janela pós-GA do PDV fechou em 04/12/2026 e o Hub assume a cota até 06/04/2027. Os 5 dias/mês reservados ao Ink cobriam só a atualização 2.3.0 do Desktop, não a PWA, e não tiravam dias do Hub nem do PDV; a fatia se encerrou com a publicação de 24/12/2026. Percentual representa avanço rumo ao compromisso público, não homologação técnica, e não sobe por lançamento que ainda não saiu.",
 
   /**
    * Camada executiva (L1). Actualizar no 1.º dia útil com AS_OF.
@@ -61,8 +61,8 @@ window.CARACORE_PLANNING = {
         kind: "desvio",
         title: "Hub · pré-release Windows no ar",
         lead: "Pré-release Windows no ar; o aceite de QA desta build ainda está pendente.",
-        detail: "v2.1.0-rc1.10 · ZIP portátil · unsigned · GA previsto em 06/04/2027",
-        text: "Pré-release Windows v2.1.0-rc1.10 disponível em ZIP portátil, sem assinatura; o aceite de QA desta build ainda não foi feito. GA do instalador previsto para 06/04/2027. Mac e Linux ficam fora desta tag.",
+        detail: "v2.1.0-rc1.10 · ZIP portátil · unsigned · GA previsto em 06/04/2027, com corte técnico em 04/04/2027",
+        text: "Pré-release Windows v2.1.0-rc1.10 disponível em ZIP portátil, sem assinatura; o aceite de QA desta build ainda não foi feito. GA do instalador previsto para 06/04/2027, com corte técnico do código em 04/04/2027. A v2.2.0 é outro marco, em 18/06/2027. Mac e Linux ficam fora desta tag.",
       },
     ],
   },
@@ -78,17 +78,17 @@ window.CARACORE_PLANNING = {
         icon: "cash-stack",
         kicker: "Produto 01 · Varejo",
         status: "Em operação · v4.1.1 (pré-release) publicada em 22/12/2026",
-        milestone: "v4.2.0 planejada como próxima versão de estabilidade e segurança da linha v4, sem data garantida",
+        milestone: "GA da v4.1.0 planejada para 24/03/2027 · v4.2.0 depois, como versão de estabilidade e segurança da linha v4, sem data garantida",
         priority: "Alta",
         priorityNote: "em pós-GA; o Hub assumiu a cota em 04/12/2026",
-        line: "A v4.1.1 está publicada desde 22/12/2026 como pré-release, com corte Windows x64 (.msi e ZIP) e Linux x64 (.tar.gz) e migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free passa a versão anterior.",
+        line: "A v4.1.1 está publicada desde 22/12/2026 como pré-release, com corte Windows x64 (.msi e ZIP) e Linux x64 (.tar.gz) e migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free passa a versão anterior. O corte v4.1.0 de 19/12/2026 saiu sem etiqueta nem pacote no ar e tem GA planejado para 24/03/2027; a v4.2.0 vem depois, sem data garantida.",
       },
       hub: {
         display: "CaraCore Hub",
         icon: "box-seam",
         kicker: "Produto 02 · Logística de retirada",
         status: "Pré-release Windows · sem aceite de QA",
-        milestone: "06/04/2027 · GA do instalador Windows",
+        milestone: "06/04/2027 · GA do instalador Windows, com corte técnico em 04/04/2027",
         priority: "Alta",
         priorityNote: "assume a cota desde 04/12/2026 e segue dono até 06/04/2027",
         line: "A rc1.10 está no ar como pré-release unsigned desde 07/11/2026. O GA depende do aceite de QA e dos gates ainda abertos.",
@@ -139,7 +139,7 @@ window.CARACORE_PLANNING = {
       seed: "Candidata 0.1.5 sem homologação independente.",
       eco: "v1.0.6 publicada em 09/12/2026; o canal de atualização está publicado e ativo servindo esta versão, e o aviso dentro do app depende do envelope assinado.",
       gaspar: "v1.7.4 no ar; a chamada automática pelo PDV não tem versão nem data, e a linha 2.0 (Gaspar e Gasparzinho) evolui em banho-maria, sem data de lançamento.",
-      "pdv-java": "v4.1.1 (pré-release) publicada em 22/12/2026; a 3.2.12-free vira versão anterior.",
+      "pdv-java": "v4.1.1 (pré-release) publicada em 22/12/2026; a 3.2.12-free vira versão anterior; GA da v4.1.0 planejado para 24/03/2027 e v4.2.0 sem data garantida.",
     },
 
     roadmap: [
@@ -161,11 +161,19 @@ window.CARACORE_PLANNING = {
       },
       {
         tag: "Meta 2027",
+        when: "24/03/2027",
+        title: "PDV · v4.1.0 (GA planejada)",
+        ship: "O corte 4.1.0 de 19/12/2026 embutiu o Java 25 nos dois sistemas e pôs a lista de hashes assinada ao lado do pacote Windows, mas saiu sem etiqueta e sem pacote no ar. A data escrita no calendário para o GA desta linha é 24/03/2027.",
+        impact: "Enquanto o GA não sai, o que se baixa e opera é a v4.1.1, marcada como pré-release.",
+        depends: "Depende do canal da linha v4 montado no gateway: medido em 24/12/2026, o endereço releases/pdv-v4/latest.json responde 404. Etiqueta, pacote e número do GA só são anunciados quando existirem.",
+      },
+      {
+        tag: "Meta 2027",
         when: "sem data garantida",
         title: "PDV · v4.2.0 (próxima versão planejada)",
         ship: "Próxima versão planejada da linha v4: estabilidade, melhorias e ajustes de segurança sobre o que já está publicado, com corte e gate próprios antes de qualquer anúncio.",
         impact: "A v4.1.1 publicada já recebe PIX no caixa por QR Code gerado no próprio computador, no plano Pro, e emite recibo digital sem valor fiscal. NF-e/NFC-e continuam fora dos dois planos.",
-        depends: "A v4.2.0 ainda não tem versão publicada nem pacote oficial; cada frente nasce com plano próprio e gate completo antes de virar anúncio. Sandbox é simulação, não homologação.",
+        depends: "A v4.2.0 ainda não tem versão publicada, nem pacote oficial, nem data: vem depois do GA da v4.1.0, planejado para 24/03/2027; cada frente nasce com plano próprio e gate completo antes de virar anúncio. Sandbox é simulação, não homologação.",
       },
       {
         tag: "Próxima entrega",
@@ -173,7 +181,7 @@ window.CARACORE_PLANNING = {
         title: "Hub · lançamento GA",
         ship: "Instalador Windows com Tomcat embutido e SQLite local: o orquestrador local-first de encomendas sai do beta com a edição gratuita e o plano comercial para pontos de coleta PUDO — ponto de retirada e entrega de encomendas.",
         impact: "O Hub deixa de ser pré-release e ganha entrada comercial estável.",
-        depends: "Aceite de QA independente, decisões abertas do dono (meta de subida, Defender e leitor físico) e a janela de cota dez/2026–06/04/2027.",
+        depends: "Aceite de QA independente, decisões abertas do dono (meta de subida, Defender e leitor físico), o corte técnico do código em 04/04/2027 e a janela de cota dez/2026–06/04/2027.",
       },
       {
         tag: "Depois do GA",
@@ -181,7 +189,7 @@ window.CARACORE_PLANNING = {
         title: "Hub · v2.2.0",
         ship: "PUDO Clássico e Condomínio (ponto de retirada e entrega de encomendas): a evolução do orquestrador local-first de encomendas depois do GA.",
         impact: "Amplia os modelos de operação sem mexer no que o GA entrega.",
-        depends: "Planejada para depois do GA de 06/04/2027. A linha 2.2.0 ainda não tem pacote publicado, e a data é previsão pública.",
+        depends: "Planejada para depois do GA de 06/04/2027: é outro marco da linha, não o GA. A linha 2.2.0 ainda não tem pacote publicado, e a data de 18/06/2027 é previsão pública.",
       },
       {
         tag: "Meta planejada",
@@ -363,8 +371,8 @@ window.CARACORE_PLANNING = {
       state: "ok",
       tone: "pdv",
       shop: "https://pdv.caracore.com.br/",
-      hundred: "Migração do banco da 3.2.x e suporte à linha v4 até dez/2029. A v4.1.1 está publicada desde 22/12/2026 como pré-release.",
-      now: "v4.1.1 (pré-release) publicada em 22/12/2026, com corte Windows x64 (instalador .msi e ZIP portátil) e corte Linux x64 (.tar.gz), migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free é a versão anterior, com os pacotes ainda disponíveis. Na v4.1.1 publicada, o PIX entra na tela do caixa por QR Code gerado no próprio computador, a partir da chave gravada no cadastro — sem site, sem servidor e mesmo sem internet; o recibo é digital e não tem valor fiscal. A edição Free não traz PIX, e NF-e/NFC-e não são emitidos em nenhum dos dois planos. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida.",
+      hundred: "Migração do banco da 3.2.x e suporte à linha v4 até dez/2029. A v4.1.1 está publicada desde 22/12/2026 como pré-release; o GA da v4.1.0 tem data escrita em 24/03/2027 e a v4.2.0 segue sem data garantida.",
+      now: "v4.1.1 (pré-release) publicada em 22/12/2026, com corte Windows x64 (instalador .msi e ZIP portátil) e corte Linux x64 (.tar.gz), migração do banco da 3.2.x no primeiro acesso; a 3.2.12-free é a versão anterior, com os pacotes ainda disponíveis. Na v4.1.1 publicada, o PIX entra na tela do caixa por QR Code gerado no próprio computador, a partir da chave gravada no cadastro — sem site, sem servidor e mesmo sem internet; o recibo é digital e não tem valor fiscal. A edição Free não traz PIX, e NF-e/NFC-e não são emitidos em nenhum dos dois planos. O corte 4.1.0 de 19/12/2026 saiu sem etiqueta nem pacote no ar e tem GA planejado para 24/03/2027; a v4.2.0 vem depois, sem data garantida. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida.",
       history: [
         { m: "2026-06", p: 62 },
         { m: "2026-07", p: 68 },
@@ -404,7 +412,7 @@ window.CARACORE_PLANNING = {
       tone: "hub",
       shop: "https://hub.caracore.com.br/",
       hundred: "Instalador Windows com SQLite em 06/04/2027. Canais: Mercado Livre, Shopee e Temu.",
-      now: "Pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026, ZIP portátil, sem assinatura; aceite de QA pendente. GA 06/04/2027. Mac e Linux fora desta tag.",
+      now: "Pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026, ZIP portátil, sem assinatura; aceite de QA pendente. GA 06/04/2027, com corte técnico do código em 04/04/2027; a v2.2.0, em 18/06/2027, é outro marco. Mac e Linux fora desta tag.",
       history: [
         { m: "2026-06", p: 48 },
         { m: "2026-07", p: 52 },

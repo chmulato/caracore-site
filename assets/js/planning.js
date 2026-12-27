@@ -208,14 +208,48 @@
     return pair[n === 1 ? 0 : 1];
   }
 
+  const MONTH_ABR = { jan: 1, fev: 2, mar: 3, abr: 4, mai: 5, jun: 6, jul: 7, ago: 8, set: 9, out: 10, nov: 11, dez: 12 };
+
+  function paraYmd(a, m, d) {
+    return Number(a) * 10000 + Number(m) * 100 + Number(d);
+  }
+
+  function dataDaLeitura() {
+    const m = String(data.AS_OF_LABEL || "").match(/(\d{2})\/(\d{2})\/(\d{4})/);
+    return m ? paraYmd(m[3], m[2], m[1]) : 0;
+  }
+
+  // Maior data citada na frase em yyyyMMdd, zero quando a frase não tem data.
+  // Mês abreviado e ano solto contam pelo primeiro dia: é a margem mais próxima de "até dez/2029" e "não antes de 2028".
+  function ultimaData(frase) {
+    const re = /(\d{2})\/(\d{2})\/(\d{4})|([A-Za-z]{3,4})\/(\d{4})|\b(20\d{2})\b/gi;
+    let m;
+    let maior = 0;
+    while ((m = re.exec(frase)) !== null) {
+      const abrev = m[4] ? MONTH_ABR[m[4].slice(0, 3).toLowerCase()] : 0;
+      const ymd = m[3] ? paraYmd(m[3], m[2], m[1]) : abrev ? paraYmd(m[5], abrev, 1) : m[6] ? paraYmd(m[6], 1, 1) : 0;
+      if (ymd > maior) maior = ymd;
+    }
+    return maior;
+  }
+
+  // "Próxima entrega" não pode mostrar o que já foi entregue: primeiro o recorte com data
+  // depois da leitura, na falta dele o estado vigente sem data, e só então a data passada.
   function nextDelivery(product) {
     const src = String(product.hundred || "").trim();
     if ((product.state || "ok") === "done") return src;
     const parts = src.split(/\.\s+/).filter(Boolean);
-    const dated = parts.find(function (s) {
-      return /\d{2}\/\d{2}\/\d{4}|20\d{2}/.test(s);
+    const hoje = dataDaLeitura();
+    const futura = parts.find(function (s) {
+      return ultimaData(s) > hoje;
     });
-    const chosen = dated || parts[0] || src;
+    const vigente = parts.find(function (s) {
+      return ultimaData(s) === 0;
+    });
+    const entregue = parts.find(function (s) {
+      return ultimaData(s) > 0;
+    });
+    const chosen = futura || vigente || entregue || parts[0] || src;
     return /[.!?]$/.test(chosen) ? chosen : chosen + ".";
   }
 

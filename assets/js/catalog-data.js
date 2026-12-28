@@ -18,7 +18,7 @@
   'use strict';
 
   var CATALOGO = {
-    atualizadoEm: '16/12/2026',
+    atualizadoEm: '28/12/2026',
 
     /**
      * Quatro estágios canônicos. Toda página da matriz usa estes rótulos.

@@ -137,7 +137,7 @@
         loja: 'pdv-rust.caracore.com.br',
         url: 'https://pdv-rust.caracore.com.br/',
         portfolio: 'portfolio.html#caracore-pdv-rust',
-        nota: 'Rust + Tauri 2 + React. Não é migração forçada nem substituto do PDV Java.'
+        nota: 'Rust + Tauri 2 + React. Não é migração forçada nem substituto do PDV Java. Rota do PDV v5 com meta de engenharia em 06/04/2028 — meta de projeto, não data contratada.'
       },
       {
         id: 'eco',

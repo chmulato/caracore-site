@@ -391,8 +391,8 @@ window.CARACORE_PLANNING = {
       state: "ok",
       tone: "rust",
       shop: "https://pdv-rust.caracore.com.br/",
-      hundred: "Piloto Windows utilizável, sem substituir o Java, até Mar/2029.",
-      now: "v0.1.4 no ar. Não é a frente de cota até o GA Java v4.",
+      hundred: "Rota do CaraCore PDV v5: meta de engenharia em 06/04/2028, não data contratada. Piloto Windows utilizável, sem substituir o Java, até Mar/2029.",
+      now: "v0.1.4 no ar, na rota do PDV v5 com meta de engenharia em 06/04/2028 (meta de projeto, não contratada). Não é a frente de cota até o GA Java v4.",
       history: [
         { m: "2026-06", p: 28 },
         { m: "2026-07", p: 32 },

@@ -49,7 +49,7 @@
     ["v4.0.0-rc6", "Prévia anterior (10/10/2026). Fica no histórico; a linha atual é a v4.0.0."],
     ["v4.0.0-rc5", "Prévia anterior. Fica no histórico."],
     ["v3.2.12-free", "Versão anterior do PDV Java Free, última da linha 3.2.x, para Windows, Linux e macOS; manutenção encerrada em 08/11/2026, com os pacotes ainda disponíveis."],
-    ["v2.1.0-rc1.10", "Pré-release Windows publicada em 07/11/2026, em ZIP portátil e sem assinatura. O lançamento estável do Hub está previsto para 06/04/2027."],
+    ["v2.1.0-rc1.10", "Pré-release Windows publicada em 07/11/2026, em ZIP portátil e sem assinatura. Fica no histórico: a linha atual é a v2.2.0, publicada em 30/12/2026. O GA do instalador segue previsto para 06/04/2027."],
       ["v2.2.0", "Versão do Hub publicada em 30/12/2026 como estável/Latest: Windows x64 e Linux x64, sem assinatura digital, com o aceite de QA ainda pendente. O GA do instalador está previsto para 06/04/2027."],
     ["T032", "Gate interno do roteiro operacional."],
     ["Agent", "Sessão pesada do Cursor. É o que consome a cota do mês."],

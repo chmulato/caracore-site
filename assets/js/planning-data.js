@@ -39,7 +39,7 @@ window.CARACORE_PLANNING = {
    * text permanece o parágrafo-fonte. lead + detail são as duas linhas públicas; tip vai para hover e ficha.
    */
   EXEC: {
-    owner: { period: "dez/2026–06/04/2027", who: "Hub · GA do instalador Windows" },
+    owner: { period: "dez/2026–06/04/2027", who: "Hub · v2.2.0 no ar, GA 06/04/2027" },
     ownerNext: { period: "08/04–dez/2027", who: "Sem dono · FRO já publicado" },
     next: {
       when: "24/03/2027",
@@ -88,7 +88,7 @@ window.CARACORE_PLANNING = {
         display: "CaraCore Hub",
         icon: "box-seam",
         kicker: "Produto 02 · Logística de retirada",
-        status: "Pré-release Windows · sem aceite de QA",
+        status: "Estável/Latest v2.2.0 · Windows x64 e Linux x64 · sem aceite de QA",
         milestone: "06/04/2027 · GA do instalador Windows, com corte técnico em 04/04/2027",
         priority: "Alta",
         priorityNote: "assume a cota desde 04/12/2026 e segue dono até 06/04/2027",
@@ -181,7 +181,7 @@ window.CARACORE_PLANNING = {
         when: "06/04/2027",
         title: "Hub · lançamento GA",
         ship: "Instalador Windows com Tomcat embutido e SQLite local: o orquestrador local-first de encomendas sai do beta com a edição gratuita e o plano comercial para pontos de coleta PUDO — ponto de retirada e entrega de encomendas.",
-        impact: "O Hub deixa de ser pré-release e ganha entrada comercial estável.",
+        impact: "A linha estável já está no ar desde 30/12/2026; o GA acrescenta a entrada comercial estável.",
         depends: "Aceite de QA independente, decisões abertas do dono (meta de subida, Defender e leitor físico), o corte técnico do código em 04/04/2027 e a janela de cota dez/2026–06/04/2027.",
       },
       {

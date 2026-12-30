@@ -1217,6 +1217,13 @@
   setText("pl-count", String(data.PRODUCTS.length));
   setText("pl-note", data.NOTE);
   setText("pl-preview-hist", data.PRODUCTS.length + " produtos");
+  if (data.FUNDING && data.FUNDING.queue) {
+    const ultimaJanela = data.FUNDING.queue[data.FUNDING.queue.length - 1];
+    setText(
+      "pl-queue-meta",
+      data.FUNDING.queue.length + " janelas até " + (ultimaJanela ? ultimaJanela.period : "2029")
+    );
+  }
 
   const asofEl = document.getElementById("pl-asof");
   if (asofEl && data.AS_OF_LABEL) {

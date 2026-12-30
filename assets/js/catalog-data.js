@@ -224,7 +224,7 @@
         nome: 'Helianto Condominium',
         categoria: 'garagem',
         estagio: 'desenvolvimento',
-        versao: 'GA 30/12/2029',
+        versao: 'GA 29/12/2029',
         detalhe: 'Vitrine no ar; sem instalador e sem contratação antecipada.',
         free: '—',
         pago: 'SaaS condominial previsto para o GA.',

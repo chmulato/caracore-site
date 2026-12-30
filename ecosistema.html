@@ -273,10 +273,10 @@
           <dt>Benefício principal</dt>
           <dd>Menos encomenda perdida e menos tempo procurando volume — a retirada é conferida e registrada.</dd>
         </dl>
-        <p class="eco2-core-note">v2.1.0-rc1.10 em pré-release Windows, com aceite de QA pendente · GA do instalador planejado para 06/04/2027.</p>
+        <p class="eco2-core-note">v2.2.0 publicada em 30/12/2026 para Windows e Linux, sem assinatura digital, com o aceite de QA ainda aberto · GA do instalador planejado para 06/04/2027.</p>
         <div class="eco2-actions">
           <a class="eco2-btn eco2-btn--primary" href="https://hub.caracore.com.br/" target="_blank" rel="noopener">Conhecer o Hub</a>
-          <a class="eco2-btn eco2-btn--quiet" href="https://hub.caracore.com.br/download.html" target="_blank" rel="noopener">Baixar pré-release</a>
+          <a class="eco2-btn eco2-btn--quiet" href="https://download.caracore.com.br/download.html#hub" target="_blank" rel="noopener">Baixar na Central</a>
         </div>
       </article>
 
@@ -361,7 +361,7 @@
         <h3 class="eco2-group-title"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Em pré-release</h3>
         <ul class="eco2-support-list">
           <li>
-            <a href="https://hub.caracore.com.br/download.html" target="_blank" rel="noopener">CaraCore Hub v2.1.0-rc1.10</a>
+            <a href="https://download.caracore.com.br/download.html#hub" target="_blank" rel="noopener">CaraCore Hub v2.2.0</a>
             <span>ZIP portátil Windows, sem assinatura digital, com aceite de QA pendente — é o que se baixa hoje, e não é GA. Encomendas de Mercado Livre, Shopee e Temu no computador do ponto de retirada.</span>
           </li>
         </ul>
@@ -687,10 +687,15 @@
             <p class="eco-timeline-label">Ink Desktop 2.3.0</p>
             <p class="eco-timeline-date">24/12/2026 · publicado, antes do Hub</p>
           </div>
+            <div class="eco-timeline-item eco-timeline-done" role="listitem">
+              <div class="eco-timeline-dot">✓</div>
+              <p class="eco-timeline-label">Hub · v2.2.0</p>
+              <p class="eco-timeline-date">30/12/2026 · publicado, antes da previsão de 18/06/2027</p>
+            </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
             <div class="eco-timeline-dot">…</div>
-            <p class="eco-timeline-label">PDV · v4.1.0 (GA)</p>
-            <p class="eco-timeline-date">planejada · 24/03/2027</p>
+              <p class="eco-timeline-label">PDV · GA da linha v4</p>
+              <p class="eco-timeline-date">sem data cravada · previsão no plano: 24/03/2027</p>
           </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
             <div class="eco-timeline-dot">…</div>
@@ -699,13 +704,8 @@
           </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
             <div class="eco-timeline-dot">…</div>
-            <p class="eco-timeline-label">Hub</p>
-            <p class="eco-timeline-date">v2.1.0-rc1.10 · corte técnico 04/04 · GA 06/04/2027</p>
-          </div>
-          <div class="eco-timeline-item eco-timeline-progress" role="listitem">
-            <div class="eco-timeline-dot">…</div>
-            <p class="eco-timeline-label">Hub · v2.2.0</p>
-            <p class="eco-timeline-date">18/06/2027 · PUDO e condomínio</p>
+              <p class="eco-timeline-label">Hub · GA do instalador</p>
+              <p class="eco-timeline-date">corte técnico 04/04 · GA 06/04/2027</p>
           </div>
           <div class="eco-timeline-item eco-timeline-progress" role="listitem">
             <div class="eco-timeline-dot">…</div>
@@ -737,7 +737,7 @@
           <h3 class="h5 mb-2"><i class="bi bi-diagram-3 me-2"></i>CSO e Hub: frota e encomendas</h3>
           <p class="mb-2">A <strong>Gestão de Frotas</strong> está em produção desde 06/10/2026 e segue sem GPS; o freeze M1 de 08/11/2026 é o marco de estabilização dessa versão já publicada, não um lançamento novo — a data passou e não há registro de fechamento. <strong>CSO Courier</strong> tem a jornada do motorista no ar como PWA, somente online, e o componente do computador publicado na 1.0.2 em 23/12/2026, só Windows; a parte do celular do motorista é a <strong>Amarelinha</strong>: registro por etapas na parada com sinal, sem GPS contínuo. Integrar esse registro à gestão de entregas é capacidade integrada ao Courier, não terceiro produto, e tem meta planejada em 08/11/2027 — depende de prova móvel, capacidade e homologação. Gestão web e acompanhamento exigem conexão; a PWA de gestão offline foi cancelada, e o CSO Courier é PWA somente online.</p>
           <p class="mb-2">Planejamento: 10 sprints locais estimadas + 21 tarefas integradas em 6 etapas (0/21), sem total integrado de sprints fechado. INT-03 dimensiona a entrega; o epic MON não é antecipado por inteiro. Perfil econômico a medir: presença 120 s quando necessária e posição 60 s em viagem, sem promessa de posição instantânea. <a href="https://wiki.caracore.com.br/projeto-cso.html" target="_blank" rel="noopener">Entender integração e limites</a>.</p>
-          <p class="mb-0">O <strong>Hub</strong> é a gestão logística interna de um ponto de retirada (PUDO): recebimento, guarda e retirada de encomendas do Mercado Livre, Shopee e Temu. O banco é SQLite local. A aplicação web 2.1 está concluída. A pré-release Windows <strong>v2.1.0-rc1.10</strong> está publicada, sem assinatura digital e sem homologação de produção, em ZIP portátil. Mac e Linux não entram nesta tag. O GA do instalador Windows permanece <strong>06/04/2027</strong>. A loja publica dois planos: <strong>Free (Starter)</strong>, até 150 pacotes em estoque e 300 pedidos por mês civil, e <strong>Pro</strong> sem teto por <strong>R$ 79,90/mês</strong>, com suporte às integrações e primeira resposta em até 24 horas — sem processamento de pagamento no site nem no app. <a href="https://hub.caracore.com.br/download.html">Baixar a pré-release Windows</a>.</p>
+          <p class="mb-0">O <strong>Hub</strong> é a gestão logística interna de um ponto de retirada (PUDO): recebimento, guarda e retirada de encomendas do Mercado Livre, Shopee e Temu. O banco é SQLite local. A aplicação web 2.1 está concluída. A versão <strong>v2.2.0</strong> está publicada desde 30/12/2026 — instalador Windows x64, <code>.deb</code> e AppImage para Linux e ZIP portátil —, sem assinatura digital e sem homologação de produção. macOS não entra nesta edição. O GA do instalador Windows permanece <strong>06/04/2027</strong>. A loja publica dois planos: <strong>Free (Starter)</strong>, até 150 pacotes em estoque e 300 pedidos por mês civil, e <strong>Pro</strong> sem teto por <strong>R$ 79,90/mês</strong>, com suporte às integrações e primeira resposta em até 24 horas — sem processamento de pagamento no site nem no app. <a href="https://download.caracore.com.br/download.html#hub">Baixar na Central de Downloads</a>.</p>
         </div>
 
         <div class="alert alert-secondary mt-0 mb-4" role="note">
@@ -770,7 +770,7 @@
                 <td><span class="badge bg-success">Disponível · v4.1.1 (pré-release)</span></td>
                 <td class="small">01/04/2026</td>
                 <td class="small">22/12/2026</td>
-                <td class="small">Release <a href="https://pdv.caracore.com.br/download.html" class="text-decoration-none">v4.1.1</a>, pré-release publicada em 22/12/2026; a 3.2.12-free segue com os pacotes disponíveis e a v4.1.0 (19/12/2026) e a v4.0.0 (08/11/2026) não têm etiqueta nem pacote público no ar. O GA da v4.1.0 está planejado para 24/03/2027 e a v4.2.0 vem depois, sem data garantida.</td>
+                <td class="small">Release <a href="https://pdv.caracore.com.br/download.html" class="text-decoration-none">v4.1.1</a>, pré-release publicada em 22/12/2026; a 3.2.12-free segue com os pacotes disponíveis e a v4.1.0 (19/12/2026) e a v4.0.0 (08/11/2026) não têm etiqueta nem pacote público no ar. O GA da linha v4 não tem data cravada: 24/03/2027 é previsão escrita no plano, e a v4.2.0 vem depois, sem data garantida.</td>
               </tr>
               <tr class="eco-roadmap-row-upcoming">
                 <td><a href="https://pdv.caracore.com.br/versoes.html" class="fw-semibold text-decoration-none">CaraCore PDV · v4.1.0 (GA planejada)</a></td>
@@ -821,10 +821,10 @@
                 <td><a href="https://hub.caracore.com.br/" class="fw-semibold text-decoration-none">CaraCore Hub</a></td>
                 <td class="text-muted small">Gestão logística interna de ponto de retirada (PUDO), com operação local.</td>
                 <td class="small">Equipe Cara Core</td>
-                <td><span class="badge bg-warning text-dark">Beta (RC) · v2.1.0-rc1.10</span></td>
+                <td><span class="badge bg-warning text-dark">Beta · v2.2.0</span></td>
                 <td class="small">19/02/2026</td>
                 <td class="small">06/04/2027</td>
-                <td class="small">Banco SQLite local. Aplicação web 2.1 concluída. Pré-release Windows <a href="https://hub.caracore.com.br/download.html">v2.1.0-rc1.10</a>, unsigned, ZIP portátil, para avaliação. Canais: Mercado Livre, Shopee e Temu. Mac e Linux fora desta tag. GA em 06/04/2027, com corte técnico do código em 04/04/2027; a v2.2.0 é outro marco, em 18/06/2027.</td>
+                <td class="small">Banco SQLite local. Aplicação web 2.1 concluída. Versão <a href="https://download.caracore.com.br/download.html#hub">v2.2.0 na Central</a>, publicada em 30/12/2026 para Windows x64 e Linux x64, sem assinatura digital, para avaliação. Canais: Mercado Livre, Shopee e Temu. macOS fora desta edição. GA em 06/04/2027, com corte técnico do código em 04/04/2027; o aceite formal de QA ainda não foi feito.</td>
               </tr>
               <tr class="eco-roadmap-row-upcoming">
                 <td><a href="https://hub.caracore.com.br/" class="fw-semibold text-decoration-none">CaraCore Hub · v2.2.0</a></td>
@@ -833,7 +833,7 @@
                 <td><span class="badge bg-secondary">Planejada</span></td>
                 <td class="small">abr/2027</td>
                 <td class="small">18/06/2027</td>
-                <td class="small">Planejada para depois do GA de 06/04/2027: é outro marco da linha, não o GA. A linha 2.2.0 ainda não tem pacote publicado, e a data de 18/06/2027 é previsão pública.</td>
+                <td class="small">Já tem pacote: a v2.2.0 foi publicada em 30/12/2026, antes da previsão de 18/06/2027 que estava escrita aqui. O que continua marco separado é o GA de 06/04/2027, com corte técnico do código em 04/04/2027 e aceite formal de QA pendente.</td>
               </tr>
               <tr class="eco-roadmap-row-upcoming">
                 <td><a href="https://courier.caracore.com.br/" class="fw-semibold text-decoration-none">CaraCore CSO Courier · pacote do computador</a></td>
@@ -967,20 +967,20 @@
       <article class="eco-product-card eco-product-card--prateleira cc-card-hub">
         <div class="eco-product-card-head">
           <i class="bi bi-cart-fill eco-product-icon" aria-hidden="true"></i>
-          <span class="eco-status eco-status-progress">Beta (RC) · v2.1.0-rc1.10</span>
+          <span class="eco-status eco-status-progress">Beta · v2.2.0</span>
         </div>
         <h3>CaraCore Hub (logística para pontos de retirada)</h3>
         <p class="eco-product-stack">Java 25 · Jakarta EE 10 · SQLite local (WAL) · Tomcat 10.1</p>
         <ul class="eco-product-bullets">
           <li>Recebimento, guarda e retirada de encomendas do Mercado Livre, Shopee e Temu</li>
           <li>Banco SQLite local (WAL) no computador da operação — autonomia e Bunker Digital</li>
-          <li>Aplicação web 2.1 concluída; pré-release Windows v2.1.0-rc1.10 publicada (ZIP portátil, unsigned)</li>
+          <li>Aplicação web 2.1 concluída; v2.2.0 publicada em 30/12/2026 para Windows x64 e Linux x64 (instalador, .deb, AppImage e ZIP portátil), sem assinatura digital</li>
           <li>Produto principal do núcleo, voltado ao ponto de retirada (PUDO); GA do instalador Windows previsto para 06/04/2027</li>
           <li>Dois planos na loja: Free (Starter), até 150 pacotes em estoque e 300 pedidos por mês civil, e Pro sem teto por R$ 79,90/mês, com o suporte às integrações (credenciais, webhooks, etiquetas e mudanças de canal) e primeira resposta em até 24 horas. Site e app não processam pagamento; sem o Pro, credenciais e webhooks ficam por conta da loja</li>
         </ul>
         <p class="eco-product-meta"><strong>Loja:</strong> hub.caracore.com.br · <strong>Releases:</strong> GitHub</p>
         <div class="eco-product-cta">
-          <a href="https://hub.caracore.com.br/download.html" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Baixar pré-release (Free)</a>
+          <a href="https://download.caracore.com.br/download.html#hub" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Baixar na Central (Free)</a>
           <a href="https://hub.caracore.com.br/" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Ver apresentação</a>
           <a href="portfolio.html#caracore-hub" class="btn btn-sm btn-outline-secondary">Portfólio</a>
         </div>
@@ -1062,7 +1062,7 @@
         </ul>
         <p class="eco-product-meta"><strong>Loja:</strong> seed.caracore.com.br · complemento local para gestão de licenças; os produtos mantêm seus próprios dados · sem monitoramento remoto</p>
         <div class="eco-product-cta">
-          <a href="https://github.com/chmulato/caracore-seed-releases/releases/download/v0.1.5/caracore-seed-0.1.5-windows-x64.exe" class="btn btn-sm btn-success" target="_blank" rel="noopener">Baixar pré-release Windows 0.1.5</a>
+            <a href="https://download.caracore.com.br/download.html#caracore-seed" class="btn btn-sm btn-success" target="_blank" rel="noopener">Baixar na Central de Downloads</a>
           <a href="https://seed.caracore.com.br/" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Ver vitrine</a>
           <a href="portfolio.html#caracore-seed" class="btn btn-sm btn-outline-secondary">Portfólio</a>
         </div>
@@ -1091,7 +1091,7 @@
             <div class="eco-garagem-card cc-card-hub">
               <span class="eco-garagem-badge">Logística · Ponto de retirada (PUDO)</span>
               <h3><a href="https://hub.caracore.com.br/" class="eco-garagem-card-title-link">CaraCore Hub</a></h3>
-              <p class="text-muted small mb-2">Gestão logística interna para pontos de retirada: receber, guardar e entregar encomendas vindas do Mercado Livre, da Shopee e da Temu. Banco local em SQLite. Aplicação web 2.1 concluída. A pré-release Windows v2.1.0-rc1.10 está publicada para avaliação, sem assinatura digital, em ZIP portátil. O GA continua em 06/04/2027.</p>
+              <p class="text-muted small mb-2">Gestão logística interna para pontos de retirada: receber, guardar e entregar encomendas vindas do Mercado Livre, da Shopee e da Temu. Banco local em SQLite. Aplicação web 2.1 concluída. A versão 2.2.0 está publicada desde 30/12/2026 para Windows x64 e Linux x64, sem assinatura digital. O GA continua em 06/04/2027.</p>
               <span class="eco-launch"><i class="bi bi-calendar-check me-1"></i> GA instalador Windows: 06 de abril de 2027</span>
               <p class="mb-0 mt-2"><a href="https://hub.caracore.com.br/" class="btn btn-sm btn-primary">Ver apresentação</a></p>
             </div>
@@ -1186,7 +1186,7 @@
         <div class="eco-audience-card">
           <i class="bi bi-truck"></i>
           <h3>Pontos de retirada (PUDOs)</h3>
-          <p class="small text-muted mb-0">Hub (ponto de retirada: encomendas de Mercado Livre, Shopee e Temu; pré-release Windows v2.1.0-rc1.10; GA do instalador em 06/04/2027) e CSO: Frotas em produção, sem GPS hoje; CSO Courier com componente do computador na 1.0.2 publicado em 23/12/2026, só Windows, e jornada no ar como PWA; a Amarelinha registra a posse do veículo por etapas no celular, sem GPS contínuo, e sua integração às entregas está em desenvolvimento, com meta planejada em 08/11/2027 e sujeita à validação.</p>
+          <p class="small text-muted mb-0">Hub (ponto de retirada: encomendas de Mercado Livre, Shopee e Temu; v2.2.0 publicada em 30/12/2026; GA do instalador em 06/04/2027) e CSO: Frotas em produção, sem GPS hoje; CSO Courier com componente do computador na 1.0.2 publicado em 23/12/2026, só Windows, e jornada no ar como PWA; a Amarelinha registra a posse do veículo por etapas no celular, sem GPS contínuo, e sua integração às entregas está em desenvolvimento, com meta planejada em 08/11/2027 e sujeita à validação.</p>
         </div>
       </div>
       <div class="col-md-6 col-lg-4">
@@ -1401,7 +1401,7 @@ flowchart TB
           </div>
         </div>
         <p class="small text-muted mb-4">
-          <strong>Produtos principais (núcleo):</strong> PDV (v4.1.1 (pré-release) publicada em 22/12/2026, com a v3.2.12-free como versão anterior), Hub (gestão logística de ponto de retirada com banco SQLite local, pré-release Windows v2.1.0-rc1.10 com aceite de QA pendente; GA planejado para 06/04/2027), CSO (Frotas em produção e CSO Courier com componente do computador na 1.0.2 publicado em 23/12/2026; a Amarelinha registra a posse pelo celular e sua integração tem meta planejada em 08/11/2027) e Ink Agenda (Desktop v2.3.0 publicada em 24/12/2026, com a v2.2.1 como versão anterior). <strong>Complementos:</strong> PDV Rust (piloto v0.1.4), Cara Core MKT, Cara Core Seed e a frente educacional no guarda-chuva <a href="https://caracol.caracore.com.br/" target="_blank" rel="noopener">Caracol Lab - Ensino e Aprendizagem</a>; Helianto (2029) na Garagem.
+          <strong>Produtos principais (núcleo):</strong> PDV (v4.1.1 (pré-release) publicada em 22/12/2026, com a v3.2.12-free como versão anterior), Hub (gestão logística de ponto de retirada com banco SQLite local, v2.2.0 publicada em 30/12/2026 para Windows x64 e Linux x64, com aceite de QA pendente; GA planejado para 06/04/2027), CSO (Frotas em produção e CSO Courier com componente do computador na 1.0.2 publicado em 23/12/2026; a Amarelinha registra a posse pelo celular e sua integração tem meta planejada em 08/11/2027) e Ink Agenda (Desktop v2.3.0 publicada em 24/12/2026, com a v2.2.1 como versão anterior). <strong>Complementos:</strong> PDV Rust (piloto v0.1.4), Cara Core MKT, Cara Core Seed e a frente educacional no guarda-chuva <a href="https://caracol.caracore.com.br/" target="_blank" rel="noopener">Caracol Lab - Ensino e Aprendizagem</a>; Helianto (2029) na Garagem.
         </p>
 
         

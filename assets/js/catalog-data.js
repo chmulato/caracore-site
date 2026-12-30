@@ -31,8 +31,8 @@
       },
       {
         id: 'beta',
-        rotulo: 'Beta (RC)',
-        descricao: 'Pré-release pública em ciclo de RC. GA só depois dos gates e aceites formais, sem data presumida.'
+        rotulo: 'Beta',
+        descricao: 'Publicação pública para uso, com aceite formal ainda em aberto. GA só depois dos gates e aceites formais, sem data presumida.',
       },
       {
         id: 'piloto',
@@ -96,8 +96,8 @@
         nome: 'CaraCore Hub',
         categoria: 'nucleo',
         estagio: 'beta',
-        versao: 'v2.1.0-rc1.10',
-        detalhe: 'Pré-release Windows em ZIP portátil, unsigned, publicada em 07/11/2026; aceite de QA da rc1.10 pendente. GA em 06/04/2027.',
+        versao: 'v2.2.0',
+        detalhe: 'Estável/Latest publicada em 30/12/2026 para Windows x64 e Linux x64, sem assinatura digital; aceite formal de QA pendente e GA do instalador previsto para 06/04/2027.',
         free: 'Free (Starter): até 150 pacotes em estoque e 300 pedidos por mês civil, com backup manual.',
         pago: 'Pro: sem teto de estoque nem de volume, com backup automático.',
         preco: 'R$ 79,90/mês',
@@ -245,7 +245,7 @@
       'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local, versão anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
       'A frente educacional da casa é o guarda-chuva "Caracol Lab - Ensino e Aprendizagem" (caracol.caracore.com.br).',
       'O catálogo da matriz tem uma entrada só para a frente educacional: o guarda-chuva "Caracol Lab". O livro da escola e o app de estudo são materiais dele, não produtos próprios deste catálogo.',
-      'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta (RC)" são estágios; "Gratuito" é preço.',
+        'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta" são estágios; "Gratuito" é preço.',
       'Planos de desenvolvimento de sites são serviço de engenharia, fora deste catálogo: consulte a página Sites da matriz.'
     ]
   };

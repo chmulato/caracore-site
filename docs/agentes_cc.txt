@@ -352,6 +352,15 @@ COMO LER ESTE ARQUIVO
     cso        404 · no_release
   Nenhuma chave foi lida nem testada: o cofre local não foi acessado nesta passada.
 
+Canais medidos em 30/12/2026 nos mesmos enderecos (a medida de 06/12/2026 acima fica
+como registro datado):
+  pdv-v4     404 · no_release
+  eco        200 · version 1.0.7
+  transporte 200 · version 1.0.2 · downloadUrl aponta para o instalador Windows
+  hub        200 · version 2.2.0 · sha256 e3563d83… (ZIP portátil Windows x64)
+  ink        200 · version 2.3.0
+  cso        404 · no_release
+
 
 §6 — PROTOCOLO PADRÃO DE ORDEM DE SERVIÇO
 

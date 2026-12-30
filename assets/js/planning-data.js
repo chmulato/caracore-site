@@ -59,10 +59,10 @@ window.CARACORE_PLANNING = {
       {
         id: "hub",
         kind: "desvio",
-        title: "Hub · pré-release Windows no ar",
-        lead: "Pré-release Windows no ar; o aceite de QA desta build ainda está pendente.",
-        detail: "v2.1.0-rc1.10 · ZIP portátil · unsigned · GA previsto em 06/04/2027, com corte técnico em 04/04/2027",
-        text: "Pré-release Windows v2.1.0-rc1.10 disponível em ZIP portátil, sem assinatura; o aceite de QA desta build ainda não foi feito. GA do instalador previsto para 06/04/2027, com corte técnico do código em 04/04/2027. A v2.2.0 é outro marco, em 18/06/2027. Mac e Linux ficam fora desta tag.",
+          title: "Hub · v2.2.0 publicada, aceite em aberto",
+          lead: "v2.2.0 publicada em 30/12/2026; o aceite de QA desta build ainda está pendente.",
+          detail: "v2.2.0 · Windows x64 e Linux x64 · unsigned · GA previsto em 06/04/2027, com corte técnico em 04/04/2027",
+          text: "Versão 2.2.0 publicada em 30/12/2026 como estável/Latest: instalador Windows x64, .deb e AppImage para Linux e ZIP portátil, todos sem assinatura digital. O aceite de QA ainda não foi feito: 0 rodadas nos 36 casos de cenário e o smoke de instalação do pacote adiado. GA do instalador previsto para 06/04/2027, com corte técnico do código em 04/04/2027. macOS fica fora desta edição.",
       },
     ],
   },
@@ -91,7 +91,7 @@ window.CARACORE_PLANNING = {
         milestone: "06/04/2027 · GA do instalador Windows, com corte técnico em 04/04/2027",
         priority: "Alta",
         priorityNote: "assume a cota desde 04/12/2026 e segue dono até 06/04/2027",
-        line: "A rc1.10 está no ar como pré-release unsigned desde 07/11/2026. O GA depende do aceite de QA e dos gates ainda abertos.",
+        line: "A v2.2.0 está no ar desde 30/12/2026 como estável/Latest, sem assinatura digital. O GA depende do aceite de QA e dos gates ainda abertos.",
       },
       cso: {
         display: "CaraCore CSO",
@@ -134,7 +134,7 @@ window.CARACORE_PLANNING = {
     semaforo: {
       ink: "Desktop 2.3.0 publicada em 24/12/2026; homologação visual das telas novas pendente; PWA só depois de 2028.",
       "pdv-rust": "v0.1.4 no ar; fora da cota.",
-      hub: "Pré-release rc1.10 sem aceite de QA.",
+      hub: "v2.2.0 publicada em 30/12/2026 como estável/Latest, sem aceite de QA.",
       cso: "Publicado e medido: freeze M1 fechado em 04/12/2026, jornada no ar com a Amarelinha por QR e pacote 1.0.2 desde 23/12/2026; em atenção porque o preço do Courier está por definir e o acompanhamento da viagem pelo celular ainda não tem pacote, com meta planejada em 08/11/2027.",
       seed: "Candidata 0.1.5 sem homologação independente.",
       eco: "v1.0.6 publicada em 09/12/2026; o canal de atualização está publicado e ativo servindo esta versão, e o aviso dentro do app depende do envelope assinado.",
@@ -184,12 +184,12 @@ window.CARACORE_PLANNING = {
         depends: "Aceite de QA independente, decisões abertas do dono (meta de subida, Defender e leitor físico), o corte técnico do código em 04/04/2027 e a janela de cota dez/2026–06/04/2027.",
       },
       {
-        tag: "Depois do GA",
-        when: "18/06/2027",
+          tag: "Linha já publicada",
+          when: "30/12/2026",
         title: "Hub · v2.2.0",
         ship: "PUDO Clássico e Condomínio (ponto de retirada e entrega de encomendas): a evolução do orquestrador local-first de encomendas depois do GA.",
         impact: "Amplia os modelos de operação sem mexer no que o GA entrega.",
-        depends: "Planejada para depois do GA de 06/04/2027: é outro marco da linha, não o GA. A linha 2.2.0 ainda não tem pacote publicado, e a data de 18/06/2027 é previsão pública.",
+          depends: "A linha 2.2.0 já tem pacote: a v2.2.0 foi publicada em 30/12/2026, antes da previsão de 18/06/2027 escrita aqui. Faltam o GA de 06/04/2027 (corte técnico em 04/04/2027) e os modelos PUDO Clássico e Condomínio, que ainda não têm data.",
       },
       {
         tag: "Meta planejada",
@@ -219,7 +219,7 @@ window.CARACORE_PLANNING = {
       {
         kind: "Dependência externa",
         title: "Aceite de QA do Hub",
-        lead: "A rc1.7 foi reprovada na rodada 5, com N1 e N2 bloqueantes, e o aceite da rc1.10 segue pendente.",
+        lead: "A rc1.7 foi reprovada na rodada 5, com N1 e N2 bloqueantes; a linha está na v2.2.0, publicada em 30/12/2026, e o aceite formal dela segue pendente — 0 rodadas nos 36 casos de cenário.",
         effect: "O GA de 06/04/2027 depende de aceite formal, não só de o pacote estar pronto.",
         mitigation: "Rodada de QA dedicada e correção dos bloqueantes antes de qualquer nova tag.",
       },
@@ -264,11 +264,11 @@ window.CARACORE_PLANNING = {
       },
       {
         term: "O que significa GA",
-        text: "GA é lançamento estável (general availability): versão com aceite formal de qualidade e suporte assumido. O PDV v4.0.0 foi o núcleo em GA novo lançado em 08/11/2026; a linha v4 segue com a v4.1.1, pré-release publicada em 22/12/2026 como release de infraestrutura. O Hub segue em pré-release e o CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, apresentado como pacote e não como GA. O Frotas está em produção desde 06/10/2026.",
+          text: "GA é lançamento estável (general availability): versão com aceite formal de qualidade e suporte assumido. O PDV v4.0.0 foi o núcleo em GA novo lançado em 08/11/2026; a linha v4 segue com a v4.1.1, pré-release publicada em 22/12/2026 como release de infraestrutura. O Hub tem a v2.2.0 publicada desde 30/12/2026 como estável/Latest, mas sem aceite formal de QA, portanto fora de GA. O CSO Courier tem o pacote do computador 1.0.2 publicado desde 23/12/2026, apresentado como pacote e não como GA. O Frotas está em produção desde 06/10/2026.",
       },
       {
         term: "O que significa pré-release",
-        text: "Build publicada para avaliação, com aceite ainda pendente — é o caso do Hub v2.1.0-rc1.10. Pode ser baixada e usada, mas não é o lançamento estável.",
+          text: "Build publicada para avaliação, com aceite ainda pendente — é o caso do PDV v4.1.1, pré-release publicada em 22/12/2026. Pode ser baixada e usada, mas não é o lançamento estável.",
       },
       {
         term: "O que significa piloto",
@@ -412,7 +412,7 @@ window.CARACORE_PLANNING = {
       tone: "hub",
       shop: "https://hub.caracore.com.br/",
       hundred: "Instalador Windows com SQLite em 06/04/2027. Canais: Mercado Livre, Shopee e Temu.",
-      now: "Pré-release Windows v2.1.0-rc1.10 publicada em 07/11/2026, ZIP portátil, sem assinatura; aceite de QA pendente. GA 06/04/2027, com corte técnico do código em 04/04/2027; a v2.2.0, em 18/06/2027, é outro marco. Mac e Linux fora desta tag.",
+          now: "v2.2.0 publicada em 30/12/2026 como estável/Latest: instalador Windows x64, .deb e AppImage para Linux e ZIP portátil, sem assinatura digital; aceite de QA pendente (0 rodadas nos 36 casos e smoke de instalação adiado). GA 06/04/2027, com corte técnico do código em 04/04/2027. macOS fora desta edição.",
       history: [
         { m: "2026-06", p: 48 },
         { m: "2026-07", p: 52 },

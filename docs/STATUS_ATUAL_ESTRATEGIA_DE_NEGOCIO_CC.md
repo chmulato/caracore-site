@@ -134,6 +134,7 @@ Retrô: [retro.caracore.com.br](https://retro.caracore.com.br/) — **149 artigo
 - Recriar portais `delivery/` na matriz
 - SEED na loja Rust
 - Duplicar wikis comerciais na matriz
+- Novas versões do **Caracol Lab** (Reino OIDC, Circuito Ferradura, Minerador 4.0, BioReator 4.0 e o livro A Rebeldia da Mecatrônica): grupo **congelado em 30/12/2026** por decisão do dono — nenhuma versão nova do Lab tem data, e o foco comercial da casa é a Cara Core
 - Expandir documentação OAuth/backend no README (`docs/archive/backend-auth/`, caminho local — fora da árvore publicada)
 
 ---

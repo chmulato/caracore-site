@@ -414,7 +414,7 @@ describe('Autenticação Dual (Google + Entra ID)', () => {
             window.sessionStorage.setItem('cara_core_oidc_provider', 'entra');
             
             // 2. Redirecionamento para Entra (simulado)
-            const authUrl = 'https://login.microsoftonline.com/consumers/v2.0/authorize?client_id=8ef17663...';
+            const authUrl = 'https://login.microsoftonline.com/consumers/v2.0/authorize?client_id=[ENTRA_CLIENT_ID]...';
             expect(authUrl).toContain('login.microsoftonline.com');
             
             // 3. Callback com código

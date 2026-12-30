@@ -129,6 +129,10 @@ pip install -r secure/testes/requirements.txt
 - `teste_alteracao_senha.py` - Funcionalidade validada
 - `remove_emojis_docs.py` - Utilitário já executado
 
+**Atualização 30/12/2026:** os quatro scripts de teste acima saíram da árvore rastreada do
+`caracore-site` (o Pages serve a raiz da `master`, então qualquer arquivo rastreado fica público).
+Continua rastreado e ativo o `scripts/teste.py`.
+
 **Scripts Ativos Mantidos:**
 - `configure_fase7_azure.py` - Configuração Fase 7
 - `generate_encryption_keys.py` - Geração de chaves

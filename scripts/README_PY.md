@@ -62,6 +62,10 @@ python scripts/teste.py
 
 ### `teste_oidc.py` ✅ NOVO
 
+> **30/12/2026:** este script não está mais na árvore rastreada do `caracore-site` — foi removido da
+> superfície pública junto com os outros três de `archive/`. As instruções abaixo ficam como registro
+> histórico. Para validar o fluxo hoje, use `scripts/teste.py`.
+
 **Função:** Validação automatizada completa do fluxo OAuth 2.1 + OpenID Connect com PKCE
 
 **Funcionalidades:**

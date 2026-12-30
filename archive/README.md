@@ -4,11 +4,17 @@ Esta pasta contém scripts Python que foram movidos da pasta `scripts/` por esta
 
 **Data de Arquivamento:** 15/11/2025
 
+**Remoção da superfície pública:** 30/12/2026 — os quatro scripts de teste listados em 1–4 saíram
+da árvore rastreada deste repositório (o GitHub Pages serve a raiz da `master`, e o `.nojekyll`
+deixa o `_config.yml` inerte, então nada aqui é omitido por configuração). A cópia fora da árvore
+publicada ficou guardada na estação. O histórico do git continua público: qualquer credencial que
+esses scripts grafavam precisa ser rotacionada, não basta apagar o ficheiro.
+
 ## Scripts Arquivados
 
 ### 1. `teste_rapido_fase6.py`
 
-**Status:** OBSOLETO - Fase 6 concluída (14/11/2025)
+**Status:** OBSOLETO - Fase 6 concluída (14/11/2025) · removido da árvore pública em 30/12/2026
 
 **Motivo:** Fase 6 (Proteção de Endpoints) foi 100% concluída e validada. Funcionalidade coberta por `scripts/teste.py`.
 
@@ -18,7 +24,7 @@ Esta pasta contém scripts Python que foram movidos da pasta `scripts/` por esta
 
 ### 2. `teste_api_fase_5.py`
 
-**Status:** OBSOLETO - Fase 5 concluída (04/11/2025)
+**Status:** OBSOLETO - Fase 5 concluída (04/11/2025) · removido da árvore pública em 30/12/2026
 
 **Motivo:** Fase 5 (Sistema Admin Completo) foi 100% concluída e validada. Endpoints validados e funcionando em produção. Funcionalidade coberta por `scripts/teste.py`.
 
@@ -28,7 +34,7 @@ Esta pasta contém scripts Python que foram movidos da pasta `scripts/` por esta
 
 ### 3. `teste_oidc.py`
 
-**Status:** OBSOLETO - OIDC validado (02/11/2025)
+**Status:** OBSOLETO - OIDC validado (02/11/2025) · removido da árvore pública em 30/12/2026
 
 **Motivo:** OAuth 2.1 + OIDC foi completamente implementado e validado nas Fases 1-4. 64 validações automáticas já foram executadas. Sistema em produção funcionando.
 
@@ -38,7 +44,7 @@ Esta pasta contém scripts Python que foram movidos da pasta `scripts/` por esta
 
 ### 4. `teste_alteracao_senha.py`
 
-**Status:** OBSOLETO - Funcionalidade validada
+**Status:** OBSOLETO - Funcionalidade validada · removido da árvore pública em 30/12/2026 (grafava credenciais de super admin em literal)
 
 **Motivo:** Sistema de alteração de senha implementado e testado. Funcionalidade em produção. Testes específicos não são mais necessários.
 
@@ -66,17 +72,11 @@ Os seguintes scripts permanecem ativos em `scripts/`:
 
 ## Como Usar Scripts Arquivados
 
-Se precisar executar algum script arquivado:
+Os quatro scripts de teste deste índice não estão mais nesta pasta: foram removidos da árvore
+rastreada em 30/12/2026 e a cópia de guarda fica fora da superfície publicada, na estação. Para
+testes gerais use `scripts/teste.py`.
 
-```bash
-# Windows
-python archive\teste_rapido_fase6.py
-
-# Linux/Mac
-python archive/teste_rapido_fase6.py
-```
-
-**Nota:** Estes scripts são mantidos apenas para referência histórica. Use `scripts/teste.py` para testes gerais.
+**Nota:** `remove_emojis_docs.py` (item 5) continua aqui — é utilitário e não carrega credencial.
 
 ---
 

@@ -169,7 +169,7 @@ test('CaraCore Eco sai do pacote de 30/11 e da v1.0.6 de 09/12/2026', () => {
   const carta = entregaDe('CaraCore Eco');
   assert.doesNotMatch(carta.visivel, /30\/11\/2026|09\/12\/2026/);
   assert.doesNotMatch(carta.tooltip, /30\/11\/2026|09\/12\/2026/);
-  assert.match(carta.visivel, /canal de atualização está publicado/);
+  assert.match(carta.visivel, /canal de atualização está montado/);
 });
 
 test('CSO Courier aponta a meta planejada em vez do pacote já baixado', () => {

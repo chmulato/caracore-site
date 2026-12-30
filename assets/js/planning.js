@@ -673,11 +673,12 @@
     const el = document.getElementById("pl-narr");
     if (!el) return;
     const steps = panel().roadmap || [];
+    setText("pl-narr-count", String(steps.length));
     el.innerHTML = steps
-      .map(function (s, i) {
+      .map(function (s) {
         return (
           '<li class="pl2-narr-item' +
-          (i === 0 ? " is-now" : "") +
+          (s.now ? " is-now" : "") +
           '">' +
           '<span class="pl2-narr-tag">' +
           escapeHtml(s.tag) +
